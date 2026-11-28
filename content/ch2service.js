@@ -107,9 +107,40 @@
 <li>Trees can't support overhead conductor spans ([[225.26]]). Raceways entering a building from outside must be sealed, including spare raceways ([[225.27]]).</li>
 </ul>
 <div class="job"><b>On the job</b>A feeder to a detached building needs an equipment grounding conductor run with it, so a 120/240 V feeder is four wires: two hots, neutral, and EGC. The neutral and ground stay separate at the second building, and that building gets its own grounding electrode system (not required if it's fed by only one branch circuit that includes an EGC). That's covered in the Grounding section ([[250.32]]).</div>`
+    },
+    {
+      id: 'more', title: 'Service conductors and equipment: more rules',
+      html: `
+<h3>Wiring methods for service-entrance conductors [[230.43]]</h3>
+<p>Only the listed methods, including <b>RMC, IMC, EMT, ENT, PVC</b>, service-entrance cable, wireways, busways, auxiliary gutters, open wiring on insulators, and others in the list. Not NM, and not MC unless it's on the list.</p>
+<h3>Protection</h3>
+<ul>
+<li>Underground service conductors and underground service-entrance conductors: protected per [[300.7]] ([[230.32]], [[230.50(A)]]).</li>
+<li>SE cable where subject to physical damage: protect it with RMC, IMC, <b>Schedule 80 PVC</b>, EMT, RTRC-XW, or other approved means ([[230.50(B)]]).</li>
+<li>Underground service conductors are insulated for the voltage, but the <b>grounded conductor can be bare</b> copper in a raceway, or bare copper direct buried where approved for the soil or part of a cable assembly identified for underground use ([[230.30(A)]]).</li>
+</ul>
+<h3>Splices [[230.46]]</h3>
+<p>Service-entrance conductors can be spliced or tapped. Power distribution blocks, pressure connectors, and splice devices on service conductors must be marked <b>"suitable for use on the line side of the service equipment"</b> (SVC is an equivalent marking).</p>
+<h3>Service equipment</h3>
+<ul>
+<li>Energized parts enclosed or guarded ([[230.62]]). <b>Barriers</b> must keep you from touching uninsulated ungrounded service busbars or terminals while working on load terminations with the service disconnect open ([[230.62]](C)).</li>
+<li>The service OCPD is part of the service disconnect or <b>immediately adjacent</b> to it. With fuses, the disconnect goes <b>ahead</b> of the fuses ([[230.91]]).</li>
+</ul>
+<h3>What can connect ahead of the service disconnect [[230.82]]</h3>
+<p>Only the listed items, such as cable limiters, <b>meters and meter sockets</b>, meter disconnects marked "METER DISCONNECT NOT SERVICE EQUIPMENT", meter-mounted transfer switches, instrument transformers, load management devices, splice devices per 230.46, surge arresters, <b>Type 1 SPDs</b>, and others in the list (including supply-side connections for power production sources).</p>`
     }
   ],
   questions: [
+    { l: 'more', q: 'Can NM cable be used for service-entrance conductors?', c: ['No, it isn’t on the 230.43 list', 'Yes', 'Only in dwellings', 'Only underground'], w: '230.43 lists the allowed methods; 334.12 also prohibits NM as service-entrance cable.', r: '230.43' },
+    { l: 'more', q: 'Which raceway is allowed for service-entrance conductors?', c: ['EMT', 'Flexible metal conduit (any length)', 'NM cable', 'Type AC cable'], w: '230.43(5).', r: '230.43' },
+    { l: 'more', q: 'SE cable subject to physical damage may be protected by Schedule ___ PVC.', c: ['80', '40', 'A', 'Either 40 or 80'], w: '230.50(B)(1).', r: '230.50(B)' },
+    { l: 'more', q: 'Splice devices on service-entrance conductors must be marked:', c: ['Suitable for use on the line side of the service equipment', 'Wet location', 'Listed for aluminum only', 'Rainproof'], w: '230.46.', r: '230.46' },
+    { l: 'more', q: 'Where must the service OCPD be located?', c: ['Part of the service disconnect or immediately adjacent to it', 'Within 25 ft', 'At the meter', 'Anywhere in the building'], w: '230.91.', r: '230.91' },
+    { l: 'more', q: 'When fuses are the service OCPD, the disconnecting means is located:', c: ['Ahead of (on the supply side of) the fuses', 'After the fuses', 'In a separate room', 'Anywhere'], w: '230.91.', r: '230.91' },
+    { l: 'more', q: 'Can a Type 1 surge-protective device be connected on the supply side of the service disconnect?', c: ['Yes', 'No', 'Only in dwellings', 'Only Type 3'], w: '230.82(10).', r: '230.82' },
+    { l: 'more', q: 'A meter disconnect ahead of the service disconnect must be marked:', c: ['METER DISCONNECT NOT SERVICE EQUIPMENT', 'SERVICE DISCONNECT', 'EMERGENCY DISCONNECT', 'DANGER HIGH VOLTAGE'], w: '230.82(3).', r: '230.82' },
+    { l: 'more', q: 'Service equipment barriers protect you from contact with energized service busbars when:', c: ['Working on load terminations with the service disconnect open', 'The meter is pulled', 'The panel is energized and closed', 'Testing GFCIs'], w: '230.62(C).', r: '230.62' },
+    { l: 'more', q: 'An underground service lateral’s grounded conductor can be bare copper when:', c: ['It’s in a raceway', 'Never', 'Only aluminum', 'Only overhead'], w: '230.30(A) Exception (1).', r: '230.30' },
     { l: 'parts', q: 'The utility\'s underground conductors to a building are the:', c: ['Service lateral', 'Service drop', 'Feeder', 'Service-entrance conductors'], w: 'Drop = overhead, lateral = underground.', r: 'Art 100' },
     { l: 'parts', q: 'A building is generally supplied by how many services?', c: ['One', 'Two', 'As many as needed', 'One per floor'], w: 'Only one, unless 230.4(A) through (D) permits more.', r: '230.4' },
     { l: 'parts', q: 'Service conductors are considered outside a building when installed under at least ___ of concrete beneath the building.', c: ['2 in.', '4 in.', '6 in.', '18 in.'], w: '50 mm (2 in.).', r: '230.6' },
