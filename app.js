@@ -287,13 +287,13 @@ views.cards = () => {
    Sources: "module", "module/lesson", or "r:" + start of the question's code reference. */
 const EXAM = [
   ['Definitions, theory, plans', ['start/words', 'start/reading', 'ch1/basics', 'ch1/art90', 'calc/theory'], 3],
-  ['Services, service equipment, separately derived systems', ['service', 'ground/service', 'ground/electrodes', 'ground/gec', 'ch1/fault', 'ch5/temp', 'r:450', 'r:Table 450'], 6],
+  ['Services, service equipment, separately derived systems', ['service', 'ground/service', 'ground/electrodes', 'ground/gec', 'ch1/fault', 'ch5/temp', 'r:450', 'r:Table 450', 'ground2/systems', 'ground2/service', 'equip2/xfmr'], 6],
   ['Feeders', ['branch/commercial', 'ocpd/taps', 'r:215', 'r:225'], 3],
-  ['Branch circuits and conductors', ['branch', 'ocpd/protect', 'ch3/wire', 'ground/egc'], 10],
+  ['Branch circuits and conductors', ['branch', 'ocpd/protect', 'ch3/wire', 'ground/egc', 'ground2/equipment', 'ground2/replace'], 10],
   ['Wiring methods and materials', ['ch3', 'support', 'names/raceways', 'names/fittings', 'names/boxes', 'names/cables', 'ground/bonding', 'equip/cords', 'equip/panels', 'cables'], 10],
   ['Equipment and devices', ['equip', 'motors/ac', 'ch1/workspace', 'ch1/connections', 'ch1/markings', 'ch1/guarding', 'ocpd/ratings', 'ocpd/location', 'equip2'], 10],
   ['Motors and generators', ['motors/flc', 'motors/conductors', 'motors/ocpd', 'motors/gen', 'extra/machinery'], 5],
-  ['Control devices and disconnecting means', ['motors/disconnect', 'service/disconnect', 'extra/icp'], 1],
+  ['Control devices and disconnecting means', ['motors/disconnect', 'motors/controllers', 'service/disconnect', 'extra/icp'], 1],
   ['Special occupancies, equipment, conditions', ['ch5', 'ch6', 'ch7', 'extra/caps', 'extra/busway', 'motors/batt', 'special'], 6],
   ['Renewable energy (PV, EV)', ['ch6/pv', 'ch7/interconnect', 'r:625', 'r:690', 'r:705'], 2]
 ];

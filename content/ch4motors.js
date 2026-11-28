@@ -135,9 +135,40 @@
 <li><b>Vents</b>: each vented cell has a <b>flame arrester</b>; sealed cells that can build pressure have a pressure-release vent ([[480.11]]).</li>
 </ul>
 <div class="job"><b>On the job</b>Battery rooms: no open flames or sparks, eye wash nearby, and insulated tools. Lead-acid batteries vent hydrogen while charging.</div>`
+    },
+    {
+      id: 'controllers', title: 'Controllers, control circuits, overload units, motor feeders',
+      html: `
+<h3>Overload units [[Table 430.37]]</h3>
+<p>Overloads that aren't fuses: a <b>three-phase</b> motor needs <b>3 overload units, one in each phase</b> (unless other approved protection is provided). A single-phase motor on a 2-wire circuit with one conductor grounded needs 1, in the ungrounded conductor.</p>
+<h3>Controllers</h3>
+<ul>
+<li>A controller (other than an inverse time breaker or molded case switch) needs a <b>horsepower rating</b> at the application voltage <b>not lower than the motor's hp</b> ([[430.83(A)]]).</li>
+<li>An inverse time breaker rated in amperes can be the controller for any motor.</li>
+<li>A controller doesn't have to open all conductors, unless it's also the disconnect: then it opens all ungrounded conductors ([[430.84]]).</li>
+<li>Each motor gets its own controller, except the group cases in [[430.87]] (several motors on one machine, like a crane or woodworking machine, and others listed).</li>
+</ul>
+<h3>Control circuits</h3>
+<ul>
+<li>When the disconnect is open, the control circuit must be disconnected from <b>all</b> sources too. If the control circuit has its own disconnect, it goes <b>immediately adjacent</b> to the motor disconnect ([[430.75(A)]]).</li>
+<li>Control circuit conductors are protected per [[430.72(B)]]. If opening the circuit would create a hazard (like a fire pump), short-circuit and ground-fault protection only is allowed.</li>
+</ul>
+<h3>Disconnects</h3>
+<p>At least one of the disconnecting means must be <b>readily accessible</b> ([[430.107]]). Rating: at least <b>115%</b> of FLC ([[430.110(A)]]).</p>
+<h3>Motor feeder protection [[430.62(A)]]</h3>
+<p>Feeder breaker or fuse: not greater than the <b>largest branch-circuit device</b> (the maximum allowed by 430.52) <b>plus the FLC of all the other motors</b>. Then pick the standard size that does <b>not exceed</b> that total.</p>
+<div class="tip"><b>Annex D Example D8</b>Largest motor: 25 hp, 34 A × 250% = 85 A → next standard 90 A. Other motors 40 A + 40 A. 90 + 40 + 40 = 170 A → feeder breaker <b>150 A</b> (the standard size that doesn't exceed 170 A).</div>`
     }
   ],
   questions: [
+    { l: 'controllers', q: 'How many overload units does a three-phase motor need (devices other than fuses)?', c: ['3, one in each phase', '1, in any phase', '2', '6'], w: 'Table 430.37.', r: 'Table 430.37' },
+    { l: 'controllers', q: 'A motor controller (not a breaker or molded case switch) must have a horsepower rating:', c: ['Not lower than the motor’s hp at the application voltage', 'At least 125% of FLC', 'At least 2 hp', 'Equal to the overload setting'], w: '430.83(A)(1).', r: '430.83(A)' },
+    { l: 'controllers', q: 'Can an inverse time circuit breaker serve as a motor controller?', c: ['Yes, for all motors', 'No', 'Only under 2 hp', 'Only for dc motors'], w: '430.83(A)(2).', r: '430.83(A)' },
+    { l: 'controllers', q: 'Must a motor controller open all conductors to the motor?', c: ['No, unless it is also the disconnecting means', 'Yes, always', 'Only the neutral', 'Only for 3-phase'], w: '430.84.', r: '430.84' },
+    { l: 'controllers', q: 'If a motor control circuit has its own separate disconnect, it must be:', c: ['Immediately adjacent to the motor disconnect', 'Within 50 ft', 'In the control room', 'Anywhere in sight'], w: '430.75(A).', r: '430.75(A)' },
+    { l: 'controllers', q: 'How many of a motor’s disconnecting means must be readily accessible?', c: ['At least one', 'All of them', 'None', 'Only the one at the motor'], w: '430.107.', r: '430.107' },
+    { l: 'controllers', q: 'Motor feeder OCPD: not greater than the largest motor branch device plus:', c: ['The sum of the FLCs of the other motors', '125% of the other motors', 'The sum of the other motor breakers', '250% of the largest FLC'], w: '430.62(A).', r: '430.62(A)' },
+    { l: 'controllers', q: 'Each motor generally needs its own controller. Where is the exception for several motors on one machine?', c: ['430.87', '430.83', '430.109', '430.24'], w: '430.87 Exception.', r: '430.87', t: 'find' },
     { l: 'flc', q: 'To size motor branch-circuit conductors, use:', c: ['The FLC from Tables 430.247–430.250', 'The motor nameplate current', 'The locked-rotor current', 'The breaker size'], w: '430.6(A)(1).', r: '430.6(A)' },
     { v: 1, l: 'flc', q: 'Motor overload protection is sized from:', c: ['The nameplate full-load current', 'Table 430.250', 'Table 430.52(C)(1)', 'The conductor ampacity'], w: '430.32 uses nameplate current.', r: '430.32(A)' },
     { v: 1, l: 'flc', q: 'FLC of a 10 hp, 460 V, three-phase motor:', c: ['14 A', '28 A', '30.8 A', '11 A'], w: 'Table 430.250.', r: 'Table 430.250' },

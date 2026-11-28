@@ -131,6 +131,13 @@ gen('feedcond', 'feeders', 'Conductor size for a continuous load (75°C terminal
       `Smallest 75°C copper ampacity ≥ ${fmt(need)} A: <b>${awg(s)}</b> (${AMP[s][1]} A).`], 'Table 310.16');
 });
 
+gen('motorfeedocpd', 'feeders', 'Motor feeder breaker (430.62)', () => {
+  const E = 460, idx = [R(4, 9), R(6, 11), R(8, 13)].sort((a, b) => a - b), f = idx.map(i => FLC3[E][i]), big = up(2.5 * f[2]), tot = big + f[0] + f[1], s = down(tot);
+  return P(`A feeder supplies three 460 V, three-phase squirrel-cage motors protected by inverse time breakers: ${idx.map(i => HP3[i] + ' hp').join(', ')}. What is the maximum standard-size feeder breaker?`,
+    `${s} A`, [`${up(tot)} A`, `${down(1.25 * f[2] + f[0] + f[1])} A`, `${down(2.5 * (f[0] + f[1] + f[2]))} A`], k => `${STD[(STD.indexOf(s) + k) % STD.length]} A`,
+    [`FLC ([[Table 430.250]]): ${idx.map((i, k) => `${HP3[i]} hp = ${f[k]} A`).join(', ')}.`, `Largest branch breaker: ${f[2]} × 250% = ${fmt(2.5 * f[2])} A → next standard ${big} A ([[430.52(C)(1)]]).`,
+      `[[430.62(A)]]: ${big} + ${f[0]} + ${f[1]} = ${fmt(tot)} A.`, `Standard size that does <b>not exceed</b> it: <b>${s} A</b> (same method as Annex D Example D8).`], '430.62(A)');
+});
 /* ---- branch circuits and conductors ---- */
 gen('derate', 'branch', 'Ampacity with correction and adjustment', () => {
   const s = pick(['12', '10', '8', '6', '4', '3', '2', '1', '1/0']), n = pick([4, 5, 6, 7, 8, 9, 12]), t = R(31, 50), cr = corr(t), base = AMP[s][2], a = adj(n), res = base * cr[3] * a;

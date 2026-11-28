@@ -1,6 +1,6 @@
 (window.MODULES ||= []).push({
-  id: 'special', icon: '🏕️', title: 'Mobile Homes, RV Parks, and Marinas',
-  blurb: 'The special occupancies the exam names: mobile home service, RV site equipment, marina shore power and GFPE, plus their load calculations.',
+  id: 'special', icon: '🏕️', title: 'Mobile Homes, RVs, Marinas, Communications',
+  blurb: 'The special occupancies the exam names: mobile home service, RV site equipment, marina shore power and GFPE, their load calculations, and communications cables entering buildings.',
   lessons: [
     {
       id: 'mh', title: 'Mobile and manufactured homes (Article 550)',
@@ -65,9 +65,37 @@
 <h3>Mobile home parks [[120.141]]</h3>
 <p>Each lot is the larger of <b>16,000 VA</b> or the calculated load of the largest typical home, then [[Table 120.141]]: 1 = 100%, 2 = 55%, 3 = 44%, 4 = 39%, 5 = 33%, 6 = 29%, 7–9 = 28%, 10–12 = 27%, 13–15 = 26%, 16–21 = 25%, 22–40 = 24%, 41–60 = 23%, 61+ = 22%.</p>
 <p>Inside one mobile home ([[120.140(A)]]): lighting is length × width × <b>3 VA/ft²</b>, plus 1500 VA per small-appliance circuit and 1500 VA for laundry; first 3000 VA at 100%, the rest at 35%.</p>`
+    },
+    {
+      id: 'comm', title: 'Communications cables entering buildings (Chapter 8)',
+      html: `
+<p>Phone, data, fiber, and CATV cables coming into a building follow Article 800, with bonding rules in 750.100.</p>
+<h3>Overhead [[800.44]]</h3>
+<ul>
+<li>On shared poles, comm cables go <b>below</b> the power conductors where practicable, and never on a cross-arm that carries power.</li>
+<li>Power (0–750 V) running above comm drops: at least <b>12 in.</b> apart anywhere in the span, with <b>40 in.</b> between the two services at the pole.</li>
+<li>At least <b>8 ft</b> above roofs they pass over ([[800.44(B)]]). Exceptions: garages and similar auxiliary buildings, and <b>18 in.</b> over just the overhang if no more than <b>4 ft</b> passes over it and it ends at a through-the-roof or above-the-roof raceway or support.</li>
+</ul>
+<h3>Other rules</h3>
+<ul>
+<li>Keep at least <b>6 ft</b> from <b>lightning protection conductors</b> where practicable ([[800.53]]).</li>
+<li>Metal entrance conduit must be bonded to the building grounding electrode system ([[800.49]]).</li>
+</ul>
+<h3>Bonding conductor [[750.100]]</h3>
+<ul>
+<li>Copper or other corrosion-resistant conductor; insulated, covered, or bare; solid or stranded.</li>
+<li>Not smaller than <b>14 AWG</b>, and it doesn't have to be larger than <b>6 AWG</b>.</li>
+<li>As short as practicable; in one- and two-family dwellings, not over <b>20 ft</b>.</li>
+</ul>`
     }
   ],
   questions: [
+    { l: 'comm', q: 'Communications cables passing over a roof need a vertical clearance of at least:', c: ['8 ft', '3 ft', '10 ft', '18 in.'], w: '800.44(B).', r: '800.44(B)' },
+    { l: 'comm', q: 'Communications cables should be kept at least ___ from lightning protection conductors where practicable.', c: ['6 ft', '2 ft', '10 ft', '12 in.'], w: '800.53.', r: '800.53' },
+    { l: 'comm', q: 'The communications bonding conductor must not be smaller than:', c: ['14 AWG', '10 AWG', '6 AWG', '12 AWG'], w: '750.100(A)(3): min 14 AWG, need not exceed 6 AWG.', r: '750.100' },
+    { l: 'comm', q: 'In a one- or two-family dwelling, the communications bonding conductor can be no longer than:', c: ['20 ft', '10 ft', '50 ft', '6 ft'], w: '750.100(A)(4).', r: '750.100' },
+    { l: 'comm', q: 'On a shared pole, communications cables go:', c: ['Below the power conductors where practicable', 'Above the power conductors', 'On the power cross-arm', 'Anywhere'], w: '800.44(A)(1)-(2).', r: '800.44' },
+    { l: 'comm', q: 'Power conductors running above a communications drop need at least ___ separation in the span.', c: ['12 in.', '40 in.', '6 in.', '8 ft'], w: '800.44(A)(4): 12 in. in the span, 40 in. at the pole.', r: '800.44' },
     { l: 'mh', q: 'A mobile home\'s power supply is no more than one listed mobile home feeder assembly rated:', c: ['50 A', '30 A', '100 A', '60 A'], w: '550.10(A).', r: '550.10(A)' },
     { l: 'mh', q: 'A mobile home with gas heat and gas cooking may use a listed power-supply cord rated:', c: ['40 A', '30 A', '50 A', '60 A'], w: '550.10(A) Exception No. 1.', r: '550.10(A)' },
     { l: 'mh', q: 'The mobile home cord plug is:', c: ['3-pole, 4-wire, grounding, 50 A, 125/250 V', '2-pole, 3-wire, 30 A, 125 V', '4-pole, 5-wire, 50 A, 208 V', '2-pole, 30 A, 250 V'], w: '550.10(C).', r: '550.10(C)' },
