@@ -290,7 +290,7 @@ const EXAM = [
   ['Services, service equipment, separately derived systems', ['service', 'ground/service', 'ground/electrodes', 'ground/gec', 'ch1/fault', 'ch5/temp', 'r:450', 'r:Table 450', 'ground2/systems', 'ground2/service', 'equip2/xfmr'], 6],
   ['Feeders', ['branch/commercial', 'ocpd/taps', 'r:215', 'r:225'], 3],
   ['Branch circuits and conductors', ['branch', 'ocpd/protect', 'ch3/wire', 'ground/egc', 'ground2/equipment', 'ground2/replace'], 10],
-  ['Wiring methods and materials', ['ch3', 'support', 'names/raceways', 'names/fittings', 'names/boxes', 'names/cables', 'ground/bonding', 'equip/cords', 'equip/panels', 'cables'], 10],
+  ['Wiring methods and materials', ['ch3', 'support', 'names/raceways', 'names/fittings', 'names/boxes', 'names/cables', 'ground/bonding', 'equip/cords', 'equip/panels', 'cables', 'raceways2'], 10],
   ['Equipment and devices', ['equip', 'motors/ac', 'ch1/workspace', 'ch1/connections', 'ch1/markings', 'ch1/guarding', 'ocpd/ratings', 'ocpd/location', 'equip2'], 10],
   ['Motors and generators', ['motors/flc', 'motors/conductors', 'motors/ocpd', 'motors/gen', 'extra/machinery'], 5],
   ['Control devices and disconnecting means', ['motors/disconnect', 'motors/controllers', 'service/disconnect', 'extra/icp'], 1],
