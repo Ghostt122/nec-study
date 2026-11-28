@@ -70,16 +70,56 @@
 [[photo:offset-box]]`
     },
     {
-      id: 'saddle', title: 'Saddles',
+      id: 'saddle', title: '3-point saddles, step by step',
       html: `
-<h3>3-point saddle</h3>
-<p>Crosses over a small obstacle (another pipe) and comes back to the same line. One 45° center bend and two 22½° outer bends.</p>
+<p>A 3-point saddle hops over something small and round, like another pipe, and comes back down to the <b>same line</b>. It has three bends: a big one in the middle and two half-size ones on each side. How you bend it is trade practice, not in the NEC. The code only limits how you bend (see the bottom of this lesson).</p>
+<svg viewBox="0 0 340 130" role="img" aria-label="3-point saddle: outer mark B, center mark A over the obstacle, outer mark C" style="width:100%;max-width:520px;display:block;margin:10px auto">
+<circle cx="170" cy="100" r="13" fill="none" style="stroke:var(--dim)" stroke-width="2"/>
+<text x="170" y="125" font-size="10" text-anchor="middle" fill="currentColor">obstacle (H high)</text>
+<path d="M10 98 L110 98 L170 73 L230 98 L330 98" fill="none" style="stroke:var(--accent)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="currentColor" font-size="11" text-anchor="middle">
+<line x1="110" y1="104" x2="110" y2="114" stroke="currentColor"/><text x="110" y="124">B</text>
+<line x1="170" y1="58" x2="170" y2="66" stroke="currentColor"/><text x="170" y="52">A (center)</text>
+<line x1="230" y1="104" x2="230" y2="114" stroke="currentColor"/><text x="230" y="124">C</text>
+<text x="112" y="86" font-size="10">22½°</text><text x="200" y="66" font-size="10">45°</text><text x="228" y="86" font-size="10">22½°</text>
+<text x="30" y="90" font-size="10">pipe end →</text></g></svg>
+<h3>The shape</h3>
+<ul>
+<li><b>B</b>: the pipe tips up 22½°.</li>
+<li><b>A</b> (center, right over the obstacle): the pipe turns down 45°. That's double the outer bends, so it goes from 22½° up to 22½° down.</li>
+<li><b>C</b>: the pipe turns back up 22½° and runs level again, in line with where it started.</li>
+</ul>
+<p>Up 22½° + down 22½° = back to level. That's why the center bend is twice the outer bends.</p>
+<h3>The numbers (45° center)</h3>
+<div class="tablewrap"><table>
+<tr><th>What</th><th>Rule</th></tr>
+<tr><td>Center mark A</td><td>Distance from the pipe end to the <b>center</b> of the obstacle + <b>3/16" for every inch</b> of obstacle height (shrink)</td></tr>
+<tr><td>Outer marks B and C</td><td><b>2½ × the height</b>, measured from A, one on each side</td></tr>
+</table></div>
+<p>Why add shrink to A? Bending pulls the pipe in a little. Moving the center mark ahead by the shrink makes the hump land right over the obstacle.</p>
+<h3>Bend it</h3>
 <ol>
-<li>Measure to the <b>center</b> of the obstacle. Add shrink: <b>3/16" per inch</b> of obstacle height. That's the center mark.</li>
-<li>Outer marks: <b>2½ × the height</b> on each side of the center mark.</li>
-<li>Bend 45° at the center mark using the <b>teardrop/notch</b>. Then roll and bend 22½° at each outer mark, both in the opposite direction to the center bend.</li>
+<li>Mark A, B, and C all the way around the pipe.</li>
+<li><b>Bend 1, center (A):</b> put mark A on your bender's <b>center-of-bend mark</b> (the teardrop or rim notch on most benders; check yours), not the arrow. Bend to <b>45°</b>.</li>
+<li><b>Bend 2, outer (B):</b> roll the pipe <b>180°</b> so this bend goes the <b>opposite way</b> from the center bend. Line mark B up with the <b>arrow</b> and bend <b>22½°</b>.</li>
+<li><b>Bend 3, outer (C):</b> take the pipe out and put the <b>other end</b> in the bender. Line mark C up with the arrow, keep it opposite to the center bend (same way as bend 2), and bend <b>22½°</b>.</li>
+<li>Lay it on the floor and sight down it. Both straight legs should be in one line, with no twist (dog-leg).</li>
 </ol>
-<div class="tip"><b>Example</b>2" pipe to cross, center 30" from the end. Center mark: 30 + (2 × 3/16) = 30⅜". Outer marks: 2 × 2.5 = 5" on each side, at 25⅜" and 35⅜".</div>
+<div class="tip"><b>Example</b>A 2" pipe to cross, its center 30" from the end.<br>Shrink: 2 × 3/16 = ⅜". Center mark A = 30 + ⅜ = <b>30⅜"</b>.<br>Outer spacing: 2 × 2½ = 5". B = 30⅜ − 5 = <b>25⅜"</b>, C = 30⅜ + 5 = <b>35⅜"</b>.<br>Bends: 45° at A on the center mark, then 22½° at B and C on the arrow, opposite the center bend.</div>
+<h3>A 60° center saddle</h3>
+<p>For a taller hump in less length, use 60° at the center and 30° at B and C. Then the shrink is <b>¼" per inch</b> of height and the outer marks are <b>2 × the height</b> from A.</p>
+<h3>Common mistakes</h3>
+<ul>
+<li>Bending an outer bend the <b>same way</b> as the center: the pipe ends up going the wrong way. Outer bends always go opposite the center.</li>
+<li>Putting the center mark on the <b>arrow</b> instead of the center-of-bend mark: the hump lands off-center.</li>
+<li>Forgetting the shrink: the hump lands short of the obstacle.</li>
+<li>Not keeping the pipe flat between bends: the legs twist out of line.</li>
+</ul>
+<h3>What the code says</h3>
+<ul>
+<li>Bends can't damage the pipe or reduce its inside diameter, and the radius can't be less than [[Ch9 Table 2]] ([[358.24(A)]]).</li>
+<li>A 45°/22½° saddle uses <b>90°</b> of the 360° you're allowed between pull points ([[358.24(B)]]); a 60°/30° saddle uses 120°.</li>
+</ul>
 <h3>4-point saddle</h3>
 <p>For wide obstacles (a duct or beam). It's two offsets back to back: up and over, then back down. Step by step in the next lesson.</p>`
     },
@@ -87,6 +127,16 @@
       id: 'saddle4', title: '4-point saddles, step by step',
       html: `
 <p>A 4-point saddle goes <b>up and over</b> something wide (a duct, beam, or a rack of pipe) and <b>comes back down</b> to the same line. It's just <b>two offsets</b> with the same depth and angle. All four bends use the same angle. Trade method, not an NEC rule.</p>
+<svg viewBox="0 0 340 125" role="img" aria-label="4-point saddle: marks 1 and 2 make the first offset up, marks 3 and 4 make the second offset back down" style="width:100%;max-width:520px;display:block;margin:10px auto">
+<rect x="145" y="64" width="88" height="34" fill="none" style="stroke:var(--dim)" stroke-width="2"/>
+<text x="189" y="85" font-size="10" text-anchor="middle" fill="currentColor">obstacle</text>
+<path d="M10 98 L70 98 L139 55 L239 55 L308 98 L332 98" fill="none" style="stroke:var(--accent)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="currentColor" font-size="11" text-anchor="middle">
+<text x="70" y="118">1</text><text x="139" y="44">2</text><text x="239" y="44">3</text><text x="308" y="118">4</text>
+<text x="104" y="118" font-size="9">offset up</text><text x="274" y="118" font-size="9">offset down</text>
+<text x="145" y="112" font-size="9">D →</text><text x="189" y="112" font-size="9">← W →</text>
+<text x="30" y="90" font-size="10">end</text></g></svg>
+<p>Bends 1 and 2 are the first offset (up). Bends 3 and 4 are the second offset (back down). Bends 2 and 3 sit at the near and far edges of the obstacle.</p>
 <p>You need three measurements: <b>D</b> = pipe end to the near edge of the obstacle, <b>H</b> = height to clear, <b>W</b> = width of the obstacle. Then from the offset table: the <b>multiplier</b> and <b>shrink per inch</b> for your angle.</p>
 <ol>
 <li><b>Shrink</b> for one offset = H × shrink per inch.</li>
@@ -100,6 +150,8 @@
 <div class="tip"><b>Example</b>½" EMT, obstacle 6" high and 12" wide, near edge 40" from the end, 30° bends (multiplier 2, shrink ¼" per inch).<br>Shrink = 6 × ¼ = 1½".<br>Mark 2 = 40 + 1½ = <b>41½"</b>. Mark 1 = 41½ − 12 = <b>29½"</b>.<br>Mark 3 = 40 + 12 + 1½ = <b>53½"</b>. Mark 4 = 53½ + 12 = <b>65½"</b>.<br>The whole saddle uses up 3" of pipe (two offsets × 1½").</div>
 <ul>
 <li>Shrink table values are rounded, so the bends land within about ⅛" of the target. Leave a little clearance over the obstacle.</li>
+<li><b>Which way?</b> Each offset is two bends in opposite directions: bend, slide to the next mark, roll the pipe 180°, bend. The second offset is a mirror of the first, so it brings the pipe back down to the starting line.</li>
+<li><b>Common mistakes:</b> not keeping all four bends in one flat plane (a dog-leg), forgetting the shrink (the saddle lands short), and using a different angle for one bend.</li>
 <li>Counting toward the 360° limit between pull points ([[358.24(B)]]): four 30° bends = <b>120°</b>. Four 45° bends = 180°. Use smaller angles when the run already has other bends.</li>
 </ul>`
     },
@@ -172,6 +224,12 @@
     { l: 'offset', q: 'A 6" offset at 30°. How much shrink?', c: ['1½"', '¾"', '2¼"', '3"'], w: '6 × ¼ = 1½".' },
     { l: 'offset', q: 'After making the first bend of an offset, before the second bend you:', c: ['Roll the pipe 180°', 'Roll the pipe 90°', 'Flip the bender upside down', 'Bend the same direction'], w: 'The second bend is the same angle in the opposite direction.' },
     { l: 'offset', q: 'Which offset angle has a multiplier of 6?', c: ['10°', '22½°', '30°', '60°'], w: '10° bends: multiplier about 6 (5.76). Good for small box offsets.' },
+    { l: 'saddle', q: 'In a 3-point saddle with a 45° center bend, how big are the two outer bends?', c: ['22½° each', '45° each', '10° each', '30° each'], w: 'The center bend is twice the outer bends: 22½° up + 22½° down.' },
+    { l: 'saddle', q: 'Which mark on the bender do you use for the center bend of a 3-point saddle?', c: ['The center-of-bend mark (teardrop or rim notch)', 'The arrow', 'The star', 'The degree scale'], w: 'Most benders have a center-of-bend mark for saddles; check yours.' },
+    { l: 'saddle', q: 'The outer bends of a 3-point saddle go:', c: ['The opposite way from the center bend', 'The same way as the center bend', 'Sideways', 'Either way'], w: 'Opposite the center so the pipe comes back to its starting line.' },
+    { l: 'saddle', q: 'A 3-point saddle (45° center) over a 3" obstacle: how far is each outer mark from the center mark?', c: ['7½"', '3"', '9"', '6"'], w: '2½ × 3 = 7½".' },
+    { l: 'saddle', q: 'A 3-point saddle (45° center) over a 4" obstacle whose center is 40" from the end. Where is the center mark?', c: ['40¾"', '40"', '39¼"', '41"'], w: 'Shrink 4 × 3/16 = ¾"; 40 + ¾ = 40¾".' },
+    { l: 'saddle', q: 'For a 60° center saddle, the outer marks are how far from the center mark?', c: ['2 × the height', '2½ × the height', '6 × the height', '1.4 × the height'], w: '60° center with 30° outer bends: 2 × height, shrink ¼" per inch.' },
     { l: 'saddle', q: 'A 3-point saddle uses which bends?', c: ['45° center, 22½° on each side', '30° center, 15° each side', '90° center, 45° each side', 'Two 45° bends'], w: 'Center 45°, outer bends 22½°.' },
     { l: 'saddle', q: 'For a 3-point saddle, outer marks are placed ___ the obstruction height from the center mark.', c: ['2½ ×', '2 ×', '1.4 ×', '6 ×'], w: '2.5 × height on each side.' },
     { l: 'saddle', q: 'Shrink for a 3-point saddle (45° center) is about ___ per inch of height.', c: ['3/16"', '1/4"', '1/16"', '1/2"'], w: '3/16" per inch of saddle height.' },
