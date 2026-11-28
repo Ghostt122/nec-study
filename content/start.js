@@ -148,30 +148,56 @@
     {
       id: 'exam', title: 'The journeyman exam',
       html: `
-<p>From TDLR's exam page and the PSI Candidate Information Bulletin (CIB). <b>Check TDLR:</b> the exam page says that since <b>March 11, 2025</b> the journeyman exam has <b>two separate parts, a knowledge portion and a calculations portion</b>, and that it is open book with the <b>2026 NEC</b>. The bulletin posted online in October 2026 was still the 2023-NEC edition and showed the older single-exam format below, so get the current bulletin from PSI for the new item counts and times.</p>
+<p>From the PSI Candidate Information Bulletin for TDLR, <b>updated 9/15/2026</b>. Effective September 1, 2026, the exams are based on the <b>2026 NEC</b>. Rules change, so check TDLR and PSI before you schedule.</p>
+<div class="tablewrap"><table>
+<tr><th>Part</th><th>Questions</th><th>Time</th><th>Pass</th></tr>
+<tr><td><b>NEC Knowledge</b></td><td>59 (3 unscored)</td><td>130 min</td><td>70%</td></tr>
+<tr><td><b>Calculations</b></td><td>26 (2 unscored)</td><td>110 min</td><td>70%</td></tr>
+</table></div>
 <ul>
-<li>Older single-exam format (CIB): <b>80 scored questions</b> plus 5 unscored ones, <b>240 minutes</b> (plus 20 for the unscored ones), <b>70% to pass</b>.</li>
-<li>Open book: your own soft-bound NEC.</li>
-<li>Unless a question says otherwise, <b>all conductors are copper</b>.</li>
-<li>The CIB says <b>don't apply code exceptions or optional calculation methods</b> (like the 120.82 optional dwelling calc) unless the question tells you to.</li>
-<li>Both the knowledge and calculations portions are multiple choice; TDLR requires <b>70%</b> to pass.</li>
+<li>You must pass <b>each part</b> with 70%. Unused time on one part does <b>not</b> carry over to the other.</li>
+<li>Fee: $78 for both parts; a retake is $78.</li>
+<li>Both parts are multiple choice. Unless a question says otherwise, <b>all conductors are copper</b>.</li>
+<li><b>Don't apply code exceptions or optional calculation methods</b> unless the question tells you to.</li>
+<li>Calculators: only silent, battery-powered, non-programmable ones without paper tape.</li>
 </ul>
-<h3>What's on it (scored items, from the CIB content outline)</h3>
+<h3>Your code book on test day</h3>
+<ul>
+<li>Open book: bring your own <b>soft-bound</b> 2026 NEC. No loose-leaf, spiral, or ring-bound copies, and <b>no NEC Handbook</b>.</li>
+<li>You <b>can</b> highlight, underline, and write notes in it <b>before</b> the exam.</li>
+<li>Tabs must be <b>permanent index tabs made or provided by the NEC publisher</b>. No homemade tabs, and no extra paper taped or stapled in.</li>
+<li>You can't write in or mark the book <b>during</b> the exam.</li>
+</ul>
+<h3>Knowledge part (56 scored)</h3>
 <div class="tablewrap"><table>
 <tr><th>Subject</th><th>#</th></tr>
-<tr><td>Wiring methods &amp; materials</td><td><b>18</b></td></tr>
-<tr><td>Branch circuit calculations &amp; conductors</td><td><b>15</b></td></tr>
-<tr><td>Electrical equipment &amp; devices</td><td>10</td></tr>
-<tr><td>Services, service equipment &amp; separately derived systems</td><td>9</td></tr>
-<tr><td>Special occupancies, equipment &amp; conditions</td><td>9</td></tr>
-<tr><td>Definitions, calculations, theory &amp; plans</td><td>6</td></tr>
-<tr><td>Motors &amp; generators</td><td>5</td></tr>
+<tr><td>Branch circuits and conductors (GFCI/AFCI, OCPD, conductors, grounding and bonding conductors)</td><td><b>10</b></td></tr>
+<tr><td>Wiring methods and materials (raceways, cable tray, boxes, cabinets and panels, cables and cords, underground)</td><td><b>10</b></td></tr>
+<tr><td>Equipment and devices (receptacles, switches, luminaires, A/C and heating, appliances, workspace)</td><td><b>10</b></td></tr>
+<tr><td>Services, service equipment, separately derived systems (fault current, temporary wiring, grounding, transformers)</td><td>6</td></tr>
+<tr><td>Special occupancies (pools, RVs, mobile homes, marinas, data processing, communications, emergency systems)</td><td>6</td></tr>
+<tr><td>Motors and generators</td><td>5</td></tr>
 <tr><td>Feeders</td><td>3</td></tr>
-<tr><td>Control devices &amp; disconnecting means</td><td>3</td></tr>
-<tr><td>Renewable energy</td><td>2</td></tr>
+<tr><td>Definitions, theory, and plans</td><td>3</td></tr>
+<tr><td>Renewable energy (PV, EV chargers)</td><td>2</td></tr>
+<tr><td>Control devices and disconnecting means</td><td>1</td></tr>
 </table></div>
-<p>Wiring methods is the <b>biggest single chunk</b>, and it's the work you're doing right now: running pipe. Learning it on the job and in this app counts twice.</p>
-<div class="test"><b>Strategy</b>Go through once and answer everything you know fast. Flag the long lookups and calculations and come back. Never leave one blank.</div>`
+<h3>Calculations part (24 scored)</h3>
+<div class="tablewrap"><table>
+<tr><th>Subject</th><th>#</th></tr>
+<tr><td>Services (load calcs, service equipment, grounding, transformers)</td><td><b>4</b></td></tr>
+<tr><td>Branch circuit calcs, OCPD, conductors, grounding and bonding conductors</td><td><b>4</b></td></tr>
+<tr><td>Feeders (load calcs, OCPD)</td><td>3</td></tr>
+<tr><td>Special occupancies (RVs, mobile homes, marinas, data processing, misc. equipment)</td><td>3</td></tr>
+<tr><td>Theory</td><td>2</td></tr>
+<tr><td>Raceways and boxes</td><td>2</td></tr>
+<tr><td>A/C, refrigeration, heating, appliances</td><td>2</td></tr>
+<tr><td>Motors and generators</td><td>2</td></tr>
+<tr><td>Control devices and disconnecting means</td><td>1</td></tr>
+<tr><td>EV chargers and PV</td><td>1</td></tr>
+</table></div>
+<p>The <a href="#/calc">Calculation trainer</a> and the two mock exams in Practice follow these outlines.</p>
+<div class="test"><b>Strategy</b>About 2 minutes a question on knowledge and 4 on calculations. Answer everything you know fast, flag the long lookups, and come back. Never leave one blank.</div>`
     }
   ],
   questions: [
@@ -203,9 +229,15 @@
     { v: 1, l: 'texas', q: 'As an apprentice in Texas you may work under the general supervision of:', c: ['A Master, Journeyman, or Residential Wireman', 'Only a Master Electrician', 'Any other apprentice with more hours', 'Only the electrical contractor owner'], w: 'Per TDLR, apprentices work under the general supervision of a Master Electrician, Journeyman Electrician, or Residential Wireman.' },
     { v: 1, l: 'exam', q: 'Passing score on the Texas journeyman exam is:', c: ['70%', '75%', '80%', '65%'], w: 'TDLR: 70% or better to pass (each portion). Check the current PSI bulletin for item counts and times.' },
     { v: 1, l: 'exam', q: 'Unless the exam question says otherwise, conductors are assumed to be:', c: ['Copper', 'Aluminum', 'Copper-clad aluminum', 'Whatever is cheapest'], w: 'The PSI bulletin says all conductors are to be considered copper unless specifically noted.' },
-    { l: 'exam', q: 'Which subject area has the most questions on the Texas journeyman exam?', c: ['Wiring methods and materials', 'Motors and generators', 'Renewable energy', 'Feeders'], w: 'Wiring methods and materials: 18 of 80 scored items in the CIB content outline (check the current bulletin for the split-exam outline).' },
+    { l: 'exam', q: 'How long is the NEC Knowledge part?', c: ['130 minutes', '110 minutes', '240 minutes', '60 minutes'], w: 'PSI bulletin: 59 items, 130 minutes.' },
+    { l: 'exam', q: 'How long is the Calculations part?', c: ['110 minutes', '130 minutes', '240 minutes', '90 minutes'], w: 'PSI bulletin: 26 items, 110 minutes.' },
+    { l: 'exam', q: 'Which code book tabs are allowed in the exam?', c: ['Permanent tabs made or provided by the NEC publisher', 'Any tabs you make yourself', 'Sticky notes', 'No tabs of any kind'], w: 'PSI bulletin: homemade, DIY, or non-NEC tabs are not permitted.' },
+    { l: 'exam', q: 'Can you highlight and write notes in your NEC before the exam?', c: ['Yes, before the exam (not during it)', 'No, the book must be clean', 'Only highlighting, no notes', 'Only during the exam'], w: 'PSI bulletin: highlighted, underlined, and notes allowed before the exam; no marking during it.' },
+    { l: 'exam', q: 'Can you bring the NEC Handbook into the exam?', c: ['No', 'Yes', 'Only the 2026 edition', 'Only if soft-bound'], w: 'PSI bulletin: the NEC Handbook is not allowed.' },
+    { l: 'exam', q: 'If you finish the Knowledge part early, the leftover time:', c: ['Does not carry over to the Calculations part', 'Is added to the Calculations part', 'Can be used at the end', 'Is added to a retake'], w: 'PSI bulletin: time does not roll over.' },
+    { l: 'exam', q: 'On the Knowledge part, which subjects have the most questions (10 each)?', c: ['Branch circuits, wiring methods, and equipment', 'Motors, feeders, and renewable energy', 'Services and special occupancies', 'Definitions and theory'], w: 'PSI bulletin (9/15/2026): 10 items each.' },
     { l: 'exam', q: 'On the Texas exam, should you apply code exceptions or optional calculation methods?', c: ['Only if the question tells you to', 'Always, they give smaller answers', 'Only exceptions, never optional calcs', 'Only optional calcs, never exceptions'], w: 'PSI Candidate Information Bulletin: don\'t consider exceptions or optional calculation methods unless the question specifically directs you to.' },
-    { l: 'exam', q: 'Since March 11, 2025, TDLR says the journeyman exam is made up of:', c: ['A knowledge portion and a calculations portion', 'One 100-question exam', 'A written exam and a hands-on practical', 'An oral exam'], w: 'TDLR exam page. Check the current PSI bulletin for item counts and times.' },
+    { l: 'exam', q: 'The Texas journeyman exam is made up of:', c: ['A knowledge portion and a calculations portion', 'One 100-question exam', 'A written exam and a hands-on practical', 'An oral exam'], w: 'A 59-question NEC Knowledge part and a 26-question Calculations part; pass each with 70%.' },
     { v: 1, l: 'layout', q: 'In the 2026 NEC, Chapters 5 through 8 may supplement or modify the requirements in:', c: ['Chapters 1 through 8', 'Chapters 1 through 4 only', 'Chapter 9 only', 'Nothing; they stand alone'], w: '90.3 (2026). Figure 90.3 shows Chapter 8 (communications) now in the same group as 5–7.', r: '90.3' },
     { v: 1, l: 'words', q: '"Accessible" as applied to equipment means:', c: ['Capable of being reached for operation, renewal, and inspection', 'Reachable without tools or ladders', 'Not permanently closed in by the building finish', 'Behind a locked door'], w: 'Article 100. "Not closed in by the finish" is the wiring-methods meaning; "without tools or ladders" is readily accessible.', r: 'Art 100' },
     { v: 1, t: 'find', l: 'finding', q: 'Where are the official definitions located?', c: ['Article 100', 'Article 90', 'Article 110', 'Chapter 9'], w: 'Article 100 has the definitions, in alphabetical order.', r: 'Art 100' },

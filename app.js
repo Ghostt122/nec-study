@@ -169,7 +169,7 @@ function route() {
   (views[name] || views.home)(parts.slice(1).map(decodeURIComponent), new URLSearchParams(query));
   if (name !== 'page') window.scrollTo(0, 0);
 }
-const TAB_OF = { m: 'learn', l: 'learn', doc: 'learn', quiz: 'practice', cards: 'practice', page: 'book' };
+const TAB_OF = { m: 'learn', l: 'learn', doc: 'learn', study: 'learn', quiz: 'practice', cards: 'practice', calc: 'practice', page: 'book' };
 addEventListener('hashchange', route);
 
 function moduleStats(m) {
@@ -191,6 +191,9 @@ views.home = () => {
       <div style="text-align:center"><div style="font-size:26px">🔥 ${st}</div><div class="dim small">day streak</div></div></div>
       <a class="btn primary" href="#/cards/review">${due + nw ? '5-minute review' : 'Nothing due — quick mixed quiz'}</a>
     </div>
+    <div class="card"><b>Study program</b><div class="dim small">Each section: read it slowly, then drill until every question is mastered.</div>
+      <a class="btn primary" href="#/study/${(nextStudy() || MODULES[0]).id}">${nextStudy() ? 'Continue: ' + esc(nextStudy().title) : 'Review mastered sections'}</a>
+      <a class="btn" href="#/study">All sections</a></div>
     ${nx ? `<div class="card"><b>Up next</b><div class="dim small">${esc(nx.m.title)}</div>
       <a class="btn" href="#/l/${nx.m.id}/${nx.l.id}">${esc(nx.l.title)} →</a></div>` : ''}
     <h2>Your path</h2>
@@ -215,6 +218,7 @@ views.m = ([mid]) => {
     <div class="list">${m.lessons.map((l, i) => `
       <a class="item" href="#/l/${m.id}/${l.id}"><div class="ico">${prog.done[m.id + '/' + l.id] ? '<span class="check">✓</span>' : i + 1}</div>
       <div class="grow"><div class="t">${esc(l.title)}</div><div class="s">${lessonQs(m.id, l.id).length} questions</div></div></a>`).join('')}</div>
+    <a class="btn primary" href="#/study/${m.id}">🎯 Master this section (learn → drill)</a>
     <a class="btn" href="#/quiz/module/${m.id}">Quiz the whole section</a>`;
 };
 
@@ -237,13 +241,15 @@ views.practice = () => {
   const due = dueQs().length, finds = QUESTIONS.filter(q => q.t === 'find').length;
   app.innerHTML = `<h1>Practice</h1>
     <a class="btn primary" href="#/cards/review">Flashcard review (${due} due)</a>
+    <a class="btn primary" href="#/calc">🧮 Calculation trainer</a>
     <a class="btn" href="#/quiz/mixed">Quick quiz — 10 mixed</a>
     <a class="btn" href="#/quiz/find">Find it in the book (${finds} drills)</a>
     <a class="btn" href="#/quiz/missed">Redo ones I've missed</a>
-    <h2>Timed test</h2>
-    <p class="dim small">The real Texas journeyman exam: 80 scored questions, 4 hours, 70% to pass, open book (your own soft-bound NEC). That's about 3 minutes a question.</p>
-    <a class="btn primary" href="#/quiz/mock">Full mock exam · 80 Q · 4 hr</a>
-    <p class="dim small">Questions are drawn to match the PSI outline: 18 wiring methods, 15 branch circuits, 10 equipment, 9 services, 9 special, 6 theory/calcs, 5 motors, 3 feeders, 3 disconnects, 2 renewable.</p>
+    <h2>Mock exam</h2>
+    <p class="dim small">The Texas journeyman exam (PSI bulletin updated 9/15/2026) has two parts, both open book with the 2026 NEC. You need 70% on each. New random questions every time.</p>
+    <a class="btn primary" href="#/quiz/mockk">Part 1: NEC Knowledge · 59 Q · 130 min</a>
+    <a class="btn primary" href="#/quiz/mockc">Part 2: Calculations · 26 Q · 110 min</a>
+    <p class="dim small">Questions follow the PSI outline. Knowledge: 10 branch circuits, 10 wiring methods, 10 equipment, 6 services, 6 special occupancies, 5 motors, 3 feeders, 3 definitions/theory, 2 PV/EV, 1 disconnects. Calculations: 4 services, 4 branch circuits, 3 feeders, 3 special occupancies, 2 each theory, raceways/boxes, A/C and appliances, motors, and 1 each disconnects, EV/PV. The real test adds a few unscored questions; so does this one. Unless a question says otherwise, conductors are copper, and don't use exceptions or optional methods unless the question tells you to.</p>
     <div class="grid2"><a class="btn" href="#/quiz/timed/20">20 Q · 60 min</a><a class="btn" href="#/quiz/timed/40">40 Q · 2 hr</a></div>
     <h2>By section</h2>
     <div class="list">${MODULES.map(m => `<a class="item" href="#/quiz/module/${m.id}"><div class="ico">${m.icon}</div>
@@ -277,43 +283,47 @@ views.cards = () => {
   show(false);
 };
 
-/* Texas journeyman exam outline (PSI bulletin): subject -> sources ("module" or "module/lesson") and item count */
+/* Texas journeyman exam, NEC Knowledge portion (PSI bulletin updated 9/15/2026): subject -> sources and scored item count.
+   Sources: "module", "module/lesson", or "r:" + start of the question's code reference. */
 const EXAM = [
-  ['Definitions, calculations, theory, plans', ['start/words', 'start/reading', 'calc/theory', 'calc/vd'], 6],
-  ['Services and separately derived systems', ['service', 'ground/service', 'ground/electrodes', 'ground/gec'], 9],
-  ['Feeders', ['branch/commercial', 'calc/commercial', 'ocpd/taps'], 3],
-  ['Branch circuits and conductors', ['branch', 'calc/derate', 'calc/dwelling', 'ch3/wire', 'ocpd/protect'], 15],
-  ['Wiring methods and materials', ['ch3', 'support', 'names/raceways', 'names/fittings', 'names/boxes', 'ground/egc', 'ground/bonding', 'calc/fill'], 18],
-  ['Equipment and devices', ['equip', 'ch1', 'ocpd/ratings', 'ocpd/location'], 10],
-  ['Motors and generators', ['motors/flc', 'motors/conductors', 'motors/ocpd', 'motors/gen'], 5],
-  ['Control devices and disconnecting means', ['motors/disconnect', 'motors/ac', 'service/disconnect'], 3],
-  ['Special occupancies, equipment, conditions', ['ch5', 'ch6/pools1', 'ch6/pools2', 'ch6/other', 'ch7/emergency', 'ch7/lowvolt', 'ch7/comm'], 9],
-  ['Renewable energy', ['ch6/pv', 'ch7/interconnect'], 2]
+  ['Definitions, theory, plans', ['start/words', 'start/reading', 'ch1/basics', 'ch1/art90', 'calc/theory'], 3],
+  ['Services, service equipment, separately derived systems', ['service', 'ground/service', 'ground/electrodes', 'ground/gec', 'ch1/fault', 'ch5/temp', 'r:450', 'r:Table 450'], 6],
+  ['Feeders', ['branch/commercial', 'ocpd/taps', 'r:215', 'r:225'], 3],
+  ['Branch circuits and conductors', ['branch', 'ocpd/protect', 'ch3/wire', 'ground/egc'], 10],
+  ['Wiring methods and materials', ['ch3', 'support', 'names/raceways', 'names/fittings', 'names/boxes', 'names/cables', 'ground/bonding', 'equip/cords', 'equip/panels', 'cables'], 10],
+  ['Equipment and devices', ['equip', 'motors/ac', 'ch1/workspace', 'ch1/connections', 'ch1/markings', 'ch1/guarding', 'ocpd/ratings', 'ocpd/location', 'equip2'], 10],
+  ['Motors and generators', ['motors/flc', 'motors/conductors', 'motors/ocpd', 'motors/gen', 'extra/machinery'], 5],
+  ['Control devices and disconnecting means', ['motors/disconnect', 'service/disconnect', 'extra/icp'], 1],
+  ['Special occupancies, equipment, conditions', ['ch5', 'ch6', 'ch7', 'extra/caps', 'extra/busway', 'motors/batt', 'special'], 6],
+  ['Renewable energy (PV, EV)', ['ch6/pv', 'ch7/interconnect', 'r:625', 'r:690', 'r:705'], 2]
 ];
+const knowledgeQ = q => q.t !== 'find' && !q.gen && !['calc', 'bend', 'map'].includes(q.m) && !modById(q.m)?.pack && !/[×÷]/.test(q.w || '');
+const inSrc = (q, src) => src.some(s => s.startsWith('r:') ? (q.r || '').startsWith(s.slice(2)) : s === q.m || s === q.m + '/' + q.l);
 function mockExam() {
-  const used = new Set(), out = [];
-  for (const [, src, n] of EXAM) {
-    const pool = shuffle(QUESTIONS.filter(q => q.t !== 'find' && !used.has(q.id) && src.some(s => s === q.m || s === q.m + '/' + q.l)));
-    for (const q of pool.slice(0, n)) { used.add(q.id); out.push(q); }
+  const used = new Set(), out = [], pool = QUESTIONS.filter(knowledgeQ);
+  // Renewable and other narrow subjects first, so broad sources don't use up their questions
+  for (const [, src, n] of EXAM.slice().sort((a, b) => a[1].length - b[1].length)) {
+    for (const q of shuffle(pool.filter(q => !used.has(q.id) && inSrc(q, src))).slice(0, n)) { used.add(q.id); out.push(q); }
   }
-  // top up from anything left if a subject ran short
-  for (const q of shuffle(QUESTIONS.filter(q => q.t !== 'find' && !used.has(q.id)))) { if (out.length >= 80) break; out.push(q); }
+  for (const q of shuffle(pool.filter(q => !used.has(q.id)))) { if (out.length >= 59) break; out.push(q); } // + 3 like the unscored items
   return shuffle(out);
 }
 
 /* multiple-choice quiz / timed test */
 views.quiz = ([kind, a, b]) => {
-  let pool, title, timed = 0;
+  let pool, title, timed = 0, mins = 0;
   if (kind === 'lesson') { pool = lessonQs(a, b); title = 'Lesson quiz'; prog.done[a + '/' + b] ||= Date.now(); save(); }
   else if (kind === 'module') { pool = QUESTIONS.filter(q => q.m === a); title = modById(a)?.title; }
   else if (kind === 'find') { pool = QUESTIONS.filter(q => q.t === 'find'); title = 'Find it in the book'; }
   else if (kind === 'missed') { pool = QUESTIONS.filter(q => prog.q[q.id] && prog.q[q.id].b === 0); title = 'Missed questions'; }
   else if (kind === 'timed') { timed = +a || 20; pool = QUESTIONS; title = `Timed test · ${timed} Q`; }
-  else if (kind === 'mock') { timed = 80; pool = mockExam(); title = 'Mock exam · 80 Q'; }
+  else if (kind === 'mock' || kind === 'mockk') { timed = 59; mins = 130; pool = mockExam(); title = 'Mock · NEC Knowledge'; }
+  else if (kind === 'mockc') { timed = 26; mins = 110; pool = shuffle(window.CALC.calcExam()); title = 'Mock · Calculations'; }
   else { pool = QUESTIONS; title = 'Mixed quiz'; }
-  const list = kind === 'mock' ? pool : shuffle(pool).slice(0, timed || (kind === 'lesson' ? 99 : 10));
+  const list = mins ? pool : shuffle(pool).slice(0, timed || (kind === 'lesson' ? 99 : 10));
   if (!list.length) { app.innerHTML = `<h1>${esc(title || 'Quiz')}</h1><p>Nothing here yet.</p><a class="btn" href="#/practice">Back</a>`; return; }
-  const answers = [], end = timed ? Date.now() + timed * 3 * 60e3 : 0;
+  const answers = [], end = timed ? Date.now() + (mins || timed * 3) * 60e3 : 0;
+  const why = q => q.gen ? refs(q.w) : refs(esc(q.w || ''));
   let i = 0, tick;
   const finish = () => {
     clearInterval(tick);
@@ -324,7 +334,7 @@ views.quiz = ([kind, a, b]) => {
         <div><b>${x?.ok ? '✓' : '✗'}</b> ${esc(q.q)}</div>
         ${x && !x.ok ? `<div class="small" style="color:var(--bad)">You: ${esc(x.pick ?? '(no answer)')}</div>` : ''}
         <div class="small" style="color:var(--good)">${esc(q.c[0])}</div>
-        <div class="small dim">${refs(esc(q.w || ''))}</div>${q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : ''}</div>`; }).join('')}
+        <div class="small dim">${why(q)}</div>${q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : ''}</div>`; }).join('')}
       <a class="btn primary" href="#/practice">Done</a>`;
   };
   const show = () => {
@@ -339,10 +349,10 @@ views.quiz = ([kind, a, b]) => {
     app.querySelectorAll('.choice').forEach(btn => btn.addEventListener('click', () => {
       if (answers[i]) return;
       const ok = btn.dataset.o === q.c[0];
-      answers[i] = { ok, pick: btn.dataset.o }; grade(q, ok);
+      answers[i] = { ok, pick: btn.dataset.o }; if (q.id) grade(q, ok);
       if (timed) { i++; return show(); }
       app.querySelectorAll('.choice').forEach(x => x.classList.add(x.dataset.o === q.c[0] ? 'right' : x === btn ? 'wrong' : 'x'));
-      $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Right' : '✗ Not quite'}</b><p>${refs(esc(q.w || ''))}</p>
+      $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Right' : '✗ Not quite'}</b><p>${why(q)}</p>
         ${q.r ? `<button class="ref" data-ref="${esc(q.r)}">Read it: ${esc(refLabel(q.r))}</button>` : ''}</div>
         <button class="btn primary" id="nx">${i + 1 < list.length ? 'Next' : 'See score'}</button>`;
       $('#nx').addEventListener('click', () => { i++; show(); });
@@ -360,6 +370,120 @@ views.quiz = ([kind, a, b]) => {
     }
   };
   show();
+};
+
+/* ---------- study program: read each lesson slowly, then drill until every question is mastered ---------- */
+const MASTER = 2; // right this many times in a row = mastered
+prog.st ||= {};
+const studyQs = m => QUESTIONS.filter(q => q.m === m.id);
+function studyState(m) {
+  const st = prog.st[m.id] ||= { i: 0, f: -1, m: {} };
+  const qs = studyQs(m), mastered = qs.filter(q => (st.m[q.id] || 0) >= MASTER).length;
+  return { st, qs, mastered, learning: st.i < m.lessons.length, done: st.i >= m.lessons.length && mastered === qs.length };
+}
+function nextStudy() { return MODULES.find(m => m.lessons.length && !studyState(m).done); }
+
+views.study = ([mid]) => {
+  if (!mid) {
+    app.innerHTML = `<h1>Study program</h1><p class="dim">Go section by section. Each one: read every lesson and its key facts slowly, then drill until you've answered every question right ${MASTER} times in a row.</p>
+      <div class="list">${MODULES.filter(m => m.lessons.length).map(m => { const x = studyState(m);
+        const s = x.done ? '✓ Mastered' : x.learning ? `Learning: lesson ${x.st.i + 1} of ${m.lessons.length}` : `Drilling: ${x.mastered}/${x.qs.length} mastered`;
+        const pct = x.done ? 100 : x.learning ? Math.round(x.st.i / m.lessons.length * 50) : 50 + Math.round(x.mastered / Math.max(1, x.qs.length) * 50);
+        return `<a class="item" href="#/study/${m.id}"><div class="ico">${x.done ? '<span class="check">✓</span>' : m.icon}</div><div class="grow">
+          <div class="t">${esc(m.title)}</div><div class="s">${s}</div><div class="bar"><i style="width:${pct}%"></i></div></div></a>`; }).join('')}</div>`;
+    return;
+  }
+  const m = modById(mid); if (!m) return views.study([]);
+  const x = studyState(m), st = x.st, head = sub => `<div class="row"><a href="#/study" class="dim grow">← Study program</a></div>
+    <div class="dim small">${m.icon} ${esc(m.title)} · ${sub}</div>`;
+  const go = () => views.study([mid]);
+  if (x.learning) {
+    const l = m.lessons[st.i], facts = lessonQs(m.id, l.id);
+    const nextLesson = () => { prog.done[m.id + '/' + l.id] ||= Date.now(); st.i++; st.f = -1; save(); go(); window.scrollTo(0, 0); };
+    if (st.f < 0) {
+      app.innerHTML = `${head(`Lesson ${st.i + 1} of ${m.lessons.length}`)}<div class="bar"><i style="width:${Math.round(st.i / m.lessons.length * 100)}%"></i></div>
+        <h1>${esc(l.title)}</h1><article class="lesson">${refs(l.html)}</article>
+        <p class="dim small">Take your time. Tap the section buttons to read the real code text.</p>
+        <button class="btn primary" id="go">${facts.length ? `I've read it → key facts (${facts.length})` : 'Next lesson →'}</button>`;
+      $('#go').onclick = () => { if (!facts.length) return nextLesson(); st.f = 0; save(); go(); window.scrollTo(0, 0); };
+      return;
+    }
+    const q = facts[st.f];
+    if (!q) return nextLesson();
+    app.innerHTML = `${head(`Lesson ${st.i + 1} of ${m.lessons.length} · key fact ${st.f + 1} of ${facts.length}`)}
+      <div class="bar"><i style="width:${Math.round((st.f + 1) / facts.length * 100)}%"></i></div>
+      <div class="card flash"><div class="q">${esc(q.q)}</div><div class="why"><b style="color:var(--good)">${esc(q.c[0])}</b><p>${refs(esc(q.w || ''))}</p>
+      ${q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : ''}</div></div>
+      <p class="dim small">Read the question and the answer out loud once. Look it up in the book if you're not sure why.</p>
+      <div class="grid2"><button class="btn" id="bk" ${st.f ? '' : 'disabled'}>← Back</button><button class="btn primary" id="nx">${st.f + 1 < facts.length ? 'Next fact →' : 'Done with this lesson →'}</button></div>
+      <a class="btn small" href="#/l/${m.id}/${l.id}">Re-read the lesson</a>`;
+    $('#nx').onclick = () => { st.f++; save(); if (st.f >= facts.length) nextLesson(); else { go(); window.scrollTo(0, 0); } };
+    $('#bk').onclick = () => { st.f = Math.max(0, st.f - 1); save(); go(); };
+    return;
+  }
+  if (x.done) {
+    const nx = nextStudy();
+    app.innerHTML = `${head('Mastered')}<h1>Section mastered ✓</h1><p>You answered all ${x.qs.length} questions right ${MASTER} times in a row. They're in your daily flashcard review now so you keep them.</p>
+      ${nx ? `<a class="btn primary" href="#/study/${nx.id}">Next section: ${esc(nx.title)} →</a>` : '<p>Every section is mastered. 🏆</p>'}
+      <button class="btn" id="again">Drill this section again</button><button class="btn" id="relearn">Start this section over (lessons too)</button>`;
+    $('#again').onclick = () => { st.m = {}; save(); go(); };
+    $('#relearn').onclick = () => { prog.st[m.id] = { i: 0, f: -1, m: {} }; save(); go(); };
+    return;
+  }
+  // drill: lowest mastery first, never the same card twice in a row
+  const left = x.qs.filter(q => (st.m[q.id] || 0) < MASTER), low = Math.min(...left.map(q => st.m[q.id] || 0));
+  const pool = left.filter(q => (st.m[q.id] || 0) === low && q.id !== st.last);
+  const q = pool.length ? pick1(pool) : left[0], opts = shuffle(q.c);
+  app.innerHTML = `${head(`Drill · ${x.mastered}/${x.qs.length} mastered`)}<div class="bar"><i style="width:${Math.round(x.mastered / x.qs.length * 100)}%"></i></div>
+    ${q.t === 'find' ? '<div class="dim small">📖 Where in the code?</div>' : ''}<div class="q">${esc(q.q)}</div>
+    ${opts.map(o => `<button class="btn choice" data-o="${esc(o)}">${esc(o)}</button>`).join('')}<div id="fb"></div>`;
+  app.querySelectorAll('.choice').forEach(btn => btn.addEventListener('click', () => {
+    if (app.querySelector('.choice.right')) return;
+    const ok = btn.dataset.o === q.c[0];
+    st.m[q.id] = ok ? (st.m[q.id] || 0) + 1 : 0; st.last = q.id; save(); grade(q, ok);
+    app.querySelectorAll('.choice').forEach(b => b.classList.add(b.dataset.o === q.c[0] ? 'right' : b === btn ? 'wrong' : 'x'));
+    $('#fb').innerHTML = `<div class="why"><b>${ok ? (st.m[q.id] >= MASTER ? '✓ Mastered' : '✓ Right, once more later to master it') : "✗ Not yet. It'll come back soon."}</b><p>${refs(esc(q.w || ''))}</p>
+      ${q.r ? `<button class="ref" data-ref="${esc(q.r)}">Read it: ${esc(refLabel(q.r))}</button>` : ''}</div><button class="btn primary" id="nx">Next →</button>`;
+    $('#nx').onclick = () => { go(); window.scrollTo(0, 0); };
+    $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }));
+};
+const pick1 = a => a[Math.random() * a.length | 0];
+
+/* ---------- calculation trainer ---------- */
+views.calc = ([id]) => {
+  const { G, CATS } = window.CALC;
+  if (!id) {
+    app.innerHTML = `<a href="#/practice" class="dim">← Practice</a><h1>Calculation trainer</h1>
+      <p class="dim">Every problem has new numbers each time. Try it, then tap <b>Show me how</b> to see every step with the code section. The tables come straight from the 2026 NEC.</p>
+      <a class="btn primary" href="#/calc/mix">Mixed practice (exam topics)</a>
+      ${Object.entries(CATS).map(([c, t]) => `<h2>${esc(t)}</h2><div class="list">${Object.values(G).filter(g => g.cat === c).map(g =>
+        `<a class="item" href="#/calc/${g.id}"><div class="grow"><div class="t">${esc(g.title)}</div></div></a>`).join('')}</div>`).join('')}
+      <p class="dim small">Also see the Calculations lessons in Learn for the full explanations.</p>`;
+    return;
+  }
+  const g = id === 'mix' ? pick1(Object.values(G).filter(g => g.cat !== 'bend')) : G[id];
+  if (!g) return views.calc([]);
+  const p = g.fn(), opts = shuffle(p.c), steps = `<ol class="steps">${p.steps.map(t => `<li>${refs(t)}</li>`).join('')}</ol>`;
+  app.innerHTML = `<div class="row"><a href="#/calc" class="dim grow">← Calculation trainer</a></div>
+    <div class="dim small">${esc(CATS[g.cat])} · ${esc(g.title)}</div><div class="q">${esc(p.q)}</div>
+    ${opts.map(o => `<button class="btn choice" data-o="${esc(o)}">${esc(o)}</button>`).join('')}
+    <button class="btn" id="how">Show me how</button><div id="fb"></div>`;
+  const next = () => { views.calc([id]); window.scrollTo(0, 0); };
+  const reveal = head => {
+    $('#how')?.remove();
+    $('#fb').innerHTML = `<div class="why">${head}<b>Step by step</b>${steps}${p.r ? `<button class="ref" data-ref="${esc(p.r)}">Read it: ${esc(p.r)}</button>` : ''}</div>
+      <button class="btn primary" id="nx">New problem →</button>`;
+    $('#nx').onclick = next;
+    $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+  $('#how').onclick = () => reveal('');
+  app.querySelectorAll('.choice').forEach(btn => btn.addEventListener('click', () => {
+    if (app.querySelector('.choice.right')) return;
+    const ok = btn.dataset.o === p.c[0];
+    app.querySelectorAll('.choice').forEach(b => b.classList.add(b.dataset.o === p.c[0] ? 'right' : b === btn ? 'wrong' : 'x'));
+    reveal(`<p><b>${ok ? '✓ Right' : '✗ Not quite. Answer: ' + esc(p.c[0])}</b></p>`);
+  }));
 };
 
 /* ---------- code book ---------- */
