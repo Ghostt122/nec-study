@@ -62,7 +62,12 @@
 [[fig:330-6]]
 [[fig:330-7]]
 [[fig:330-8]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4939]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'ac', title: 'AC cable (Article 320)',
@@ -92,7 +97,13 @@
 [[fig:320-4]]
 [[fig:320-5]]
 [[fig:320-6]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4936]]
+[[page2026:p2026_4938]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'nm', title: 'NM cable (Romex, Article 334)',
@@ -131,7 +142,13 @@
 [[fig:334-7]]
 [[fig:334-8]]
 [[fig:334-9]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4940]]
+[[page2026:p2026_4941]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'others', title: 'TC, SE/USE, UF, and MI cable',
@@ -165,7 +182,12 @@
 [[fig:338-2]]
 [[fig:340-1]]
 [[fig:340-2]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4942]]
+<!--HOLT2026_END-->`
     }
   ],
   questions: [

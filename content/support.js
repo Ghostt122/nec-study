@@ -57,7 +57,12 @@
 [[fig:300-51]]
 [[fig:300-52]]
 [[fig:300-53]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4932]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'emt', title: 'EMT, Rigid, and IMC',
@@ -95,7 +100,17 @@
 [[fig:358-6]]
 [[fig:358-7]]
 [[fig:358-8]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4943]]
+[[page2026:p2026_4944]]
+[[page2026:p2026_4945]]
+[[page2026:p2026_4946]]
+[[page2026:p2026_4955]]
+[[page2026:p2026_4956]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'pvc', title: 'PVC and ENT',
@@ -130,7 +145,14 @@
 [[fig:352-3]]
 [[fig:352-5]]
 [[fig:352-6]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4951]]
+[[page2026:p2026_4952]]
+[[page2026:p2026_4957]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'flex', title: 'Flex (FMC), Sealtite (LFMC), and LFNC',
@@ -160,7 +182,17 @@
 [[fig:348-3]]
 [[fig:350-1]]
 [[fig:350-2]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4947]]
+[[page2026:p2026_4948]]
+[[page2026:p2026_4949]]
+[[page2026:p2026_4950]]
+[[page2026:p2026_4953]]
+[[page2026:p2026_4954]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'cable', title: 'MC, AC, NM, and tray cable',
@@ -208,7 +240,14 @@
 [[fig:330-2]]
 [[fig:334-1]]
 [[fig:334-2]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4939]]
+[[page2026:p2026_4940]]
+[[page2026:p2026_4941]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'boxes', title: 'Supporting boxes (314.23)',

@@ -20,7 +20,12 @@
 [[fig:362-4]]
 [[fig:362-5]]
 [[fig:362-6]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4957]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'lfnc', title: 'Liquidtight flexible nonmetallic conduit, LFNC (Article 356)',
@@ -38,7 +43,13 @@
 [[fig:356-2]]
 [[fig:356-3]]
 [[fig:356-4]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4953]]
+[[page2026:p2026_4954]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'gutter', title: 'Auxiliary gutters (Article 366)',

@@ -131,6 +131,12 @@ const refs = html => html.replace(/\[\[([^\]]+)\]\]/g, (_, r) => {
     const p = window.PHOTOS?.[r.slice(6)];
     return p ? `<figure class="photo"><img src="img/${r.slice(6)}.webp" alt="${esc(p.cap.replace(/\[\[[^\]]+\]\]/g, ''))}" loading="lazy"><figcaption>${refs(esc(p.cap))}<small>Photo: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by)}, ${esc(p.lic)}</a>, resized</small></figcaption></figure>` : '';
   }
+  if (r.startsWith('page2026:')) {
+    const k = r.slice(9), p = window.HOLT2026?.[k];
+    if (!p) return '';
+    const secBtn = p.sec ? ` · <button class="ref" data-ref="${esc(p.sec)}">${esc(p.sec)}</button>` : '';
+    return `<figure class="holt holt2026"><img src="img/holt2026/${esc(k)}.webp" alt="${esc(p.caption)}" loading="lazy"><figcaption><small><b>2026 edition page ${p.page}</b>${secBtn}</small><div class="holt-note ok2026">${esc(p.caption)}</div></figcaption></figure>`;
+  }
   if (r.startsWith('fig:')) {
     const k = r.slice(4), h = window.HOLT?.[k];
     if (!h) return '';

@@ -26,7 +26,12 @@
 [[fig:300-13]]
 [[fig:300-14]]
 [[fig:300-15]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4932]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'underground', title: 'Underground (300.7)',
@@ -171,7 +176,12 @@
 [[fig:314-13]]
 [[fig:314-14]]
 [[fig:314-15]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4932]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'boxinstall', title: 'Installing boxes (314)',
@@ -221,7 +231,12 @@
 [[fig:314-23]]
 [[fig:314-24]]
 [[fig:314-25]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4932]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'wire', title: 'Wire: types, colors, and ampacity basics',
@@ -277,7 +292,12 @@
 [[fig:310-4]]
 [[fig:310-5]]
 [[fig:310-10]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4934]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'methods', title: 'Raceway articles: uses and limits',
@@ -329,7 +349,12 @@
 [[fig:300-3]]
 [[fig:300-4]]
 [[fig:300-5]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4934]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'pipe', title: 'Running pipe: bends, cuts, threads, fittings',
@@ -384,7 +409,19 @@
 [[fig:358-1]]
 [[fig:358-2]]
 [[fig:358-3]]
-<!--HOLT_FIGS_END-->`
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4943]]
+[[page2026:p2026_4944]]
+[[page2026:p2026_4945]]
+[[page2026:p2026_4946]]
+[[page2026:p2026_4951]]
+[[page2026:p2026_4952]]
+[[page2026:p2026_4955]]
+[[page2026:p2026_4956]]
+<!--HOLT2026_END-->`
     }
   ],
   questions: [
