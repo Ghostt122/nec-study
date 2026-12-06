@@ -195,6 +195,130 @@
 <!--HOLT2026_END-->`
     },
     {
+      id: 'framing', title: 'Through framing & protection from damage (300.6)',
+      html: `
+<p>Whenever you run through wood or steel, the code protects the <b>cable or raceway from screws and drywall nails</b>. These rules are in <b>300.6</b> in the 2026 NEC (they were 300.4 in older editions).</p>
+<h3>Through wood members ([[300.6(A)]])</h3>
+<ul>
+<li><b>Bored holes</b>: the <b>edge of the hole</b> must be at least <b>1¼ in.</b> from the edge of the stud, joist, or rafter.</li>
+<li>If you can't keep 1¼ in., install a <b>steel plate or bushing at least 1/16 in. (0.0625 in.) thick</b> that covers the wiring area.</li>
+<li><b>Notches in wood</b>: allowed if they don't weaken the building, but the cable/raceway <b>must be covered by a steel plate at least 1/16 in. thick</b> installed before the finish.</li>
+<li><b>Exception for pipe</b>: steel plates aren't required for RMC, IMC, rigid PVC, RTRC, or EMT. Those are stiff enough on their own.</li>
+<li>A <b>listed thinner plate</b> that gives equal or better protection is permitted.</li>
+</ul>
+<h3>Through metal framing ([[300.6(B)]])</h3>
+<ul>
+<li><b>NM cable or ENT</b> passing through holes or slots in metal studs: must be protected by <b>listed bushings or grommets</b> that cover all the metal edges. Grommets stay in place per 334.17.</li>
+<li>Where nails or screws could penetrate: steel sleeve, plate, or clip <b>at least 1/16 in. thick</b>.</li>
+</ul>
+<h3>Parallel to framing or furring strips ([[300.6(D)]])</h3>
+<ul>
+<li>The nearest outside surface of the cable or raceway must be at least <b>1¼ in.</b> from the nearest edge of the framing member. (Same 1¼ in. as bored holes.)</li>
+<li>If less than 1¼ in., install a steel plate, sleeve, or equivalent at least <b>1/16 in. thick</b>, OR fish the cable where support is impracticable.</li>
+<li><b>Exception for pipe</b>: RMC, IMC, rigid PVC, EMT don't need the plate.</li>
+</ul>
+<h3>Under roof decking ([[300.6(E)]])</h3>
+<ul>
+<li>Cables and raceways installed under a metal-corrugated sheet roof decking must be installed and supported so the nearest outside surface is at least <b>1½ in.</b> from the nearest surface of the roof decking.</li>
+<li>Does NOT apply to RMC or IMC.</li>
+</ul>
+<h3>NM 334.17, AC 320.17, MC 330.17</h3>
+<p>Each cable article has its own one-line "<b>Through or Parallel to Framing Members</b>" section that just points back to 300.6. The rules are the same for all three: <b>1¼ in. edge, 1/16 in. plate backup</b>.</p>
+<div class="job"><b>On the job</b>Drilling 2×4 walls? Center the hole (3½-inch stud, hole centered at 1¾ = plenty of edge room). Drilling 2×4 joists with a 1-inch hole near the face? You need a <b>nail plate</b>.</div>
+<div class="test"><b>Easy mix-ups</b><br>• 1¼ in. is the <b>edge distance</b>. 1/16 in. is the <b>steel plate thickness</b>.<br>• 1½ in. is the <b>roof decking</b> number. Don't confuse it with the 1¼ in. edge.<br>• The rule is <b>300.6</b> in 2026, not 300.4.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-15]]
+[[fig:300-16]]
+[[fig:300-17]]
+[[fig:300-18]]
+[[fig:300-19]]
+[[fig:300-20]]
+[[fig:300-21]]
+[[fig:300-22]]
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4932]]
+<!--HOLT2026_END-->`
+    },
+    {
+      id: 'attics', title: 'Accessible attics ([[320.23]] applies to AC, MC, NM)',
+      html: `
+<p>Articles 320 (AC), 330 (MC), and 334 (NM) all point to <b>320.23</b> for attic rules. Same three cables, one rule.</p>
+<h3>Across the top of framing members</h3>
+<ul>
+<li>Where cable runs <b>across the top of joists</b>, or across the face of rafters or studs within <b>7 ft of the floor</b>, protect it with <b>guard strips at least as tall as the cable</b>.</li>
+<li>If the attic is <b>not accessible</b> by permanent stairs or ladders, guard strips are only required within <b>6 ft of the scuttle hole</b> or attic entrance.</li>
+</ul>
+<h3>Parallel to framing members</h3>
+<ul>
+<li>Run alongside the side of rafters, studs, or joists: <b>no guard strips or running boards needed</b>.</li>
+<li>Must still comply with [[300.6(D)]] — keep 1¼ in. from the nearest edge or add a steel plate.</li>
+</ul>
+<div class="job"><b>On the job</b>Pulled-down ladder, dropped NM across the joists? You either need boards guarding the cable or you need to run it along the <b>sides</b> of the joists with the 1¼ in. clearance.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:320-5]]
+[[fig:320-6]]
+[[fig:320-7]]
+[[fig:330-5]]
+[[fig:330-6]]
+[[fig:334-14]]
+[[fig:334-15]]
+[[fig:334-16]]
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4939]]
+[[page2026:p2026_4940]]
+<!--HOLT2026_END-->`
+    },
+    {
+      id: 'nmexposed', title: 'NM exposed, floor, basement ([[334.15]])',
+      html: `
+<p>Exposed NM has its own rules in <b>334.15</b>.</p>
+<h3>Follow the surface</h3>
+<ul>
+<li><b>Closely follow</b> the surface of the building finish or running boards.</li>
+</ul>
+<h3>Protection from physical damage ([[334.15(B)]])</h3>
+<ul>
+<li>Where subject to damage, protect with <b>RMC, IMC, EMT, Schedule 80 PVC</b>, RTRC marked <b>-XW</b>, or other approved means.</li>
+<li><b>Passing through a floor</b>: the cable must be enclosed in one of those raceways, extending at least <b>6 in. above the floor</b>.</li>
+<li><b>Abrasion</b>: a bushing or adapter at the point the cable enters and leaves the raceway.</li>
+</ul>
+<h3>Unfinished basements and crawl spaces ([[334.15(C)]])</h3>
+<ul>
+<li>Cable at angles with joists (perpendicular): secured to the lower edges of the joists directly, <b>only if it's at least two 6 AWG or three 8 AWG conductors</b>. Smaller cables must go through bored holes in joists or on running boards.</li>
+<li>NM on the wall of an unfinished basement: install in a listed conduit or tubing, or protect per 300.6.</li>
+<li>The <b>cable sheath</b> must extend <b>at least ¼ in. into the outlet, device, or junction box</b> through the conduit.</li>
+<li>The cable must be secured within <b>12 in.</b> of where it enters the conduit.</li>
+<li>Metal conduit, tubing, and metal outlet boxes used this way must be connected to an EGC per [[250.86]] and [[250.148]].</li>
+</ul>
+<div class="warn"><b>Watch out</b>12-2 NM on the bottom of an unfinished basement joist, perpendicular to the joists, is <b>not allowed</b>. 12-2 isn't "two 6 or three 8." Drill the joists or add a running board.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:334-8]]
+[[fig:334-9]]
+[[fig:334-11]]
+[[fig:334-12]]
+[[fig:334-13]]
+[[fig:334-17]]
+<!--HOLT_FIGS_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+<p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
+[[page2026:p2026_4940]]
+[[page2026:p2026_4941]]
+<!--HOLT2026_END-->`
+    },
+    {
       id: 'cable', title: 'MC, AC, NM, and tray cable',
       html: `
 <h3>MC cable [[330.30]]</h3>
@@ -301,6 +425,17 @@
 <tr><td>Flex/LFMC/LFNC/ENT/MC/AC to a luminaire or equipment (accessible ceiling)</td><td>6 ft</td></tr>
 <tr><td>AC at terminals for flexibility</td><td>2 ft</td></tr>
 <tr><td>Interlocked MC for flexibility/vibration</td><td>3 ft</td></tr>
+</table></div>
+<h3>Through-framing & attic cheat sheet</h3>
+<div class="tablewrap"><table>
+<tr><th>Rule</th><th>Number</th><th>Section</th></tr>
+<tr><td>Edge distance (bored hole / parallel to framing)</td><td><b>1¼ in.</b></td><td>[[300.6(A)]], [[300.6(D)]]</td></tr>
+<tr><td>Steel plate thickness</td><td><b>1/16 in.</b></td><td>[[300.6(A)]]</td></tr>
+<tr><td>Spacing under corrugated roof decking</td><td><b>1½ in.</b></td><td>[[300.6(E)]]</td></tr>
+<tr><td>Attic guard strips within ___ of floor (permanent stairs)</td><td><b>7 ft</b></td><td>[[320.23(A)]]</td></tr>
+<tr><td>Attic guard strips within ___ of scuttle hole (no stairs)</td><td><b>6 ft</b></td><td>[[320.23(A)]]</td></tr>
+<tr><td>NM through floor — raceway above floor at least</td><td><b>6 in.</b></td><td>[[334.15(B)]]</td></tr>
+<tr><td>NM in basement, directly on joist bottoms OK if at least</td><td><b>two 6 AWG or three 8 AWG</b></td><td>[[334.15(C)]]</td></tr>
 </table></div>`
     }
   ],
@@ -368,6 +503,38 @@
     { l: 'boxes', q: 'With no devices or luminaires in it, which enclosure may be supported by a single EMT alone?', c: ['An FS or FD single-gang box', 'A 4 in. square junction box', 'A 100 in³ pull box', 'A luminaire box'], w: '314.23(E) Exception: a conduit body no larger than the conduit, an FS/FD single-gang box, or an explosionproof box.', r: '314.23(E)' },
     { t: 'find', l: 'cheat', q: 'Where are the support rules for AC cable?', c: ['320.30', '330.30', '334.30', '336.30'], w: '320 AC, 330 MC, 334 NM, 336 TC.', r: '320.30' },
     { t: 'find', l: 'cheat', q: 'Where are the support rules for rigid metal conduit?', c: ['344.30', '342.30', '358.30', '352.30'], w: '342 IMC, 344 RMC, 352 PVC, 358 EMT.', r: '344.30' },
-    { t: 'find', l: 'cheat', q: 'Where are the support rules for metal wireways?', c: ['376.30', '392.30', '366.30', '300.13'], w: '376 metal wireways. 366 is auxiliary gutters, 392 is cable tray.', r: '376.30' }
+    { t: 'find', l: 'cheat', q: 'Where are the support rules for metal wireways?', c: ['376.30', '392.30', '366.30', '300.13'], w: '376 metal wireways. 366 is auxiliary gutters, 392 is cable tray.', r: '376.30' },
+
+    /* --- Through-framing & protection from damage (300.6) --- */
+    { l: 'framing', q: 'In 2026, the through-framing protection rule for cables and raceways is in:', c: ['300.6', '300.4', '334.17', '358.6'], w: '300.4 in older editions; renumbered to 300.6 in 2026.', r: '300.6' },
+    { l: 'framing', q: 'A cable or raceway through a bored hole in a wood stud must have the edge of the hole at least ___ from the edge of the stud.', c: ['1¼ in.', '1½ in.', '1 in.', '¾ in.'], w: '32 mm (1¼ in.) from the edges of the wood member.', r: '300.6(A)' },
+    { l: 'framing', q: 'Where you can\'t keep 1¼ in. of wood between the hole and the edge of the stud, you must install:', c: ['A steel plate or bushing at least 1/16 in. thick', 'Red tape around the stud', 'Nothing — the cable is fine', 'A 2x4 nail plate'], w: '1.6 mm (1/16 in.) steel plate.', r: '300.6(A)' },
+    { l: 'framing', q: 'A notch in a wood joist carrying NM cable requires:', c: ['A steel plate at least 1/16 in. thick installed before the finish', 'Nothing — notches are prohibited', 'Red electrical tape', 'A 1/4 in. aluminum plate'], w: '300.6(A)(2).', r: '300.6(A)' },
+    { l: 'framing', q: 'Which does NOT require a steel plate when through-framing protection is needed?', c: ['Rigid metal conduit (RMC)', 'NM cable', 'AC cable', 'MC cable'], w: 'Exception No. 1: RMC, IMC, rigid PVC, RTRC, and EMT don\'t need plates.', r: '300.6(A)' },
+    { l: 'framing', q: 'NM cable passing through metal studs must be protected by:', c: ['Listed bushings or grommets covering all metal edges', 'Nothing — the studs are smooth', 'Electrical tape', 'A 2x4 nail plate'], w: '300.6(B)(1).', r: '300.6(B)' },
+    { l: 'framing', q: 'A cable installed PARALLEL to a stud must be at least ___ from the nearest edge of the framing member.', c: ['1¼ in.', '1½ in.', '2 in.', '1 in.'], w: '300.6(D): 32 mm (1¼ in.).', r: '300.6(D)' },
+    { l: 'framing', q: 'A cable under corrugated roof decking must be installed and supported so the nearest outside surface is at least ___ from the roof decking.', c: ['1½ in.', '1¼ in.', '3 in.', '6 in.'], w: '300.6(E): 1½ in. Does not apply to RMC or IMC.', r: '300.6(E)' },
+
+    /* --- Attics --- */
+    { l: 'attics', q: 'NM cable run across the top of joists in an attic accessible by permanent stairs must be protected by:', c: ['Guard strips at least as tall as the cable', 'Running boards only', 'Nothing', 'Schedule 80 PVC'], w: '320.23(A)(1), applied to NM through 334.23.', r: '320.23' },
+    { l: 'attics', q: 'In an attic with ONLY a scuttle hole (no permanent stairs), guard strips for cables across the top of joists are required only within ___ of the attic entrance.', c: ['6 ft', '7 ft', '3 ft', '10 ft'], w: '320.23(A)(2).', r: '320.23' },
+    { l: 'attics', q: 'Guard strips over cable across the top of joists are required within 7 ft of:', c: ['The floor', 'The scuttle hole', 'Any wall', 'The roof peak'], w: '320.23(A)(1).', r: '320.23' },
+    { l: 'attics', q: 'MC cable installed in an accessible attic follows which attic rule?', c: ['320.23', '330.23', '334.23', 'There is none'], w: '330.23 just points to 320.23. Same rule applies to AC, MC, NM.', r: '320.23' },
+    { l: 'attics', q: 'NM cable installed parallel to the side of a rafter in an attic:', c: ['Needs no guard strips or running boards but must meet 300.6(D)', 'Must have guard strips', 'Must be in conduit', 'Is not allowed'], w: '320.23(B).', r: '320.23' },
+
+    /* --- NM exposed work --- */
+    { l: 'nmexposed', q: 'NM cable passing through a floor must be enclosed in a raceway extending at least ___ above the floor.', c: ['6 in.', '12 in.', '3 in.', '18 in.'], w: '334.15(B)(1)(b).', r: '334.15(B)' },
+    { l: 'nmexposed', v: 1, q: 'Which raceway is NOT listed as acceptable physical-damage protection for NM in 334.15(B)?', c: ['Schedule 40 PVC', 'RMC', 'IMC', 'EMT'], w: 'Schedule 80 PVC is listed; Schedule 40 is not.', r: '334.15(B)' },
+    { l: 'nmexposed', q: 'NM run at angles with the joists in an unfinished basement can be secured directly to the lower edges of joists only when it is at least:', c: ['Two 6 AWG or three 8 AWG conductors', 'Two 10 AWG', 'Any size', '12/2'], w: '334.15(C).', r: '334.15(C)' },
+    { l: 'nmexposed', q: 'In an unfinished basement, 12/2 NM run perpendicular to the joists must be:', c: ['Pulled through bored holes in the joists or installed on a running board', 'Stapled to the bottom of the joists', 'Protected only with guard strips', 'Not allowed at all'], w: '334.15(C): smaller than two 6 AWG or three 8 AWG must go through bored holes or on running boards.', r: '334.15(C)' },
+    { l: 'nmexposed', q: 'Where NM enters a conduit at a basement wall, the cable sheath must extend into the outlet, device, or junction box at least:', c: ['¼ in.', '6 in.', '12 in.', '1 in.'], w: '334.15(C).', r: '334.15(C)' },
+    { l: 'nmexposed', q: 'NM entering a conduit at a basement wall must be secured within ___ of the point where it enters the conduit.', c: ['12 in.', '18 in.', '6 in.', '3 ft'], w: '334.15(C).', r: '334.15(C)' },
+
+    /* find-it drills tying each cable article to its through-framing/attic pointer */
+    { t: 'find', l: 'cheat', q: 'Where is the through-framing rule for AC cable?', c: ['320.17', '300.6', '330.17', '334.17'], w: 'Each cable article has its own .17 that points back to 300.6.', r: '320.17' },
+    { t: 'find', l: 'cheat', q: 'Where is the through-framing rule for MC cable?', c: ['330.17', '300.6', '320.17', '334.17'], w: '330.17 points back to 300.6.', r: '330.17' },
+    { t: 'find', l: 'cheat', q: 'Where is the through-framing rule for NM cable?', c: ['334.17', '300.6', '320.17', '330.17'], w: '334.17 points back to 300.6.', r: '334.17' },
+    { t: 'find', l: 'cheat', q: 'Where is the accessible-attic rule for AC, MC, and NM cables?', c: ['320.23', '334.23', '330.23', '300.6'], w: '330.23 and 334.23 both point to 320.23.', r: '320.23' },
+    { t: 'find', l: 'cheat', q: 'Where is the NM-cable physical-damage protection rule?', c: ['334.15(B)', '300.6', '334.30', '300.13'], w: '334.15 Exposed Work, (B) Protection from Physical Damage.', r: '334.15(B)' }
   ]
 });
