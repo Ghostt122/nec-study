@@ -187,7 +187,7 @@ function route() {
   (views[name] || views.home)(parts.slice(1).map(decodeURIComponent), new URLSearchParams(query));
   if (name !== 'page') window.scrollTo(0, 0);
 }
-const TAB_OF = { m: 'learn', l: 'learn', doc: 'learn', study: 'learn', flash: 'learn', quiz: 'practice', cards: 'practice', calc: 'practice', page: 'book' };
+const TAB_OF = { m: 'learn', l: 'learn', doc: 'learn', study: 'learn', flash: 'learn', quiz: 'practice', cards: 'practice', calc: 'practice', race: 'practice', page: 'book' };
 addEventListener('hashchange', route);
 
 function moduleStats(m) {
@@ -420,6 +420,7 @@ views.practice = () => {
   app.innerHTML = `<h1>Practice</h1>
     <a class="btn primary" href="#/cards/review">Flashcard review (${due} due)</a>
     <a class="btn primary" href="#/calc">🧮 Calculation trainer</a>
+    <a class="btn primary" href="#/race">🏁 Code Lookup Race — open-book speed drill</a>
     <a class="btn" href="#/quiz/mixed">Quick quiz — 10 mixed</a>
     <a class="btn" href="#/quiz/find">Find it in the book (${finds} drills)</a>
     <a class="btn" href="#/quiz/missed">Redo ones I've missed</a>
@@ -662,6 +663,191 @@ views.calc = ([id]) => {
     app.querySelectorAll('.choice').forEach(b => b.classList.add(b.dataset.o === p.c[0] ? 'right' : b === btn ? 'wrong' : 'x'));
     reveal(`<p><b>${ok ? '✓ Right' : '✗ Not quite. Answer: ' + esc(p.c[0])}</b></p>`);
   }));
+};
+
+/* ---------- Code Lookup Race — timed open-book speed drill ----------
+   Research-backed #1 feature for passing an open-book exam: lookup speed.
+   Agarwal et al. 2008 — source-familiarity is the dominant skill on open-book.
+   Ericsson 1998 — expert chunking comes from fast repeated retrievals.
+   Also exercises retrieval practice (Roediger & Karpicke 2006). */
+const RACE_BANK = () => {
+  const pool = [];
+  for (const q of QUESTIONS) {
+    if (!q.r) continue;
+    const m = /^(\d{2,3})\.(\d{1,3})/.exec(q.r);
+    if (!m) continue;
+    pool.push({ prompt: q.q, section: m[0], article: m[1], w: q.w || '', fullRef: q.r });
+  }
+  return pool;
+};
+const RACE_BEST = { // personal best ms per section
+  get: sec => +(store.get('race.pb', {})[sec] || 0),
+  set: (sec, ms) => { const pb = store.get('race.pb', {}); if (!pb[sec] || ms < pb[sec]) { pb[sec] = ms; store.set('race.pb', pb); return true; } return false; },
+};
+const RACE_RUNS = { // per-week ghost
+  key: () => 'race.runs.' + new Date().toISOString().slice(0, 7), // monthly bucket
+  push: (section, ms) => { const r = store.get(RACE_RUNS.key(), []); r.push({ s: section, t: ms, ts: Date.now() }); store.set(RACE_RUNS.key(), r); },
+  lastFor: sec => { const r = store.get(RACE_RUNS.key(), []); const me = r.filter(x => x.s === sec); return me.length ? me[me.length - 1].t : 0; },
+};
+const fmtMs = ms => { const s = ms / 1000; return s < 10 ? s.toFixed(2) + 's' : Math.round(s) + 's'; };
+const rateMs = ms => ms < 25000 ? ['🥇 Gold', 'var(--good)'] : ms < 45000 ? ['🥈 Silver', 'var(--accent)'] : ms < 90000 ? ['🥉 Bronze', 'var(--link)'] : ['Keep going', 'var(--dim)'];
+
+views.race = ([mode, chNum, artNum]) => {
+  if (!window.CODE_TREE) { app.innerHTML = '<h1>Code Lookup Race</h1><p>The code tree is loading…</p>'; return; }
+  if (!mode) {
+    // Home: pick a section to race to, see best times
+    const bank = RACE_BANK();
+    const sample = shuffle(bank).slice(0, 5);
+    const totalRaced = Object.keys(store.get('race.pb', {})).length;
+    app.innerHTML = `<a href="#/practice" class="dim">← Practice</a>
+      <h1>🏁 Code Lookup Race</h1>
+      <p class="dim small">The journeyman exam is open book — <b>speed of lookup</b> is what you're being tested on. Beat the clock to the right section. Research shows this is the single biggest skill for open-book tests.</p>
+      <a class="btn primary" href="#/race/go">Random section — go!</a>
+      <a class="btn" href="#/race/browse">Pick by chapter</a>
+      ${totalRaced ? `<div class="dim small" style="margin-top:12px">You've raced <b>${totalRaced}</b> sections. Gold &lt; 25s · Silver &lt; 45s · Bronze &lt; 90s.</div>` : ''}
+      <h2>How it works</h2>
+      <ol>
+        <li>A question asks where the rule lives in the 2026 NEC.</li>
+        <li>Tap Chapter → Article → Section as fast as you can.</li>
+        <li>The clock stops when you tap the right section. Wrong taps show red.</li>
+        <li>Your best time per section is saved. Ghost of your last run shows up next time.</li>
+      </ol>
+      <h2>Try one from your lessons</h2>
+      <div class="list">${sample.map(q => `
+        <a class="item" href="#/race/go?q=${encodeURIComponent(q.fullRef)}"><div class="ico">⏱️</div><div class="grow">
+        <div class="t">${esc(q.prompt.slice(0, 90))}</div>
+        <div class="s">${esc(q.section)} · best ${RACE_BEST.get(q.section) ? fmtMs(RACE_BEST.get(q.section)) : '—'}</div></div></a>`).join('')}</div>`;
+    return;
+  }
+
+  if (mode === 'browse' && !chNum) {
+    app.innerHTML = `<a href="#/race" class="dim">← Race</a><h1>Pick a chapter</h1>
+      <div class="list">${Object.entries(window.CODE_TREE).map(([n, c]) => `
+        <a class="item" href="#/race/browse/${n}"><div class="ico">${n}</div><div class="grow">
+        <div class="t">${esc(c.title)}</div>
+        <div class="s">${Object.keys(c.articles).length} articles</div></div></a>`).join('')}</div>`;
+    return;
+  }
+  if (mode === 'browse' && chNum && !artNum) {
+    const ch = window.CODE_TREE[chNum]; if (!ch) return views.race(['browse']);
+    app.innerHTML = `<a href="#/race/browse" class="dim">← Chapters</a><h1>${esc(ch.title)}</h1>
+      <div class="grid2">${Object.entries(ch.articles).map(([a, secs]) => `
+        <a class="btn small" href="#/race/browse/${chNum}/${a}">Art ${a} (${secs.length})</a>`).join('')}</div>`;
+    return;
+  }
+  if (mode === 'browse' && chNum && artNum) {
+    const ch = window.CODE_TREE[chNum]; const secs = ch?.articles?.[artNum] || [];
+    app.innerHTML = `<a href="#/race/browse/${chNum}" class="dim">← ${esc(ch.title)}</a><h1>Article ${esc(artNum)}</h1>
+      <p class="dim small">Pick a section to race to.</p>
+      <div class="list">${secs.map(s => `
+        <a class="item" href="#/race/go?sec=${encodeURIComponent(s)}"><div class="ico">⏱️</div><div class="grow">
+        <div class="t">${esc(s)}</div>
+        <div class="s">best ${RACE_BEST.get(s) ? fmtMs(RACE_BEST.get(s)) : '—'}</div></div></a>`).join('')}</div>`;
+    return;
+  }
+
+  // mode === 'go'
+  const params = new URLSearchParams(location.hash.split('?')[1] || '');
+  let targetRef = params.get('q') || params.get('sec');
+  let prompt = '';
+  if (!targetRef) {
+    // Random pick from the question bank
+    const bank = RACE_BANK();
+    const q = pick1(bank); targetRef = q.fullRef; prompt = q.prompt;
+  } else {
+    // Find a lesson question matching this ref, else make a generic prompt
+    const q = QUESTIONS.find(x => x.r === targetRef);
+    prompt = q ? q.q : `Where is ${targetRef} in the 2026 NEC?`;
+  }
+  const mSec = /^(\d{2,3})\.(\d{1,3})/.exec(targetRef);
+  const targetSection = mSec ? mSec[0] : targetRef;
+  const targetArticle = mSec ? mSec[1] : '';
+  // Which chapter?
+  let targetCh = null;
+  for (const [n, c] of Object.entries(window.CODE_TREE)) if (c.articles[targetArticle]) targetCh = n;
+  if (!targetCh) {
+    app.innerHTML = `<a href="#/race" class="dim">← Race</a><h1>Can't race ${esc(targetRef)}</h1><p>That section isn't on the chapter tree. <a href="#/race">Pick another</a>.</p>`;
+    return;
+  }
+
+  const startTs = performance.now();
+  const state = { step: 'chapter', selCh: null, selArt: null, wrong: new Set(), timer: null };
+  const tickEl = () => $('#raceTimer');
+  const render = () => {
+    const elapsed = performance.now() - startTs;
+    const ghost = RACE_RUNS.lastFor(targetSection);
+    const pb = RACE_BEST.get(targetSection);
+    const header = `<div class="row">
+        <a href="#/race" class="dim grow">← Race</a>
+        <span id="raceTimer" class="timer" style="color:var(--accent)">${fmtMs(elapsed)}</span></div>
+      <div class="q" style="margin-top:4px">${esc(prompt)}</div>
+      <div class="dim small">Target: <b>${esc(targetSection)}</b>${ghost ? ` · ghost ${fmtMs(ghost)}` : ''}${pb ? ` · your best ${fmtMs(pb)}` : ''}</div>`;
+
+    if (state.step === 'chapter') {
+      app.innerHTML = header + `<h3>Step 1 — Tap the Chapter</h3>
+        <div class="grid2">${Object.entries(window.CODE_TREE).map(([n, c]) => {
+          const bad = state.wrong.has('c' + n) ? 'match-bad' : '';
+          return `<button class="btn ${bad}" data-ch="${n}">${n}. ${esc(c.title.replace('Chapter ' + n + ' — ', ''))}</button>`;
+        }).join('')}</div>`;
+      app.querySelectorAll('[data-ch]').forEach(b => b.onclick = () => {
+        const n = b.dataset.ch;
+        if (n !== targetCh) { state.wrong.add('c' + n); render(); return; }
+        state.selCh = n; state.step = 'article'; render();
+      });
+    } else if (state.step === 'article') {
+      const ch = window.CODE_TREE[state.selCh];
+      app.innerHTML = header + `<h3>Step 2 — Tap the Article in Chapter ${state.selCh}</h3>
+        <div class="grid2">${Object.keys(ch.articles).map(a => {
+          const bad = state.wrong.has('a' + a) ? 'match-bad' : '';
+          return `<button class="btn small ${bad}" data-art="${a}">Art ${a}</button>`;
+        }).join('')}</div>
+        <button class="btn" id="back">← Back to chapters</button>`;
+      $('#back').onclick = () => { state.step = 'chapter'; state.selCh = null; render(); };
+      app.querySelectorAll('[data-art]').forEach(b => b.onclick = () => {
+        const a = b.dataset.art;
+        if (a !== targetArticle) { state.wrong.add('a' + a); render(); return; }
+        state.selArt = a; state.step = 'section'; render();
+      });
+    } else if (state.step === 'section') {
+      const secs = window.CODE_TREE[state.selCh].articles[state.selArt];
+      app.innerHTML = header + `<h3>Step 3 — Tap the Section in Article ${state.selArt}</h3>
+        <div class="grid2">${secs.map(s => {
+          const bad = state.wrong.has('s' + s) ? 'match-bad' : '';
+          return `<button class="btn small ${bad}" data-sec="${s}">${s}</button>`;
+        }).join('')}</div>
+        <button class="btn" id="back">← Back to articles</button>`;
+      $('#back').onclick = () => { state.step = 'article'; state.selArt = null; render(); };
+      app.querySelectorAll('[data-sec]').forEach(b => b.onclick = () => {
+        const s = b.dataset.sec;
+        if (s !== targetSection) { state.wrong.add('s' + s); render(); return; }
+        clearInterval(state.timer);
+        const ms = performance.now() - startTs;
+        const isPB = RACE_BEST.set(targetSection, ms);
+        const beatGhost = ghost => ghost > 0 && ms < ghost;
+        const ghost = RACE_RUNS.lastFor(targetSection);
+        RACE_RUNS.push(targetSection, ms);
+        const [rank, color] = rateMs(ms);
+        const wrong = state.wrong.size;
+        app.innerHTML = header + `<div class="card" style="text-align:center">
+            <div class="out" style="color:${color};font-size:28px">${rank}</div>
+            <div class="out" style="font-size:40px;margin:8px 0">${fmtMs(ms)}</div>
+            <div class="dim">Section: <b>${esc(targetSection)}</b></div>
+            ${wrong ? `<div class="small" style="color:var(--bad)">${wrong} wrong tap${wrong === 1 ? '' : 's'}</div>` : '<div class="small" style="color:var(--good)">Clean run — no wrong taps</div>'}
+            ${isPB ? '<div style="color:var(--good);font-weight:700;margin-top:6px">⭐ New personal best</div>' : ''}
+            ${ghost && beatGhost(ghost) ? `<div style="color:var(--link)">👻 Beat your ghost (${fmtMs(ghost)})</div>` : ''}
+          </div>
+          <button class="ref" data-ref="${esc(targetRef)}">Read ${esc(targetRef)} in the book</button>
+          <a class="btn primary" href="#/race/go">Race another →</a>
+          <a class="btn" href="#/race">Back to Race</a>`;
+      });
+    }
+    // Keep the timer updating
+    if (state.step !== 'section' || true) {
+      const el = tickEl(); if (el) el.textContent = fmtMs(performance.now() - startTs);
+    }
+  };
+  state.timer = setInterval(() => { const el = tickEl(); if (!document.contains(el)) return clearInterval(state.timer); el.textContent = fmtMs(performance.now() - startTs); }, 100);
+  render();
 };
 
 /* ---------- code book ---------- */
