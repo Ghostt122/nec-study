@@ -40,7 +40,56 @@
 <tr><td>.60</td><td>Grounding</td><td>[[358.60]]</td></tr>
 <tr><td>.100</td><td>Construction</td><td>358.100</td></tr>
 </table></div>
-<div class="tip"><b>Remember this</b>Need straps for PVC? Go to 352 (PVC) and add .30, which gives [[352.30]]. Rigid? [[344.30]]. MC cable? [[330.30]].</div>`
+<div class="tip"><b>Remember this</b>Need straps for PVC? Go to 352 (PVC) and add .30, which gives [[352.30]]. Rigid? [[344.30]]. MC cable? [[330.30]].</div>
+<!--HOLT_FIGS_START-->
+<h3>Article 100 (Definitions) illustrations</h3>
+[[fig:100-31]]
+[[fig:100-32]]
+[[fig:100-33]]
+[[fig:100-34]]
+[[fig:100-35]]
+[[fig:100-36]]
+[[fig:100-37]]
+[[fig:100-38]]
+[[fig:100-39]]
+[[fig:100-40]]
+[[fig:100-41]]
+[[fig:100-42]]
+[[fig:100-43]]
+[[fig:100-44]]
+[[fig:100-45]]
+[[fig:100-46]]
+[[fig:100-47]]
+[[fig:100-48]]
+[[fig:100-49]]
+[[fig:100-50]]
+[[fig:100-51]]
+[[fig:100-52]]
+[[fig:100-53]]
+[[fig:100-54]]
+[[fig:100-55]]
+[[fig:100-56]]
+[[fig:100-57]]
+[[fig:100-58]]
+[[fig:100-59]]
+[[fig:100-60]]
+[[fig:100-61]]
+[[fig:100-62]]
+[[fig:100-63]]
+[[fig:100-64]]
+[[fig:100-65]]
+[[fig:100-66]]
+[[fig:100-67]]
+[[fig:100-68]]
+[[fig:100-69]]
+[[fig:100-70]]
+[[fig:100-71]]
+[[fig:100-72]]
+[[fig:100-73]]
+[[fig:100-74]]
+[[fig:100-75]]
+[[fig:100-76]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'reading', title: 'How to read a rule',
@@ -61,7 +110,33 @@
 <li>Shading and markers in the margins show what changed from the last edition.</li>
 </ul>
 <div class="job"><b>On the job</b>The <b>AHJ</b> (Authority Having Jurisdiction, usually the city inspector) has the final word. When the code says "approved," it means acceptable to the AHJ.</div>
-<div class="test"><b>For the test</b>Read the whole question and the whole rule. Exam questions often turn on one word: "shall" vs. "shall be permitted," "within" vs. "at intervals of," "3 ft" vs. "5 ft."</div>`
+<div class="test"><b>For the test</b>Read the whole question and the whole rule. Exam questions often turn on one word: "shall" vs. "shall be permitted," "within" vs. "at intervals of," "3 ft" vs. "5 ft."</div>
+<!--HOLT_FIGS_START-->
+<h3>Article 100 (Definitions) illustrations</h3>
+[[fig:100-77]]
+[[fig:100-78]]
+[[fig:100-79]]
+[[fig:100-80]]
+[[fig:100-81]]
+[[fig:100-82]]
+[[fig:100-83]]
+[[fig:100-84]]
+[[fig:100-85]]
+[[fig:100-86]]
+[[fig:100-87]]
+[[fig:100-88]]
+[[fig:100-89]]
+[[fig:100-90]]
+[[fig:100-91]]
+[[fig:100-92]]
+[[fig:100-93]]
+[[fig:100-94]]
+[[fig:100-95]]
+[[fig:100-96]]
+[[fig:100-97]]
+[[fig:100-98]]
+[[fig:100-99]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'words', title: 'Key words (Article 100)',
@@ -89,7 +164,40 @@
 <tr><td>Equipment grounding conductor (EGC)</td><td>The green or bare wire, or a metal raceway, that gives fault current a path back to trip the breaker</td></tr>
 <tr><td>Qualified person</td><td>Has the skills, knowledge, and safety training for the equipment and its hazards</td></tr>
 </table></div>
-<div class="job"><b>On the job</b>"Grounded" (neutral) and "grounding" (ground wire / EGC) are different conductors. Mixing them up is the most common rookie mistake in conversation and on the test.</div>`
+<div class="job"><b>On the job</b>"Grounded" (neutral) and "grounding" (ground wire / EGC) are different conductors. Mixing them up is the most common rookie mistake in conversation and on the test.</div>
+<!--HOLT_FIGS_START-->
+<h3>Article 100 illustrations (Mike Holt Vol. 1)</h3>
+[[fig:100-1]]
+[[fig:100-2]]
+[[fig:100-3]]
+[[fig:100-4]]
+[[fig:100-5]]
+[[fig:100-6]]
+[[fig:100-7]]
+[[fig:100-8]]
+[[fig:100-9]]
+[[fig:100-10]]
+[[fig:100-11]]
+[[fig:100-12]]
+[[fig:100-13]]
+[[fig:100-14]]
+[[fig:100-15]]
+[[fig:100-16]]
+[[fig:100-17]]
+[[fig:100-18]]
+[[fig:100-19]]
+[[fig:100-20]]
+[[fig:100-21]]
+[[fig:100-22]]
+[[fig:100-23]]
+[[fig:100-24]]
+[[fig:100-25]]
+[[fig:100-26]]
+[[fig:100-27]]
+[[fig:100-28]]
+[[fig:100-29]]
+[[fig:100-30]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'finding', title: 'Finding things fast (open-book skill)',
@@ -118,7 +226,33 @@
 <li>You may highlight, underline, and write notes in it <b>before</b> the exam, but not during.</li>
 <li>Tabs must be <b>permanent tabs made by the book's publisher</b>. Homemade or DIY tabs aren't allowed, and you'd have to pull them off.</li>
 </ul>
-<div class="tip"><b>Do this now</b>When you buy the printed 2026 book, get the publisher's tab set and highlight as you learn. Every time this app shows a section number, find it in the book too. That's the practice that counts.</div>`
+<div class="tip"><b>Do this now</b>When you buy the printed 2026 book, get the publisher's tab set and highlight as you learn. Every time this app shows a section number, find it in the book too. That's the practice that counts.</div>
+<!--HOLT_FIGS_START-->
+<h3>Article 100 (Definitions) illustrations</h3>
+[[fig:100-100]]
+[[fig:100-101]]
+[[fig:100-102]]
+[[fig:100-103]]
+[[fig:100-104]]
+[[fig:100-105]]
+[[fig:100-106]]
+[[fig:100-107]]
+[[fig:100-108]]
+[[fig:100-109]]
+[[fig:100-110]]
+[[fig:100-111]]
+[[fig:100-112]]
+[[fig:100-113]]
+[[fig:100-114]]
+[[fig:100-115]]
+[[fig:100-116]]
+[[fig:100-117]]
+[[fig:100-118]]
+[[fig:100-119]]
+[[fig:100-120]]
+[[fig:100-121]]
+[[fig:100-122]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'texas', title: 'Texas path: apprentice to journeyman',
@@ -143,7 +277,33 @@
 <li>The license is good for 1 year and must be renewed every year; renewal requires continuing education (check TDLR for the current hours).</li>
 </ul>
 <h3>Which code edition?</h3>
-<p>Texas adopted the <b>2026 NEC</b> as the state electrical code (16 TAC §73.100), effective September 1, 2026, with one limited Texas amendment: GFCI protection is not required for outdoor HVAC outlets at dwellings under [[210.8(F)]]. That's the same edition as your book. Cities can adopt local amendments, so check TDLR and your city.</p>`
+<p>Texas adopted the <b>2026 NEC</b> as the state electrical code (16 TAC §73.100), effective September 1, 2026, with one limited Texas amendment: GFCI protection is not required for outdoor HVAC outlets at dwellings under [[210.8(F)]]. That's the same edition as your book. Cities can adopt local amendments, so check TDLR and your city.</p>
+<!--HOLT_FIGS_START-->
+<h3>Article 100 (Definitions) illustrations</h3>
+[[fig:100-123]]
+[[fig:100-124]]
+[[fig:100-125]]
+[[fig:100-126]]
+[[fig:100-127]]
+[[fig:100-128]]
+[[fig:100-129]]
+[[fig:100-130]]
+[[fig:100-131]]
+[[fig:100-132]]
+[[fig:100-133]]
+[[fig:100-134]]
+[[fig:100-135]]
+[[fig:100-136]]
+[[fig:100-137]]
+[[fig:100-138]]
+[[fig:100-139]]
+[[fig:100-140]]
+[[fig:100-141]]
+[[fig:100-142]]
+[[fig:100-143]]
+[[fig:100-144]]
+[[fig:100-145]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'exam', title: 'The journeyman exam',
@@ -197,7 +357,30 @@
 <tr><td>EV chargers and PV</td><td>1</td></tr>
 </table></div>
 <p>The <a href="#/calc">Calculation trainer</a> and the two mock exams in Practice follow these outlines.</p>
-<div class="test"><b>Strategy</b>About 2 minutes a question on knowledge and 4 on calculations. Answer everything you know fast, flag the long lookups, and come back. Never leave one blank.</div>`
+<div class="test"><b>Strategy</b>About 2 minutes a question on knowledge and 4 on calculations. Answer everything you know fast, flag the long lookups, and come back. Never leave one blank.</div>
+<!--HOLT_FIGS_START-->
+<h3>Article 100 (Definitions) illustrations</h3>
+[[fig:100-146]]
+[[fig:100-147]]
+[[fig:100-148]]
+[[fig:100-149]]
+[[fig:100-150]]
+[[fig:100-151]]
+[[fig:100-152]]
+[[fig:100-153]]
+[[fig:100-154]]
+[[fig:100-155]]
+[[fig:100-156]]
+[[fig:100-157]]
+[[fig:100-158]]
+[[fig:100-159]]
+[[fig:100-160]]
+[[fig:100-161]]
+[[fig:100-162]]
+[[fig:100-163]]
+[[fig:100-164]]
+[[fig:100-165]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

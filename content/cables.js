@@ -256,6 +256,9 @@
 [[fig:338-6]]
 [[fig:338-7]]
 [[fig:338-8]]
+[[fig:340-3]]
+[[fig:340-4]]
+[[fig:336-4]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>

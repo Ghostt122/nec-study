@@ -157,6 +157,8 @@
 [[fig:422-19]]
 [[fig:422-20]]
 [[fig:422-21]]
+[[fig:424-6]]
+[[fig:424-7]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>

@@ -94,7 +94,40 @@ Demand: 3000 + (5500 × 0.35) = 4925 VA<br>
 Range 12 kW → 8000 · Dryer 5000 · Water heater 4500 · A/C 5000 × 1.25 = 6250<br>
 Total 28,675 VA ÷ 240 = <b>119 A</b>.</div>
 <p><b>Don't mix up the two dwelling numbers:</b> 2 VA/ft² is the feeder and service load ([[120.41]]), but <b>3 VA/ft²</b> is still used to figure the <b>minimum number of branch circuits</b> ([[120.13]]). Annex D Example D1(a): 1500 ft² × 3 VA = 4500 VA ÷ 120 V = 37.5 A, so three 15 A or two 20 A general lighting circuits.</p>
-<p>There's also an <b>optional method</b> for dwellings ([[120.82]]): 100% of the first 8 kVA + 40% of the rest of the general loads, plus the largest heating or A/C load.</p>`
+<p>There's also an <b>optional method</b> for dwellings ([[120.82]]): 100% of the first 8 kVA + 40% of the rest of the general loads, plus the largest heating or A/C load.</p>
+<!--HOLT_FIGS_START-->
+<h3>Article 220 illustrations (Mike Holt Vol. 1)</h3>
+[[fig:220-1]]
+[[fig:220-2]]
+[[fig:220-3]]
+[[fig:220-4]]
+[[fig:220-5]]
+[[fig:220-6]]
+[[fig:220-7]]
+[[fig:220-8]]
+[[fig:220-9]]
+[[fig:220-10]]
+[[fig:220-11]]
+[[fig:220-12]]
+[[fig:220-13]]
+[[fig:220-14]]
+[[fig:220-15]]
+[[fig:220-16]]
+[[fig:220-17]]
+[[fig:220-18]]
+[[fig:220-19]]
+[[fig:220-20]]
+[[fig:220-21]]
+[[fig:220-22]]
+[[fig:220-23]]
+[[fig:220-24]]
+[[fig:220-25]]
+[[fig:220-26]]
+[[fig:220-27]]
+[[fig:220-28]]
+[[fig:220-29]]
+[[fig:220-30]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'commercial', title: 'Commercial load calculation',
@@ -109,7 +142,22 @@ Total 28,675 VA ÷ 240 = <b>119 A</b>.</div>
 <li><b>Fixed multioutlet assemblies (plug strip)</b>: 180 VA per 5 ft, or per 1 ft where loads are likely used at the same time ([[120.14]]).</li>
 <li><b>Fixed electric space heating</b>: 100% of connected load ([[120.51]]).</li>
 </ul>
-<div class="tip"><b>Example: receptacles</b>80 receptacles × 180 = 14,400 VA. Demand: 10,000 + (4400 × 0.5) = <b>12,200 VA</b>. In a 10,000 ft² office, compare with 1 VA/ft² = 10,000 VA; use the larger, 12,200 VA.</div>`
+<div class="tip"><b>Example: receptacles</b>80 receptacles × 180 = 14,400 VA. Demand: 10,000 + (4400 × 0.5) = <b>12,200 VA</b>. In a 10,000 ft² office, compare with 1 VA/ft² = 10,000 VA; use the larger, 12,200 VA.</div>
+<!--HOLT_FIGS_START-->
+<h3>Article 220 (Load Calculations) illustrations (renumbered to 120 in 2026)</h3>
+[[fig:220-31]]
+[[fig:220-32]]
+[[fig:220-33]]
+[[fig:220-34]]
+[[fig:220-35]]
+[[fig:220-36]]
+[[fig:220-37]]
+[[fig:220-38]]
+[[fig:220-39]]
+[[fig:220-40]]
+[[fig:220-41]]
+[[fig:220-42]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

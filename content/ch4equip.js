@@ -47,6 +47,10 @@
 [[fig:400-11]]
 [[fig:400-12]]
 [[fig:400-13]]
+[[fig:402-1]]
+[[fig:402-2]]
+[[fig:402-3]]
+[[fig:402-4]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -110,6 +114,32 @@
 [[fig:406-36]]
 [[fig:406-37]]
 [[fig:406-38]]
+[[fig:404-4]]
+[[fig:404-6]]
+[[fig:404-7]]
+[[fig:404-9]]
+[[fig:404-11]]
+[[fig:404-13]]
+[[fig:404-14]]
+[[fig:404-15]]
+[[fig:404-16]]
+[[fig:404-17]]
+[[fig:404-18]]
+[[fig:404-19]]
+[[fig:404-20]]
+[[fig:404-21]]
+[[fig:404-22]]
+[[fig:404-23]]
+[[fig:404-24]]
+[[fig:404-25]]
+[[fig:404-26]]
+[[fig:404-27]]
+[[fig:404-28]]
+[[fig:404-29]]
+[[fig:404-30]]
+[[fig:404-31]]
+[[fig:404-32]]
+[[fig:404-33]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -170,6 +200,7 @@
 [[fig:406-30]]
 [[fig:406-31]]
 [[fig:406-32]]
+[[fig:380-1]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -276,6 +307,7 @@
 [[fig:410-29]]
 [[fig:410-30]]
 [[fig:410-31]]
+[[fig:411-2]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
