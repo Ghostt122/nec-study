@@ -237,7 +237,8 @@ views.m = ([mid]) => {
       <a class="item" href="#/l/${m.id}/${l.id}"><div class="ico">${prog.done[m.id + '/' + l.id] ? '<span class="check">✓</span>' : i + 1}</div>
       <div class="grow"><div class="t">${esc(l.title)}</div><div class="s">${lessonQs(m.id, l.id).length} questions</div></div></a>`).join('')}</div>
     <a class="btn primary" href="#/study/${m.id}">🎯 Master this section (learn → drill)</a>
-    <a class="btn primary" href="#/flash/${m.id}/-">🃏 Flashcards: teach → match → quiz</a>
+    <a class="btn primary" href="#/flash/${m.id}/-/pretest/0">📝 Pretest — find what you don't know yet</a>
+    <a class="btn primary" href="#/flash/${m.id}/-">🃏 Flashcards: pretest → teach → match → quiz</a>
     <a class="btn" href="#/flash/${m.id}/-/match/0">🔗 Match mode only — question to code section</a>
     <a class="btn" href="#/quiz/module/${m.id}">Quiz the whole section</a>`;
 };
@@ -249,7 +250,8 @@ views.l = ([mid, lid]) => {
   app.innerHTML = `<a href="#/m/${mid}" class="dim">← ${esc(m.title)}</a>
     <h1>${esc(l.title)}</h1><article class="lesson">${refs(l.html)}</article>
     ${nq ? `<a class="btn primary" href="#/quiz/lesson/${mid}/${lid}" data-done>Mark done &amp; quiz me (${nq})</a>
-           <a class="btn" href="#/flash/${mid}/${lid}">🃏 Flashcards: teach → match → quiz</a>`
+           <a class="btn primary" href="#/flash/${mid}/${lid}/pretest/0">📝 Pretest — skip what you already know</a>
+           <a class="btn" href="#/flash/${mid}/${lid}">🃏 Flashcards: pretest → teach → match → quiz</a>`
          : `<button class="btn primary" data-done>Mark done</button>`}
     ${next ? `<a class="btn" href="#/l/${mid}/${next.id}">Next: ${esc(next.title)} →</a>` : `<a class="btn" href="#/m/${mid}">Back to section</a>`}`;
   app.querySelectorAll('[data-done]').forEach(b => b.addEventListener('click', () => {
