@@ -187,7 +187,7 @@ function route() {
   (views[name] || views.home)(parts.slice(1).map(decodeURIComponent), new URLSearchParams(query));
   if (name !== 'page') window.scrollTo(0, 0);
 }
-const TAB_OF = { m: 'learn', l: 'learn', doc: 'learn', study: 'learn', quiz: 'practice', cards: 'practice', calc: 'practice', page: 'book' };
+const TAB_OF = { m: 'learn', l: 'learn', doc: 'learn', study: 'learn', flash: 'learn', quiz: 'practice', cards: 'practice', calc: 'practice', page: 'book' };
 addEventListener('hashchange', route);
 
 function moduleStats(m) {
@@ -237,6 +237,8 @@ views.m = ([mid]) => {
       <a class="item" href="#/l/${m.id}/${l.id}"><div class="ico">${prog.done[m.id + '/' + l.id] ? '<span class="check">✓</span>' : i + 1}</div>
       <div class="grow"><div class="t">${esc(l.title)}</div><div class="s">${lessonQs(m.id, l.id).length} questions</div></div></a>`).join('')}</div>
     <a class="btn primary" href="#/study/${m.id}">🎯 Master this section (learn → drill)</a>
+    <a class="btn primary" href="#/flash/${m.id}/-">🃏 Flashcards: teach → match → quiz</a>
+    <a class="btn" href="#/flash/${m.id}/-/match/0">🔗 Match mode only — question to code section</a>
     <a class="btn" href="#/quiz/module/${m.id}">Quiz the whole section</a>`;
 };
 
@@ -246,13 +248,171 @@ views.l = ([mid, lid]) => {
   const l = m.lessons[i], next = m.lessons[i + 1], key = mid + '/' + lid, nq = lessonQs(mid, lid).length;
   app.innerHTML = `<a href="#/m/${mid}" class="dim">← ${esc(m.title)}</a>
     <h1>${esc(l.title)}</h1><article class="lesson">${refs(l.html)}</article>
-    ${nq ? `<a class="btn primary" href="#/quiz/lesson/${mid}/${lid}" data-done>Mark done &amp; quiz me (${nq})</a>`
+    ${nq ? `<a class="btn primary" href="#/quiz/lesson/${mid}/${lid}" data-done>Mark done &amp; quiz me (${nq})</a>
+           <a class="btn" href="#/flash/${mid}/${lid}">🃏 Flashcards: teach → match → quiz</a>`
          : `<button class="btn primary" data-done>Mark done</button>`}
     ${next ? `<a class="btn" href="#/l/${mid}/${next.id}">Next: ${esc(next.title)} →</a>` : `<a class="btn" href="#/m/${mid}">Back to section</a>`}`;
   app.querySelectorAll('[data-done]').forEach(b => b.addEventListener('click', () => {
     prog.done[key] = Date.now(); save();
     if (b.tagName === 'BUTTON') location.hash = next ? `#/l/${mid}/${next.id}` : `#/m/${mid}`;
   }));
+};
+
+/* Flashcard mode — three phases: teach, match, quiz. Each one can be jumped to from the overview. */
+views.flash = ([mid, lid, phase, idxStr]) => {
+  const m = modById(mid); if (!m) return views.learn();
+  // Module-scoped URLs use "-" as the lid placeholder.
+  if (lid === '-') lid = null;
+  const l = lid ? m.lessons.find(x => x.id === lid) : null;
+  if (lid && !l) return views.m([mid]);
+  // Build the question pool: lesson-scoped or whole-module. Skip find-it drills in flashcard mode.
+  const pool = (l ? lessonQs(mid, lid) : QUESTIONS.filter(q => q.m === mid)).filter(q => q.t !== 'find');
+  const scope = l ? `${esc(m.title)} · ${esc(l.title)}` : `${m.icon} ${esc(m.title)} · whole section`;
+  const base = l ? `#/flash/${mid}/${lid}` : `#/flash/${mid}/-`;
+  const back = l ? `#/l/${mid}/${lid}` : `#/m/${mid}`;
+  const header = `<div class="row"><a href="${back}" class="dim grow">← ${esc(l ? l.title : m.title)}</a></div>
+    <div class="dim small">${scope}</div>`;
+  if (!pool.length) {
+    app.innerHTML = `${header}<h1>Flashcards</h1><p>No flashcard-ready questions here yet.</p>`;
+    return;
+  }
+  if (!phase) {
+    // Overview: shows how it works and lets the user jump to any phase.
+    app.innerHTML = `${header}<h1>🃏 Flashcards</h1>
+      <p>${pool.length} question${pool.length === 1 ? '' : 's'} in this ${l ? 'lesson' : 'section'}. Three phases:</p>
+      <a class="btn primary" href="${base}/teach/0"><b>1.</b> Teach — see every question with its answer and code section</a>
+      <a class="btn primary" href="${base}/match/0"><b>2.</b> Match — tap each question to its code section</a>
+      <a class="btn primary" href="${base}/quiz/0"><b>3.</b> Quiz — multiple choice with a score</a>
+      <p class="dim small">Start with Teach if it's new to you. The deck is the same each phase, so you see every item.</p>`;
+    return;
+  }
+  const deck = pool;
+  const idx = Math.max(0, Math.min(deck.length - 1, +idxStr || 0));
+  const progBar = `<div class="bar"><i style="width:${Math.round((idx + 1) / deck.length * 100)}%"></i></div>`;
+  const nextPhaseBtn = () => {
+    const nxt = phase === 'teach' ? 'match' : phase === 'match' ? 'quiz' : null;
+    return nxt
+      ? `<a class="btn primary" href="${base}/${nxt}/0">Done — on to ${nxt === 'match' ? '2. Match' : '3. Quiz'} →</a>`
+      : `<a class="btn primary" href="${base}">Back to Flashcards</a><a class="btn" href="${back}">Back to lesson</a>`;
+  };
+
+  if (phase === 'teach') {
+    // Full-answer card. Shows question, correct answer up front, why, and the section button.
+    const q = deck[idx];
+    const sec = q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : '';
+    app.innerHTML = `${header}<h1>1. Teach</h1>${progBar}
+      <div class="dim small" style="margin:6px 0">Card ${idx + 1} of ${deck.length} — all answers shown</div>
+      <div class="card flash" id="fc">
+        <div class="q">${esc(q.q)}</div>
+        <div class="why"><b style="color:var(--good)">${esc(q.c[0])}</b>
+          <p class="small">${refs(esc(q.w || ''))}</p>
+          ${sec ? `<div class="small">Code: ${sec}</div>` : ''}
+        </div>
+      </div>
+      <div class="grid2">
+        <button class="btn" id="bk" ${idx === 0 ? 'disabled' : ''}>← Previous</button>
+        ${idx + 1 < deck.length
+          ? `<a class="btn primary" href="${base}/teach/${idx + 1}">Next →</a>`
+          : nextPhaseBtn()}
+      </div>`;
+    $('#bk').onclick = () => { if (idx > 0) location.hash = `${base.slice(1)}/teach/${idx - 1}`; };
+    return;
+  }
+
+  if (phase === 'match') {
+    // Match N questions to their code sections. Group size 5.
+    // If any question in the group has no section, fall back to its answer as the match target.
+    const groupSize = 5;
+    const start = idx * groupSize;
+    const group = deck.slice(start, start + groupSize);
+    if (!group.length) { location.hash = base.slice(1); return; }
+    const rightOf = q => q.r || q.c[0];
+    // Rights carry a stable index so duplicate labels (e.g. two "110.24(A)") each count
+    const rights = shuffle(group.map((q, k) => ({ text: rightOf(q), origin: k })));
+    const lefts = group.map((q, i) => ({ q, right: rightOf(q), i }));
+    const state = { picked: null, matched: new Set(), matchedRight: new Set(), wrong: new Set() };
+    const totalGroups = Math.ceil(deck.length / groupSize);
+    const render = () => {
+      const leftHtml = lefts.map(({ q, right, i }) => {
+        const done = state.matched.has(i);
+        const wrong = state.wrong.has(i);
+        const cls = done ? 'match-ok' : state.picked && state.picked.side === 'L' && state.picked.i === i ? 'match-pick' : wrong ? 'match-bad' : '';
+        return `<button class="match-row ${cls}" data-side="L" data-i="${i}" ${done ? 'disabled' : ''}>
+          <span class="match-num">${i + 1}.</span><span class="match-txt">${esc(q.q)}</span></button>`;
+      }).join('');
+      const rightHtml = rights.map((r, j) => {
+        const used = state.matchedRight.has(j);
+        const cls = used ? 'match-ok' : state.picked && state.picked.side === 'R' && state.picked.j === j ? 'match-pick' : '';
+        return `<button class="match-right ${cls}" data-side="R" data-j="${j}" ${used ? 'disabled' : ''}>
+          <span class="match-code">${esc(r.text)}</span></button>`;
+      }).join('');
+      app.innerHTML = `${header}<h1>2. Match</h1>${progBar}
+        <div class="dim small" style="margin:6px 0">Round ${idx + 1} of ${totalGroups} · tap a question, then tap its code section</div>
+        <div class="match-grid">
+          <div class="match-col">${leftHtml}</div>
+          <div class="match-col">${rightHtml}</div>
+        </div>
+        <div id="fb" class="small dim"></div>
+        <div class="grid2">
+          <a class="btn" href="${base}">← Overview</a>
+          ${state.matched.size === lefts.length
+            ? (idx + 1 < totalGroups
+                ? `<a class="btn primary" href="${base}/match/${idx + 1}">Next round →</a>`
+                : nextPhaseBtn())
+            : `<button class="btn" disabled>Match them all to continue</button>`}
+        </div>`;
+      app.querySelectorAll('.match-row, .match-right').forEach(btn => btn.onclick = () => handleTap(btn));
+    };
+    const handleTap = btn => {
+      const side = btn.dataset.side;
+      const key = side === 'L' ? +btn.dataset.i : +btn.dataset.j;
+      if (!state.picked) { state.picked = { side, i: side === 'L' ? key : null, j: side === 'R' ? key : null }; render(); return; }
+      if (state.picked.side === side) { state.picked = { side, i: side === 'L' ? key : null, j: side === 'R' ? key : null }; render(); return; }
+      const leftI = state.picked.side === 'L' ? state.picked.i : key;
+      const rightJ = state.picked.side === 'R' ? state.picked.j : key;
+      const leftRight = lefts[leftI].right;
+      const matchOk = leftRight === rights[rightJ].text;
+      if (matchOk) {
+        state.matched.add(leftI); state.matchedRight.add(rightJ); state.wrong.delete(leftI);
+      } else {
+        state.wrong.add(leftI);
+      }
+      state.picked = null; render();
+      if (!matchOk) {
+        const fb = $('#fb'); if (fb) fb.textContent = 'Not a match — try again.';
+        setTimeout(() => { state.wrong.delete(leftI); render(); }, 900);
+      }
+    };
+    render();
+    return;
+  }
+
+  if (phase === 'quiz') {
+    // Standard multi-choice, grading each answer into spaced repetition.
+    const q = deck[idx];
+    const opts = shuffle(q.c);
+    const sec = q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : '';
+    app.innerHTML = `${header}<h1>3. Quiz</h1>${progBar}
+      <div class="dim small" style="margin:6px 0">Question ${idx + 1} of ${deck.length}</div>
+      <div class="q">${esc(q.q)}</div>
+      ${opts.map(o => `<button class="btn choice" data-o="${esc(o)}">${esc(o)}</button>`).join('')}
+      <div id="fb"></div>`;
+    app.querySelectorAll('.choice').forEach(btn => btn.onclick = () => {
+      if (app.querySelector('.choice.right')) return;
+      const ok = btn.dataset.o === q.c[0];
+      grade(q, ok);
+      app.querySelectorAll('.choice').forEach(x => x.classList.add(x.dataset.o === q.c[0] ? 'right' : x === btn ? 'wrong' : 'x'));
+      const nxt = idx + 1 < deck.length
+        ? `<a class="btn primary" href="${base}/quiz/${idx + 1}">Next →</a>`
+        : nextPhaseBtn();
+      $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Right' : '✗ Not quite'}</b><p class="small">${refs(esc(q.w || ''))}</p>${sec ? `<div class="small">Code: ${sec}</div>` : ''}</div>${nxt}`;
+      $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+    return;
+  }
+
+  // Unknown phase
+  location.hash = base.slice(1);
 };
 
 views.practice = () => {
