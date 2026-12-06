@@ -26,8 +26,7 @@
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'basics', title: 'Approval, listing, and instructions',
-      html: `
+      id: 'basics', title: 'Approval, listing, and instructions', html: `
 <ul>
 <li><b>Approval</b>: conductors and equipment required or permitted by the code are acceptable only if approved ([[110.2]]).</li>
 <li><b>Follow the instructions</b>: listed or labeled equipment must be installed and used according to any instructions in the listing or labeling ([[110.3(B)]]). The manufacturer's instructions become code. That's why you read the box the fixture came in.</li>
@@ -48,7 +47,25 @@
 [[fig:110-5]]
 [[fig:110-6]]
 [[fig:110-7]]
-<!--HOLT_FIGS_END-->`
+[[fig:110-1]]
+[[fig:110-8]]
+[[fig:110-13]]
+[[fig:110-14]]
+[[fig:110-23]]
+[[fig:110-24]]
+[[fig:110-25]]
+[[fig:110-26]]
+[[fig:110-33]]
+[[fig:110-34]]
+[[fig:110-35]]
+[[fig:110-36]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[110.1]]: Article 110 covers the general requirements for the examination and approval, installation and use, and access to spaces about electrical equipment. ► Figure 110-1 Requirements for Electrical Installations 110. 1 Scope Article 110 covers the general requiremen</li>
+<li><b>Deteriorating Agents</b> [[110.11]]: Electrical equipment and conductors must be suitable for the environ­ ment and the conditions for which they will be used. Consideration must also be given to the presence of corrosive gases, fumes, vapors, liquids, or other substances that can have a deterior</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'fault', title: 'Interrupting ratings and fault current',
@@ -68,6 +85,18 @@
 [[fig:110-10]]
 [[fig:110-11]]
 [[fig:110-12]]
+[[fig:110-37]]
+[[fig:110-38]]
+[[fig:110-39]]
+[[fig:110-45]]
+[[fig:110-49]]
+[[fig:110-54]]
+[[fig:110-55]]
+[[fig:110-56]]
+[[fig:110-57]]
+[[fig:110-58]]
+[[fig:110-59]]
+[[fig:110-60]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -99,6 +128,18 @@
 [[fig:110-20]]
 [[fig:110-21]]
 [[fig:110-22]]
+[[fig:110-61]]
+[[fig:110-62]]
+[[fig:110-63]]
+[[fig:110-64]]
+[[fig:110-65]]
+[[fig:110-66]]
+[[fig:110-67]]
+[[fig:110-68]]
+[[fig:110-69]]
+[[fig:110-70]]
+[[fig:110-71]]
+[[fig:110-72]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -121,6 +162,18 @@
 [[fig:110-30]]
 [[fig:110-31]]
 [[fig:110-32]]
+[[fig:110-73]]
+[[fig:110-74]]
+[[fig:110-75]]
+[[fig:110-76]]
+[[fig:110-77]]
+[[fig:110-78]]
+[[fig:110-79]]
+[[fig:110-80]]
+[[fig:110-81]]
+[[fig:110-82]]
+[[fig:110-83]]
+[[fig:110-84]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -173,6 +226,9 @@
 [[fig:110-46]]
 [[fig:110-47]]
 [[fig:110-48]]
+[[fig:110-85]]
+[[fig:110-86]]
+[[fig:110-87]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -259,6 +315,9 @@
     { t: 'find', l: 'guarding', q: 'Where is the working space depth table?', c: ['Table 110.26(A)(1)', 'Table 110.34(A)', 'Table 110.28', 'Table 110.31'], w: '110.34(A) is the over-1000 V table.', r: 'Table 110.26(A)(1)' },
     { t: 'find', l: 'guarding', q: 'Where is the rule on terminal temperature ratings (60°C/75°C)?', c: ['110.14(C)', '310.16', '110.3(B)', '240.4'], w: '110.14(C) Temperature limitations.', r: '110.14(C)' },
     { t: 'find', l: 'guarding', q: 'Where are the requirements for arc-flash labels?', c: ['110.16', '110.21(B)', '110.24', '110.26'], w: '110.16.', r: '110.16' },
-    { t: 'find', l: 'guarding', q: 'Where is the definition of "in sight from / within sight"?', c: ['110.29', 'Article 100', '430.102', '110.26'], w: 'In the 2026 NEC it\'s in 110.29.', r: '110.29' }
+    { t: 'find', l: 'guarding', q: 'Where is the definition of "in sight from / within sight"?', c: ['110.29', 'Article 100', '430.102', '110.26'], w: 'In the 2026 NEC it\'s in 110.29.', r: '110.29' },
+  
+    { t: 'find', l: 'basics', q: 'Where in the 2026 NEC is "Scope"?', c: ['110.1', '110.71', '110.14', '110.76'], w: 'Auto-generated from Mike Holt Vol. 1 (110.1).', r: '110.1' },
+    { t: 'find', l: 'basics', q: 'Where in the 2026 NEC is "Deteriorating Agents"?', c: ['110.11', '110.40', '110.2', '110.22'], w: 'Auto-generated from Mike Holt Vol. 1 (110.11).', r: '110.11' },
   ]
 });

@@ -3,8 +3,7 @@
   blurb: 'Neutrals, multiwire circuits, GFCI, AFCI, the 125% rule, receptacle and lighting outlets, feeders.',
   lessons: [
     {
-      id: 'neutral', title: 'The neutral (Article 200)',
-      html: `
+      id: 'neutral', title: 'The neutral (Article 200)', html: `
 <ul>
 <li><b>One neutral per circuit</b>: a neutral can't be shared by more than one branch circuit, multiwire branch circuit, or set of feeder conductors unless the code specifically allows it ([[200.6(A)]]).</li>
 <li><b>Group them</b>: where neutrals of different circuits are in the same box or panel, each neutral must be grouped or marked with its hots (wire markers, zip ties) in at least one place in the enclosure ([[200.6(B)]]). That way nobody lands the wrong neutral.</li>
@@ -22,11 +21,29 @@
 [[fig:200-3]]
 [[fig:200-4]]
 [[fig:200-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:200-6]]
+[[fig:200-7]]
+[[fig:200-8]]
+[[fig:200-9]]
+[[fig:200-10]]
+[[fig:200-11]]
+[[fig:200-12]]
+[[fig:200-13]]
+[[fig:200-14]]
+[[fig:200-15]]
+[[fig:200-16]]
+[[fig:200-17]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[200.1]]: Article 200 contains the requirements for the use and identification of neutral and grounded-phase conductors and terminals. ►Figure 200-4 Article 200 contains the requirements for the use and identification of grounded conductors and terminals. ► Figure 200-4</li>
+<li><b>Neutral Conductor</b> [[200.4]]: Neutral conductors must comply with (A) and (8). (A) Installation. A single neutral conductor cannot be used for more than one branch circuit or multiwire branch circuit. (B) Multiple Circuits. The circuit conductors of each branch circuit must be identified o</li>
+<li><b>Identification of Terminals</b> [[200.10]]: (B) Receptacles. Receptacles must have the neutral terminal iden­ tified by: (1 ) A metal terminal or metal coating terminal that is substantially white or silver in color or marked by the word "white" or the letter "W." (2) If the terminal is not visible, the</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'mwbc', title: 'Multiwire branch circuits and identification',
-      html: `
+      id: 'mwbc', title: 'Multiwire branch circuits and identification', html: `
 <p>A <b>multiwire branch circuit (MWBC)</b> is two or three hots sharing one neutral: for example black, red, and blue with one white on a 208Y/120 V system.</p>
 <ul>
 <li>All conductors of an MWBC must come from the same panel or equipment ([[210.4(A)]]).</li>
@@ -46,7 +63,26 @@
 [[fig:210-10]]
 [[fig:210-11]]
 [[fig:210-12]]
-<!--HOLT_FIGS_END-->`
+[[fig:210-5]]
+[[fig:210-6]]
+[[fig:210-7]]
+[[fig:210-8]]
+[[fig:210-13]]
+[[fig:210-14]]
+[[fig:210-15]]
+[[fig:210-16]]
+[[fig:210-17]]
+[[fig:210-18]]
+[[fig:210-19]]
+[[fig:210-20]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[210.1]]: Article 210 provides the general requirements for branch circuits such as conductor sizing, overcurrent protection, identification, GFCI and AFCI protection, as well as receptacle outlet and lighting outlet requirements. ►Figure 210-1 Branch Circuits 210. 1 Sc</li>
+<li><b>Other Articles</b> [[210.3]]: Table 210.3 lists references for specific equipment provisions for branch circuits that amend or supplement those given in Article 210.</li>
+<li><b>Receptacle Outlets</b> [[210.50]]: (A) Cord Pendants. A cord connector supplied by a permanently connected cord pendant is considered a receptacle outlet. ►Figure 210-73 Cord Pendant Receptacle Outlets 210.50(A) _; ' ►Figure 210-73 (C) Appliance Receptacle Outlets. Receptacle outlets in dwellin</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'gfci', title: 'GFCI protection (210.8)',
@@ -86,6 +122,18 @@
 [[fig:210-26]]
 [[fig:210-28]]
 [[fig:210-30]]
+[[fig:210-27]]
+[[fig:210-29]]
+[[fig:210-31]]
+[[fig:210-36]]
+[[fig:210-37]]
+[[fig:210-38]]
+[[fig:210-39]]
+[[fig:210-40]]
+[[fig:210-41]]
+[[fig:210-42]]
+[[fig:210-43]]
+[[fig:210-44]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -108,6 +156,18 @@
 [[fig:210-50]]
 [[fig:210-51]]
 [[fig:210-52]]
+[[fig:210-45]]
+[[fig:210-46]]
+[[fig:210-47]]
+[[fig:210-53]]
+[[fig:210-54]]
+[[fig:210-55]]
+[[fig:210-56]]
+[[fig:210-57]]
+[[fig:210-58]]
+[[fig:210-59]]
+[[fig:210-62]]
+[[fig:210-63]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -153,6 +213,18 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 [[fig:210-33]]
 [[fig:210-34]]
 [[fig:210-35]]
+[[fig:210-65]]
+[[fig:210-69]]
+[[fig:210-71]]
+[[fig:210-72]]
+[[fig:210-73]]
+[[fig:210-74]]
+[[fig:210-75]]
+[[fig:210-76]]
+[[fig:210-77]]
+[[fig:210-78]]
+[[fig:210-79]]
+[[fig:210-81]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -191,11 +263,22 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 [[fig:210-70]]
 [[fig:210-80]]
 [[fig:210-82]]
+[[fig:210-83]]
+[[fig:210-84]]
+[[fig:210-85]]
+[[fig:210-86]]
+[[fig:210-87]]
+[[fig:210-88]]
+[[fig:210-89]]
+[[fig:210-90]]
+[[fig:210-91]]
+[[fig:210-92]]
+[[fig:210-93]]
+[[fig:210-94]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'commercial', title: 'Commercial outlet rules and feeders (215)',
-      html: `
+      id: 'commercial', title: 'Commercial outlet rules and feeders (215)', html: `
 <ul>
 <li><b>HVAC service receptacle</b>: a 125 V, single-phase, 15 or 20 A receptacle outlet is required at an accessible location within <b>25 ft</b> of heating, A/C, and refrigeration equipment, on the <b>same level</b>, and not on the load side of the equipment's disconnect ([[210.63(A)]]). Rooftop units count. It needs GFCI ([[210.8(E)]]).</li>
 <li><b>Electrical rooms</b>: in other than dwellings, where the wiring includes a solidly grounded system under <b>150 V to ground</b> (like 208Y/120), a receptacle outlet is required within 25 ft, in the same room or area as indoor switchboards, switchgear, panelboards, MCCs, and service equipment ([[210.63(B)]]).</li>
@@ -219,7 +302,25 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 [[fig:215-2]]
 [[fig:215-3]]
 [[fig:215-4]]
-<!--HOLT_FIGS_END-->`
+[[fig:215-5]]
+[[fig:215-6]]
+[[fig:215-7]]
+[[fig:215-8]]
+[[fig:215-9]]
+[[fig:215-10]]
+[[fig:215-11]]
+[[fig:215-12]]
+[[fig:215-13]]
+[[fig:215-14]]
+[[fig:215-15]]
+[[fig:215-16]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[215.1]]: Article 215 covers the installation, conductor sizing, and overcur­ rent protection requirements for feeder conductors. ►Figure 215-2</li>
+<li><b>Ex 1</b> 215.3: ------­ __ (Mall .... IMN&amp;1IW118- • ..- ,_ Jl'C WIII GIIY - UII CU OIILY•MJl:UT-Clllll Where the assembly, including the overcurrent devices protecting the feeder(s), is listed for operation at 100% of its rating, the ampere rating of the overcurrent device ca</li></ul>
+<!--MH_RULES_END-->`
     }
   ],
   questions: [
@@ -310,6 +411,14 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
     { t: 'find', l: 'commercial', q: 'Where are the AFCI requirements?', c: ['210.12', '210.8', '210.13', '406.4(D)'], w: '210.12.', r: '210.12' },
     { t: 'find', l: 'commercial', q: 'Where are required dwelling receptacle outlet locations?', c: ['210.52', '210.70', '406.12', '210.11'], w: '210.52. 210.70 is lighting outlets.', r: '210.52' },
     { t: 'find', l: 'commercial', q: 'Where is the rule for the HVAC service receptacle?', c: ['210.63', '440.14', '210.8(E)', '424.19'], w: '210.63 (and 210.8(E) requires it be GFCI).', r: '210.63' },
-    { t: 'find', l: 'commercial', q: 'Where is the max cord-and-plug load table for receptacles?', c: ['Table 210.21(B)(2)', 'Table 210.21(B)(3)', 'Table 210.24(1)', 'Table 400.5(A)(1)'], w: '(2) is max load; (3) is receptacle ratings.', r: 'Table 210.21(B)(2)' }
+    { t: 'find', l: 'commercial', q: 'Where is the max cord-and-plug load table for receptacles?', c: ['Table 210.21(B)(2)', 'Table 210.21(B)(3)', 'Table 210.24(1)', 'Table 400.5(A)(1)'], w: '(2) is max load; (3) is receptacle ratings.', r: 'Table 210.21(B)(2)' },
+  
+    { t: 'find', l: 'neutral', q: 'Where in the 2026 NEC is "Scope"?', c: ['200.1', '200.7', '200.10', '200.9'], w: 'Auto-generated from Mike Holt Vol. 1 (200.1).', r: '200.1' },
+    { t: 'find', l: 'neutral', q: 'Where in the 2026 NEC is "Neutral Conductor"?', c: ['200.4', '200.1', '200.7', '200.10'], w: 'Auto-generated from Mike Holt Vol. 1 (200.4).', r: '200.4' },
+    { t: 'find', l: 'neutral', q: 'Where in the 2026 NEC is "Identification of Terminals"?', c: ['200.10', '200.5', '200.11', '200.8'], w: 'Auto-generated from Mike Holt Vol. 1 (200.10).', r: '200.10' },
+    { t: 'find', l: 'mwbc', q: 'Where in the 2026 NEC is "Scope"?', c: ['210.1', '210.5', '210.8', '210.52'], w: 'Auto-generated from Mike Holt Vol. 1 (210.1).', r: '210.1' },
+    { t: 'find', l: 'mwbc', q: 'Where in the 2026 NEC is "Other Articles"?', c: ['210.3', '210.18', '210.22', '210.8'], w: 'Auto-generated from Mike Holt Vol. 1 (210.3).', r: '210.3' },
+    { t: 'find', l: 'mwbc', q: 'Where in the 2026 NEC is "Receptacle Outlets"?', c: ['210.50', '210.14', '210.12', '210.6'], w: 'Auto-generated from Mike Holt Vol. 1 (210.50).', r: '210.50' },
+    { t: 'find', l: 'commercial', q: 'Where in the 2026 NEC is "Scope"?', c: ['215.1', '215.15', '215.6', '215.18'], w: 'Auto-generated from Mike Holt Vol. 1 (215.1).', r: '215.1' },
   ]
 });

@@ -3,8 +3,7 @@
   blurb: 'Where the utility hands off power: drops, laterals, clearances, service entrance, disconnects, and feeders to other buildings.',
   lessons: [
     {
-      id: 'parts', title: 'Parts of a service',
-      html: `
+      id: 'parts', title: 'Parts of a service', html: `
 <p>The <b>service</b> is everything that brings power from the utility to the building's main disconnect. Key words from [[Art 100]]:</p>
 <div class="tablewrap"><table>
 <tr><th>Term</th><th>What it is</th></tr>
@@ -33,7 +32,26 @@
 [[fig:230-4]]
 [[fig:230-5]]
 [[fig:230-6]]
-<!--HOLT_FIGS_END-->`
+[[fig:230-7]]
+[[fig:230-8]]
+[[fig:230-9]]
+[[fig:230-10]]
+[[fig:230-11]]
+[[fig:230-12]]
+[[fig:230-13]]
+[[fig:230-14]]
+[[fig:230-15]]
+[[fig:230-16]]
+[[fig:230-17]]
+[[fig:230-18]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[230.1]]: Article 230 covers the installation requirements for service conduc­ tors and service disconnects. ►Figure 230-1</li>
+<li><b>Means of Attachment</b> [[230.27]]: Open conductors must be attached to fittings identified for use with service conductors or to noncombustible, nonabsorbent insulators securely attached to the building. ► Figure 230-18 (B) Attachment. Conductors cannot be attached to a mast between a weatherhe</li>
+<li><b>Delta High-Leg</b> 230.56: 3-Phase, 4-Wire System The high-leg conductor must ̚ ltliiiiii•.'\:: .̛ c__3 ѻ )-,-., .,..1...., be identified by an orange - color or other effective means. Identification must be placed at each point on the system U-----"'Ѽ where both a connection is made an</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'overhead', title: 'Overhead services: clearances and masts',
@@ -72,6 +90,18 @@
 [[fig:230-25]]
 [[fig:230-26]]
 [[fig:230-27]]
+[[fig:230-19]]
+[[fig:230-28]]
+[[fig:230-29]]
+[[fig:230-30]]
+[[fig:230-31]]
+[[fig:230-32]]
+[[fig:230-33]]
+[[fig:230-34]]
+[[fig:230-35]]
+[[fig:230-36]]
+[[fig:230-37]]
+[[fig:230-38]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -97,6 +127,18 @@
 [[fig:230-41]]
 [[fig:230-42]]
 [[fig:230-43]]
+[[fig:230-39]]
+[[fig:230-49]]
+[[fig:230-51]]
+[[fig:230-53]]
+[[fig:230-54]]
+[[fig:230-56]]
+[[fig:230-57]]
+[[fig:230-58]]
+[[fig:230-59]]
+[[fig:230-60]]
+[[fig:230-61]]
+[[fig:230-62]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -132,11 +174,12 @@
 [[fig:230-50]]
 [[fig:230-52]]
 [[fig:230-55]]
+[[fig:230-63]]
+[[fig:230-64]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'outside', title: 'Feeders to other buildings (225)',
-      html: `
+      id: 'outside', title: 'Feeders to other buildings (225)', html: `
 <p>[[Art 225]] covers branch circuits and feeders that run outside, on or between buildings, like a feeder from the main building to a detached shop.</p>
 <ul>
 <li><b>One supply per building</b>: a building fed from another building's service gets only one feeder or branch circuit, unless an exception applies (fire pumps, emergency and standby systems, capacity over 2000 A, different characteristics, and others) ([[225.30]]). A multiwire branch circuit counts as one.</li>
@@ -156,7 +199,29 @@
 [[fig:225-3]]
 [[fig:225-4]]
 [[fig:225-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:225-6]]
+[[fig:225-7]]
+[[fig:225-8]]
+[[fig:225-9]]
+[[fig:225-11]]
+[[fig:225-12]]
+[[fig:225-13]]
+[[fig:225-14]]
+[[fig:225-15]]
+[[fig:225-16]]
+[[fig:225-17]]
+[[fig:225-18]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[225.1]]: Article 225 contains the installation requirements for outside branch circuits and feeders installed on or between buildings, structures, or poles. ► Figure 225-1 Outside Branch Circuits and Feeders 225. 1 Scope Overhead Branch-Circuit or Feeder Conductors EHE</li>
+<li><b>Minimum Conductor Size and Support</b> [[225.6]]: (A) Overhead Spans (1) Conductor Size. Conductors 10 AWG and larger are permitted for overhead spans up to 50 ft long. For spans over 50 ft, the minimum size conductor is 8 AWG, unless supported by a messenger wire. ►Figure 225-2 (B) Festoon Lighting. Overhead</li>
+<li><b>Attachment of Overhead Conductors</b> [[225.16]]: (A) Point of Attachment. The point of attachment for overhead conductors must not be less than 10 ft above the finished grade [230.26]. ►Figure 225-4 Attachment of Overhead Conductors Point of Attachment 225. 16(A) ····· - --·· 10 ft - · Minimum - -- --_ ::</li>
+<li><b>Masts as Supports</b> [[225.17]]: Masts for the support of overhead conductors must be installed as follows: (A) Strength. The mast must have adequate mechanical strength, braces, or guy wires to safely withstand the strain caused by the conductors. ►Figure 225-5 (B) Attachment. Overhead condu</li>
+<li><b>Ex 3</b> 225.32: A disconnecting means isn't required within site of poles that support luminaires. ► Figure 225-23 Maximum Number of Disconnects</li>
+<li><b>Identification of Multiple Supplies</b> [[225.37]]: If a building is fed by more than one supply, a permanent plaque or directory must be installed at each feeder disconnect location denoting all other feeders supplying that building, and the area served by each.</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'more', title: 'Service conductors and equipment: more rules',
@@ -257,6 +322,14 @@
     { t: 'find', l: 'outside', q: 'Where are the vertical clearances for overhead service conductors?', c: ['230.24(B)', '225.18', '230.9', '680.9'], w: '230.24(B) (225.18 is for outside feeders/branch circuits).', r: '230.24(B)' },
     { t: 'find', l: 'outside', q: 'Where is the max number of service disconnects?', c: ['230.71', '230.72', '230.79', '225.33'], w: '230.71.', r: '230.71' },
     { t: 'find', l: 'outside', q: 'Where is the minimum service disconnect rating?', c: ['230.79', '230.42', '230.90', '230.71'], w: '230.79.', r: '230.79' },
-    { t: 'find', l: 'outside', q: 'Where is GFPE for services required?', c: ['230.95', '215.10', '210.13', '240.13'], w: '230.95 services; 215.10 feeders; 210.13 branch circuits.', r: '230.95' }
+    { t: 'find', l: 'outside', q: 'Where is GFPE for services required?', c: ['230.95', '215.10', '210.13', '240.13'], w: '230.95 services; 215.10 feeders; 210.13 branch circuits.', r: '230.95' },
+  
+    { t: 'find', l: 'parts', q: 'Where in the 2026 NEC is "Scope"?', c: ['230.1', '230.26', '230.72', '230.80'], w: 'Auto-generated from Mike Holt Vol. 1 (230.1).', r: '230.1' },
+    { t: 'find', l: 'parts', q: 'Where in the 2026 NEC is "Means of Attachment"?', c: ['230.27', '230.24', '230.1', '230.90'], w: 'Auto-generated from Mike Holt Vol. 1 (230.27).', r: '230.27' },
+    { t: 'find', l: 'outside', q: 'Where in the 2026 NEC is "Scope"?', c: ['225.1', '225.38', '225.33', '225.35'], w: 'Auto-generated from Mike Holt Vol. 1 (225.1).', r: '225.1' },
+    { t: 'find', l: 'outside', q: 'Where in the 2026 NEC is "Minimum Conductor Size and Support"?', c: ['225.6', '225.37', '225.12', '225.15'], w: 'Auto-generated from Mike Holt Vol. 1 (225.6).', r: '225.6' },
+    { t: 'find', l: 'outside', q: 'Where in the 2026 NEC is "Attachment of Overhead Conductors"?', c: ['225.16', '225.10', '225.39', '225.31'], w: 'Auto-generated from Mike Holt Vol. 1 (225.16).', r: '225.16' },
+    { t: 'find', l: 'outside', q: 'Where in the 2026 NEC is "Masts as Supports"?', c: ['225.17', '225.24', '225.31', '225.4'], w: 'Auto-generated from Mike Holt Vol. 1 (225.17).', r: '225.17' },
+    { t: 'find', l: 'outside', q: 'Where in the 2026 NEC is "Identification of Multiple Supplies"?', c: ['225.37', '225.4', '225.24', '225.12'], w: 'Auto-generated from Mike Holt Vol. 1 (225.37).', r: '225.37' },
   ]
 });

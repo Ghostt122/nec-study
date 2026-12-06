@@ -3,8 +3,7 @@
   blurb: 'Breakers and fuses: protecting wire, standard sizes, the next-size-up rule, tap rules, and where breakers can go.',
   lessons: [
     {
-      id: 'protect', title: 'Protecting conductors (240.4)',
-      html: `
+      id: 'protect', title: 'Protecting conductors (240.4)', html: `
 <p>The main job of a breaker or fuse is to protect the <b>wire</b> from overheating. The general rule: protect conductors at their ampacity from 310.14 ([[240.4]]).</p>
 <p><b>Power loss hazard</b>: where opening the circuit would create a hazard (fire pumps, material-handling magnets), overload protection isn't required, but <b>short-circuit protection</b> still is ([[240.4(A)]]).</p>
 <h3>Next size up: 800 A or less [[240.4(B)]]</h3>
@@ -45,7 +44,28 @@
 [[fig:240-4]]
 [[fig:240-5]]
 [[fig:240-6]]
-<!--HOLT_FIGS_END-->`
+[[fig:240-7]]
+[[fig:240-8]]
+[[fig:240-9]]
+[[fig:240-19]]
+[[fig:240-20]]
+[[fig:240-21]]
+[[fig:240-22]]
+[[fig:240-23]]
+[[fig:240-24]]
+[[fig:240-29]]
+[[fig:240-31]]
+[[fig:240-32]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[240.1]]: Article 240 covers the general requirements for overcurrent protec­ tion and the installation requirements of overcurrent protective devices. ►Figure 240-2 Fuses Type S Circuit Breakers • Overcurrent Protection 240. 1 Scope Edison Cartridge GFCI Copyright 2020</li>
+<li><b>Definition</b> [[240.2]]: Fault Current Normal Load Current Cycle Start of Fault Noncurrent-Limiting Device Reduced Fault Current Current-Limiting Device Copyright 2020, www.MikeHolt.com An overcurrent device (typically a fast-acting fuse) that reduces the fault current to a magnitude</li>
+<li><b>Copyright 2020, www.MikeHo!t.com</b> [[240.40]]: Cartridge fuses and fuses in circuits over 150 volts to ground. must be provided with a disconnecting means on their supply side so that each circuit containing fuses can be independently disconnected from the source of power. ► Figure 240-43 Mike Holt Enterpr</li>
+<li><b>General</b> [[240.60]]: (B) Noninterchangeable-DA to 6,000A Cartridge Fuseholders. Fuseholders must be designed so it will be difficult to put a fuse of any given class into a fuseholder designed for a current lower, or voltage higher, than that of the class to which the fuse belongs</li>
+<li><b>Series Ratings</b> [[240.86]]: Where a circuit breaker is used on a circuit having an available fault current higher than the marked interrupting rating by being connected on the load side of an approved overcurrent protective device having a higher rating, the circuit breaker must meet the</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'ratings', title: 'Standard ratings and how breakers work',
@@ -78,6 +98,18 @@
 [[fig:240-16]]
 [[fig:240-17]]
 [[fig:240-18]]
+[[fig:240-33]]
+[[fig:240-34]]
+[[fig:240-35]]
+[[fig:240-36]]
+[[fig:240-37]]
+[[fig:240-38]]
+[[fig:240-39]]
+[[fig:240-40]]
+[[fig:240-41]]
+[[fig:240-42]]
+[[fig:240-43]]
+[[fig:240-44]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -101,6 +133,17 @@
 [[fig:240-27]]
 [[fig:240-28]]
 [[fig:240-30]]
+[[fig:240-45]]
+[[fig:240-46]]
+[[fig:240-47]]
+[[fig:240-48]]
+[[fig:240-49]]
+[[fig:240-50]]
+[[fig:240-51]]
+[[fig:240-52]]
+[[fig:240-53]]
+[[fig:240-54]]
+[[fig:240-55]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -204,6 +247,12 @@
     { t: 'find', l: 'taps', q: 'Where is the rule for slash-rated breakers like 120/240 V and 480Y/277 V?', c: ['240.85', '240.83', '240.86', '110.9'], w: '240.85 Applications. 240.86 is series ratings.', r: '240.85' },
     { t: 'find', l: 'taps', q: 'Where is the table of standard OCPD ratings?', c: ['Table 240.6(A)', 'Table 240.4(G)', 'Table 310.16', 'Table 430.52'], w: 'Table 240.6(A).', r: 'Table 240.6(A)' },
     { t: 'find', l: 'taps', q: 'Where are the feeder tap rules?', c: ['240.21(B)', '240.4(E)', '210.19', '430.28'], w: '240.21(B).', r: '240.21(B)' },
-    { t: 'find', l: 'taps', q: 'Where is the "small conductor rule"?', c: ['240.4(D)', '310.16', '210.19(A)', '240.6'], w: '240.4(D).', r: '240.4(D)' }
+    { t: 'find', l: 'taps', q: 'Where is the "small conductor rule"?', c: ['240.4(D)', '310.16', '210.19(A)', '240.6'], w: '240.4(D).', r: '240.4(D)' },
+  
+    { t: 'find', l: 'protect', q: 'Where in the 2026 NEC is "Scope"?', c: ['240.1', '240.61', '240.86', '240.80'], w: 'Auto-generated from Mike Holt Vol. 1 (240.1).', r: '240.1' },
+    { t: 'find', l: 'protect', q: 'Where in the 2026 NEC is "Definition"?', c: ['240.2', '240.8', '240.22', '240.53'], w: 'Auto-generated from Mike Holt Vol. 1 (240.2).', r: '240.2' },
+    { t: 'find', l: 'protect', q: 'Where in the 2026 NEC is "Copyright 2020, www.MikeHo!t.com"?', c: ['240.40', '240.82', '240.83', '240.15'], w: 'Auto-generated from Mike Holt Vol. 1 (240.40).', r: '240.40' },
+    { t: 'find', l: 'protect', q: 'Where in the 2026 NEC is "General"?', c: ['240.60', '240.87', '240.92', '240.22'], w: 'Auto-generated from Mike Holt Vol. 1 (240.60).', r: '240.60' },
+    { t: 'find', l: 'protect', q: 'Where in the 2026 NEC is "Series Ratings"?', c: ['240.86', '240.7', '240.8', '240.89'], w: 'Auto-generated from Mike Holt Vol. 1 (240.86).', r: '240.86' },
   ]
 });

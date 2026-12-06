@@ -3,8 +3,7 @@
   blurb: 'Bend radius, where each cable is allowed and not allowed, support, ampacity, and grounding for MC, AC, NM, TC, SE/USE, UF, and MI.',
   lessons: [
     {
-      id: 'radius', title: 'Bending radius of every cable',
-      html: `
+      id: 'radius', title: 'Bending radius of every cable', html: `
 <p>Every cable article has a <b>.24 Bending Radius</b> section. The radius is measured to the <b>inner edge</b> of the bend, as a multiple of the cable's diameter. Bend tighter than this and you can crack the armor or damage the insulation.</p>
 <div class="tablewrap"><table>
 <tr><th>Cable</th><th>Minimum bending radius</th><th>Section</th></tr>
@@ -27,7 +26,29 @@
 [[fig:330-3]]
 [[fig:334-3]]
 [[fig:336-1]]
-<!--HOLT_FIGS_END-->`
+[[fig:330-1]]
+[[fig:330-2]]
+[[fig:330-9]]
+[[fig:330-10]]
+[[fig:330-11]]
+[[fig:330-12]]
+[[fig:330-13]]
+[[fig:330-14]]
+[[fig:330-15]]
+[[fig:330-16]]
+[[fig:330-17]]
+[[fig:330-18]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[330.1]]: Article 330 covers the use, installation, and construction specifica­ tions of metal-clad cable, Type MC. ►Figure 330-1 Metal-Clad Cable (Type MC) 330. 1 Scope Interlocking Metallic Sheath Copyright 2020, www.MikeHolt.com Article 330 covers the use, installati</li>
+<li><b>Definition</b> [[330.2]]: Type MC (Traditional) ARMOR SUITABLE AS EGC A factory assembly of one or more insulated circuit conductors enclosed in an armor of interlocking metal tape, or a smooth or corrugated metallic sheath. Copyright 2020, www.MikeHolt.com ► Figure 330-2 Mike Holt Ent</li>
+<li><b>Listing Requirements</b> 330.6: Type MC cable must be listed, and its fittings must be listed and iden­ tified for the use. ► Figure 330-3 and identified for such Copyright 2020, www.MikeHolt.com ► Figure 330-3</li>
+<li><b>Exposed Work</b> [[330.15]]: Exposed runs of Type MC cable, except as provided in 300.11 (8), must closely follow the surface of the building finish or running boards. Type MC cable installed on the bottom of floor or ceiling joists must be secured at every joist and not be subject to phy</li>
+<li><b>In Accessible Attics or Roof Spaces</b> [[330.23]]: Type MC cable installed in accessible attics or roof spaces must comply with 320.23. Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.CODE (632.2633) I 413330.24 I Metal-Clad Cable (Type MC)</li>
+<li><b>Conductor Ampacities</b> [[330.80]]: Type MC cable is permitted to have its conductor ampacity adjust­ ment and correction based on 90°C rated conductors in accordance with 310.15, but the conductor selected must be based on the 60°C column of Table 310.16. ►Figure 330-16 ► Figure 330-16 M C Cabl</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'mc', title: 'MC cable (Article 330)',
@@ -62,6 +83,7 @@
 [[fig:330-6]]
 [[fig:330-7]]
 [[fig:330-8]]
+[[fig:330-19]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -70,8 +92,7 @@
 <!--HOLT2026_END-->`
     },
     {
-      id: 'ac', title: 'AC cable (Article 320)',
-      html: `
+      id: 'ac', title: 'AC cable (Article 320)', html: `
 <h3>Allowed [[320.10]]</h3>
 <ul>
 <li>Feeders and branch circuits, <b>exposed or concealed</b>.</li>
@@ -97,17 +118,39 @@
 [[fig:320-4]]
 [[fig:320-5]]
 [[fig:320-6]]
+[[fig:320-1]]
+[[fig:320-2]]
+[[fig:320-7]]
+[[fig:320-8]]
+[[fig:320-9]]
+[[fig:320-10]]
+[[fig:320-11]]
+[[fig:320-12]]
+[[fig:320-13]]
+[[fig:320-14]]
+[[fig:320-15]]
+[[fig:320-16]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4936]]
 [[page2026:p2026_4938]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[320.1]]: Armored Cable (Type AC). A fabricated assembly of conductors in a flexible interlocked metal armor with an internal bonding strip in intimate contact with the armor for its entire length. ►Figure 320-2 This article covers the use, installation, and constructio</li>
+<li><b>Definition</b> [[320.2]]: Armored Cable (Type AC) 320. 1 Scope Copyright 2020, www.MikeHolt.com This article covers the use, installation, and construction specifications of armored cable, Type AC. ► Figure 320-1320.2 Definition Il The definition in this section applies within this art</li>
+<li><b>Listing Requirements</b> 320.6: Type AC cable and associated fittings must be listed. Part II. Installation</li>
+<li><b>Exposed Work</b> [[320.15]]: Exposed Type AC cable, except as provided in 300.11 (B), must closely follow the surface of the building finish or running boards. If installed on the bottom of floor or ceiling joists it must be secured at every joist and must not be subject to physical damag</li>
+<li><b>In Accessible Attics or Roof Spaces</b> [[320.23]]: (A) Cables Run Across the Top of Floor Joists. Where run across the top of floor joists, or across the face of rafters or studding within 7 ft of the floor or floor joists, Type AC cable must be protected by guard strips that are at least as high as the cable.</li>
+<li><b>Securing and Supporting</b> [[320.30]]: (A) General. Type AC cable must be supported and secured by staples; cable ties listed and identified for securing and supporting; straps, hangers, or similar fittings; or other approved means designed and installed so the cable is not damaged. ►Figure 320-9 ;</li>
+<li><b>Construction</b> [[320.100]]: Type AC cable must have an armor of flexible metal tape with an internal aluminum bonding strip in intimate contact with the armor for its entire length.</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'nm', title: 'NM cable (Romex, Article 334)',
-      html: `
+      id: 'nm', title: 'NM cable (Romex, Article 334)', html: `
 <h3>Where NM is allowed [[334.10]]</h3>
 <ul>
 <li>One- and two-family dwellings and their attached or detached garages and storage buildings.</li>
@@ -142,17 +185,36 @@
 [[fig:334-7]]
 [[fig:334-8]]
 [[fig:334-9]]
+[[fig:334-1]]
+[[fig:334-2]]
+[[fig:334-11]]
+[[fig:334-12]]
+[[fig:334-13]]
+[[fig:334-14]]
+[[fig:334-15]]
+[[fig:334-16]]
+[[fig:334-17]]
+[[fig:334-18]]
+[[fig:334-19]]
+[[fig:334-20]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4940]]
 [[page2026:p2026_4941]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>O Uses Permitted</b> [[334.1]]: Type NM cables can be used in: (1 ) One-family and two-family dwellings and their garages and storage buildings. ►Figure 334-4 N M Cable, Uses Permitted One- and Two-Family Dwelling Units 334. 10(1) Copyright 2020, www.MikeHolt.com NM cable can be installed in</li>
+<li><b>Definition</b> [[334.2]]: (ʧ14-/2-w-/G_N_M--B-60_o_vlr'-[ʨ1 -====-___, . l_ 41 ʩ Copyright 2020, www.MikeHolt.com A wiring method that encloses two or more insulated conductors within an outer nonmetallic jacket. ► Figure 334-2</li>
+<li><b>Listing Requirements</b> 334.6: Type NM cable and associated fittings must be listed. ►Figure 334-3 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.C0DE (632.2633) I 419334.1 O I Nonmetallic-Sheathed Cable (Type NM) NM Cable, Listing Requirements 334. 6 Copyright 2020, www.MikeHolt.com Ty</li>
+<li><b>Equipment Grounding Conductor</b> [[334.108]]: Type NM cable must have an insulated, covered, or bare equipment grounding conductor. ►Figure 334-24 NM Cable Equipment Grounding Conductors 334. 10814/2 w/G N M-B 600V Copyright 2020, www.MikeHolt.com NM cable must have an insulated, covered, or bare equipmen</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'others', title: 'TC, SE/USE, UF, and MI cable',
-      html: `
+      id: 'others', title: 'TC, SE/USE, UF, and MI cable', html: `
 <h3>TC: tray cable [[336.10]]</h3>
 <ul>
 <li>Power, lighting, control, and signal circuits; <b>in cable trays</b> and in raceways; outdoors on a messenger.</li>
@@ -182,12 +244,25 @@
 [[fig:338-2]]
 [[fig:340-1]]
 [[fig:340-2]]
+[[fig:338-3]]
+[[fig:338-4]]
+[[fig:338-5]]
+[[fig:338-6]]
+[[fig:338-7]]
+[[fig:338-8]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4942]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[338.1]]: Article 338 covers the use, installation, and construction specifica­ tions of service-entrance cable, Types SE and USE. ►Figure 338-1 Service-Entrance Cable (Types SE and USE) 338. 1 Scope Copyright 2020, www.MikeHolt.com Article 338 covers the use, installat</li>
+<li><b>Definition</b> [[338.2]]: Y 1-;: : P l SE cable is permitted only in aboveground installations and is permitted for branch circuits or feeders when installed according to 338.1 O(B). UndeԢm,nd .: 3 ell(( ::: USE cable is identified for underground use. Its covering is moisture resistan</li>
+<li><b>Listing Requirements</b> 338.6: Types SE and USE cables and associated fittings must be listed. ►Figure 338-3 SE and USE Cable Listing Requirements . 338. 61/l˰ ·˱··t · . . ' . ... . . . : : ... . .. . ., ̔ -« . . . . .. ,- , ' SE and USE cable and associated fittings must be listed. ► Figur</li></ul>
+<!--MH_RULES_END-->`
     }
   ],
   questions: [
@@ -226,6 +301,23 @@
     { l: 'others', q: 'The ampacity of Type UF cable is that of:', c: ['60°C conductors', '75°C conductors', '90°C conductors', 'Table 310.17'], w: '340.80.', r: '340.80' },
     { l: 'others', q: 'Can UF cable be direct buried?', c: ['Yes', 'No', 'Only in conduit', 'Only under 50 V'], w: '340.10(1).', r: '340.10' },
     { l: 'others', q: 'Can UF be used as service-entrance cable?', c: ['No', 'Yes', 'Only overhead', 'Only underground'], w: '340.12(1).', r: '340.12' },
-    { l: 'others', q: 'UF in direct sunlight must be:', c: ['Identified as sunlight resistant', 'Painted', 'In EMT', 'Never allowed'], w: '340.12(9).', r: '340.12' }
+    { l: 'others', q: 'UF in direct sunlight must be:', c: ['Identified as sunlight resistant', 'Painted', 'In EMT', 'Never allowed'], w: '340.12(9).', r: '340.12' },
+  
+    { t: 'find', l: 'radius', q: 'Where in the 2026 NEC is "Scope"?', c: ['330.1', '330.12', '330.116', '330.112'], w: 'Auto-generated from Mike Holt Vol. 1 (330.1).', r: '330.1' },
+    { t: 'find', l: 'radius', q: 'Where in the 2026 NEC is "Definition"?', c: ['330.2', '330.126', '330.10', '330.17'], w: 'Auto-generated from Mike Holt Vol. 1 (330.2).', r: '330.2' },
+    { t: 'find', l: 'radius', q: 'Where in the 2026 NEC is "Exposed Work"?', c: ['330.15', '330.31', '330.2', '330.112'], w: 'Auto-generated from Mike Holt Vol. 1 (330.15).', r: '330.15' },
+    { t: 'find', l: 'radius', q: 'Where in the 2026 NEC is "In Accessible Attics or Roof Spaces"?', c: ['330.23', '330.112', '330.30', '330.31'], w: 'Auto-generated from Mike Holt Vol. 1 (330.23).', r: '330.23' },
+    { t: 'find', l: 'radius', q: 'Where in the 2026 NEC is "Conductor Ampacities"?', c: ['330.80', '330.10', '330.112', '330.24'], w: 'Auto-generated from Mike Holt Vol. 1 (330.80).', r: '330.80' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Scope"?', c: ['320.1', '320.17', '320.104', '320.40'], w: 'Auto-generated from Mike Holt Vol. 1 (320.1).', r: '320.1' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Definition"?', c: ['320.2', '320.120', '320.17', '320.108'], w: 'Auto-generated from Mike Holt Vol. 1 (320.2).', r: '320.2' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Exposed Work"?', c: ['320.15', '320.1', '320.104', '320.108'], w: 'Auto-generated from Mike Holt Vol. 1 (320.15).', r: '320.15' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "In Accessible Attics or Roof Spaces"?', c: ['320.23', '320.10', '320.15', '320.120'], w: 'Auto-generated from Mike Holt Vol. 1 (320.23).', r: '320.23' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Securing and Supporting"?', c: ['320.30', '320.40', '320.10', '320.12'], w: 'Auto-generated from Mike Holt Vol. 1 (320.30).', r: '320.30' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Construction"?', c: ['320.100', '320.1', '320.120', '320.108'], w: 'Auto-generated from Mike Holt Vol. 1 (320.100).', r: '320.100' },
+    { t: 'find', l: 'nm', q: 'Where in the 2026 NEC is "O Uses Permitted"?', c: ['334.1', '334.23', '334.40', '334.100'], w: 'Auto-generated from Mike Holt Vol. 1 (334.1).', r: '334.1' },
+    { t: 'find', l: 'nm', q: 'Where in the 2026 NEC is "Definition"?', c: ['334.2', '334.40', '334.104', '334.23'], w: 'Auto-generated from Mike Holt Vol. 1 (334.2).', r: '334.2' },
+    { t: 'find', l: 'nm', q: 'Where in the 2026 NEC is "Equipment Grounding Conductor"?', c: ['334.108', '334.23', '334.15', '334.112'], w: 'Auto-generated from Mike Holt Vol. 1 (334.108).', r: '334.108' },
+    { t: 'find', l: 'others', q: 'Where in the 2026 NEC is "Scope"?', c: ['338.1', '338.24', '338.100', '338.120'], w: 'Auto-generated from Mike Holt Vol. 1 (338.1).', r: '338.1' },
+    { t: 'find', l: 'others', q: 'Where in the 2026 NEC is "Definition"?', c: ['338.2', '338.24', '338.100', '338.10'], w: 'Auto-generated from Mike Holt Vol. 1 (338.2).', r: '338.2' },
   ]
 });

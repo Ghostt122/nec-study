@@ -3,8 +3,7 @@
   blurb: 'Article 300 general rules, boxes and box fill (314), conductors (310), and the raceway articles. The biggest exam category.',
   lessons: [
     {
-      id: 'damage', title: 'Protection from damage (300.6)',
-      html: `
+      id: 'damage', title: 'Protection from damage (300.6)', html: `
 <p>[[300.6]]: where wiring is subject to physical damage, it must be protected. The details are about nails and screws going through walls later.</p>
 <ul>
 <li><b>Bored holes in wood</b>: the edge of the hole must be at least <b>1¼ in.</b> from the edge of the stud or joist. If not, cover it with a <b>steel plate at least 1/16 in. thick</b> ([[300.6(A)]]). RMC, IMC, PVC, RTRC, and EMT don't need the plate.</li>
@@ -26,12 +25,33 @@
 [[fig:300-13]]
 [[fig:300-14]]
 [[fig:300-15]]
+[[fig:300-6]]
+[[fig:300-7]]
+[[fig:300-8]]
+[[fig:300-9]]
+[[fig:300-16]]
+[[fig:300-17]]
+[[fig:300-18]]
+[[fig:300-19]]
+[[fig:300-25]]
+[[fig:300-26]]
+[[fig:300-27]]
+[[fig:300-28]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4932]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[300.1]]: (A) All Wiring Installations. Article 300 contains the general require­ ments for wiring methods and materials for power and lighting. ►Figure 300-1 General Requirements for All Wiring Installations 300. 1 (A) Scope Article 300 contains the general requirement</li>
+<li><b>Conductors</b> 300.3: (A) Single Conductors. Conductors must be installed in a Chapter 3 wiring method such as in a raceway, cable, or enclosure. ►Figure 300-3 VIOLATION: Single conductors must be installed in a Chapter 3 wiring method , such as a raceway, cable, or enclosure. ►Fig</li>
+<li><b>Length of Free Conductors</b> [[300.14]]: At least 6 in. of conductor, measured from the point in the box where the conductors enter the enclosure, must be available at each point for conductor splices or terminations. ►Figure 300-62 Boxes with openings less than 8 in. at any dimension must have at le</li>
+<li><b>Induced Alternating Currents</b> [[300.20]]: in Ferrous Metal Parts (A) Conductors Grouped Together. To minimize the induction heating of ferrous metal raceways and enclosures, and to maintain an effec­ tive ground-fault current path, all conductors of a circuit (including any neutral and equipment groun</li>
+<li><b>Note</b> [[300.21]]: 16 in.෼ 24 in. 16 in. Top View OKAY I I liioOi Top View • Copyright 2020, www.MikeHolt.com 3 examples (top view of wall) of outlet boxes installed on opposite sides of studs in a fire-rated assembly; a 24-in. minimum horizontal separation is required unless pr</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'underground', title: 'Underground (300.7)',
@@ -73,6 +93,18 @@
 [[fig:300-22]]
 [[fig:300-23]]
 [[fig:300-24]]
+[[fig:300-29]]
+[[fig:300-34]]
+[[fig:300-35]]
+[[fig:300-36]]
+[[fig:300-37]]
+[[fig:300-38]]
+[[fig:300-39]]
+[[fig:300-44]]
+[[fig:300-45]]
+[[fig:300-46]]
+[[fig:300-47]]
+[[fig:300-48]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -96,6 +128,18 @@
 [[fig:300-31]]
 [[fig:300-32]]
 [[fig:300-33]]
+[[fig:300-49]]
+[[fig:300-50]]
+[[fig:300-51]]
+[[fig:300-52]]
+[[fig:300-53]]
+[[fig:300-54]]
+[[fig:300-55]]
+[[fig:300-56]]
+[[fig:300-57]]
+[[fig:300-58]]
+[[fig:300-59]]
+[[fig:300-60]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -121,11 +165,22 @@
 [[fig:300-41]]
 [[fig:300-42]]
 [[fig:300-43]]
+[[fig:300-61]]
+[[fig:300-62]]
+[[fig:300-63]]
+[[fig:300-64]]
+[[fig:300-65]]
+[[fig:300-66]]
+[[fig:300-67]]
+[[fig:300-68]]
+[[fig:300-69]]
+[[fig:300-70]]
+[[fig:300-71]]
+[[fig:300-72]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'boxfill', title: 'Box fill (314.16)',
-      html: `
+      id: 'boxfill', title: 'Box fill (314.16)', html: `
 <p>Every box has a volume in cubic inches, either from [[Table 314.16(A)]] or marked on the box. Everything inside counts against it ([[314.16(B)]]). Each counted item uses the volume per conductor in [[Table 314.16(B)(4)]]:</p>
 <div class="tablewrap"><table>
 <tr><th>Wire size</th><th>14</th><th>12</th><th>10</th><th>8</th><th>6</th></tr>
@@ -176,12 +231,34 @@
 [[fig:314-13]]
 [[fig:314-14]]
 [[fig:314-15]]
+[[fig:314-1]]
+[[fig:314-2]]
+[[fig:314-3]]
+[[fig:314-4]]
+[[fig:314-5]]
+[[fig:314-6]]
+[[fig:314-7]]
+[[fig:314-8]]
+[[fig:314-9]]
+[[fig:314-16]]
+[[fig:314-17]]
+[[fig:314-18]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4932]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[314.1]]: Article 314 contains the installation requirements for outlet boxes, pull and junction boxes, conduit bodies, and hand hole enclosures. ►Figure 314-1 Outlet, Pull, and Junction Boxes; Conduit Bodies; and Handhole Enclosures ,rt,--,ş • 314. 1 Scope Junction Box</li>
+<li><b>Ex 1</b> [[314.3]]: (/) Copyright 2020, www.MikeHolt.com Metal raceways and metal cables can be used with nonmetallic boxes if all raceways are bonded together in the nonmetallic box. ►Figure 314-2 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.CODE (632.2633) I 383314.4 I Ou</li>
+<li><b>Conductors That Enter</b> 314.17: Boxes or Conduit Bodies (A) Openings to be Closed. Unused openings through which conduc­ tors enter a box must be closed in an approved manner identified for the application. ►Figure 314-31 Conductor Openings to be Closed 314. 17(A) Openings through which cond</li>
+<li><b>Two threaded I MC or RMC can support an</b> [[314.23(E)]]: outlet box without devices or luminaires if each raceway is supported within 36 in., or within 18 in. if all conduits are on one side. The ground is the "within 18 in." support. Pool Copyright 2020, www.MlkeHolt.com ►Figure 314-44 Ex: The following wiring meth</li>
+<li><b>VIOLATION: A free­</b> [[314.23(F)]]: standing outlet box with a device must be supported by two threaded I MC or RMC raceways within 18 in. of the box. 7 (G) Boxes in Concrete or Masonry. Boxes must be identified as suitably protected from corrosion and be securely embedded in concrete or masonry</li>
+<li><b>Handhole Enclosures</b> [[314.30]]: ' Handhole enclosures must be identified for underground use and be designed and installed to withstand all loads likely to be imposed on them. ►Figure 314-75 Handhole Enclosures</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'boxinstall', title: 'Installing boxes (314)',
@@ -231,6 +308,18 @@
 [[fig:314-23]]
 [[fig:314-24]]
 [[fig:314-25]]
+[[fig:314-19]]
+[[fig:314-26]]
+[[fig:314-27]]
+[[fig:314-28]]
+[[fig:314-29]]
+[[fig:314-30]]
+[[fig:314-31]]
+[[fig:314-32]]
+[[fig:314-33]]
+[[fig:314-34]]
+[[fig:314-35]]
+[[fig:314-36]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -239,8 +328,7 @@
 <!--HOLT2026_END-->`
     },
     {
-      id: 'wire', title: 'Wire: types, colors, and ampacity basics',
-      html: `
+      id: 'wire', title: 'Wire: types, colors, and ampacity basics', html: `
 <h3>Reading insulation letters</h3>
 <div class="tablewrap"><table>
 <tr><td><b>T</b></td><td>Thermoplastic insulation</td></tr>
@@ -292,16 +380,35 @@
 [[fig:310-4]]
 [[fig:310-5]]
 [[fig:310-10]]
+[[fig:310-6]]
+[[fig:310-7]]
+[[fig:310-8]]
+[[fig:310-9]]
+[[fig:310-11]]
+[[fig:310-12]]
+[[fig:310-13]]
+[[fig:310-14]]
+[[fig:310-15]]
+[[fig:310-16]]
+[[fig:310-17]]
+[[fig:310-18]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4934]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[310.1]]: Article 310 contains the general requirements for conductors rated up to and including 2,000V, including their insulation markings, ampacity ratings, and use. ►Figure 310-1 Note: For flexible cords and cable, see Article 400. For fixture wires, see Article 402</li>
+<li><b>Conductors</b> 310.3: (A) Minimum Size Conductors. The minimum sizes of conductors are 14 AWG copper or 12 AWG aluminum or copper-clad aluminum, except as permitted elsewhere in this Code.</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> 310.3(C): Conductors 8 AWG and larger installed in a raceway must be stranded, unless specifically permitted or required elsewhere in this Code to be solid. ►Figure 310-2</li>
+<li><b>Conductor Construction and Application</b> [[310.4]]: Table 310.4(A) provides information on conductor insulation proper­ ties such as letter type, maximum operating temperature, application, insulation, and outer cover properties. Only conductors in Tables 310.4(A) can be installed for the application identified</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'methods', title: 'Raceway articles: uses and limits',
-      html: `
+      id: 'methods', title: 'Raceway articles: uses and limits', html: `
 <p>Each article's .10 says where you <b>can</b> use it, and .12 says where you <b>can't</b>. The big ones:</p>
 <div class="tablewrap"><table>
 <tr><th>Method</th><th>Key "can't" or limit</th></tr>
@@ -349,16 +456,35 @@
 [[fig:300-3]]
 [[fig:300-4]]
 [[fig:300-5]]
+[[fig:376-1]]
+[[fig:376-2]]
+[[fig:376-3]]
+[[fig:376-4]]
+[[fig:376-5]]
+[[fig:376-6]]
+[[fig:376-7]]
+[[fig:376-8]]
+[[fig:376-9]]
+[[fig:376-10]]
+[[fig:376-11]]
+[[fig:376-12]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
 <p class="dim small">Pages photographed from Mike Holt's Understanding the 2026 NEC Vol. 1. Current section numbering.</p>
 [[page2026:p2026_4934]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>O Uses Permitted</b> [[376.1]]: Wireways are permitted to be used in the following manners: (1 ) Exposed. (2) In any hazardous ( classified) locations as permitted by other arti­ cles in the Code. (3) In wet locations where listed for the purpose. (4) Unbroken through walls, partitions, and</li>
+<li><b>Definition</b> 376.2: Metal Wireway. A sheet metal trough with hinged or removable covers for housing and protecting electrical conductors and cable, and in which conductors are placed after the raceway has been installed. ►Figure 376-2 etal Wirewa Copyright 2020, www.MikeHolt.com</li>
+<li><b>Conductors Connected in Parallel</b> [[376.20]]: Where conductors are installed in parallel as permitted in 310.10(G), the parallel conductors must be installed in groups consisting of not Note: The purpose of having all parallel conductor sets within the same group is to prevent current imbalance in the par</li>
+<li><b>Construction</b> [[376.100]]: (A) Electrical and Mechanical Continuity. Wireways must be constructed and installed so the electrical and mechanical continuity of the complete system are assured. ►Figure 376-17 Metal Wireways Electrical and Mechanical Continuity 376. 100(A) ► Figure 376-17</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'pipe', title: 'Running pipe: bends, cuts, threads, fittings',
-      html: `
+      id: 'pipe', title: 'Running pipe: bends, cuts, threads, fittings', html: `
 <p>Every raceway article is laid out the same way, so learn the numbers once: <b>.24</b> bends, <b>.28</b> reaming/trimming, <b>.30</b> support, <b>.42</b> couplings and connectors, <b>.46</b> bushings, <b>.60</b> grounding.</p>
 <h3>Bends (.24)</h3>
 <ul>
@@ -409,6 +535,16 @@
 [[fig:358-1]]
 [[fig:358-2]]
 [[fig:358-3]]
+[[fig:344-4]]
+[[fig:344-5]]
+[[fig:344-6]]
+[[fig:344-7]]
+[[fig:344-8]]
+[[fig:344-9]]
+[[fig:344-10]]
+[[fig:344-11]]
+[[fig:344-12]]
+[[fig:344-13]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -421,7 +557,18 @@
 [[page2026:p2026_4952]]
 [[page2026:p2026_4955]]
 [[page2026:p2026_4956]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[344.1]]: Article 344 covers the use, installation, and construction specifications of rigid metal conduit (Type RMC) and associated fittings. ►Figure 344-1 I conduit and associated 1 ► Figure 344-1344.2 Definition Rigid Metal Conduit (Type RMC). A listed metal raceway</li>
+<li><b>Definition</b> [[344.2]]: A listed steel circular raceway that can be threaded with integral or associated couplings. Copyright 2020, www.MikeHolt.com ►Figure 344-2 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.C0DE (632.2633) I 441344.6 I Rigid Metal Conduit (Type RMC)</li>
+<li><b>Listing Requirements</b> 344.6: RMC and associated fittings must be listed. Part II. Installation</li>
+<li><b>Dissimilar Metals</b> [[344.14]]: If practical, contact of RMC with dissimilar metals should be avoided to prevent the deterioration of the metal because of galvanic action. Aluminum and stainless steel fittings and enclosures are permitted to be used with galvanized steel rigid metal conduit</li>
+<li><b>Number of Conductors</b> [[344.22]]: For complete systems, the number of conductors in RMC is not permitted to exceed the percentage fill specified in Chapter 9, Table 1. Raceways must be large enough to permit the installation and removal of conductors without damaging the conductors' insulation</li>
+<li><b>Number of Bends (360°)</b> 344.26: To reduce stress and friction on conductor insulation, the total bends (including offsets) between pull points are not permitted to exceed 360°. ►Figure 344-4 and ►Figure 344-5 ►Figure 344-4</li>
+<li><b>Securing and Supporting</b> [[344.30]]: RMC must be securely fastened in place and supported in accor­ dance with (A) and (B). (A) Securely Fastened. RMC must be secured in accordance with any of the following: (1) Fastened within 3 ft of each outlet box, junction box, device box, cabinet, conduit b</li></ul>
+<!--MH_RULES_END-->`
     }
   ],
   questions: [
@@ -555,6 +702,26 @@
     { l: 'boxinstall', q: 'Wire-bending space at a terminal is measured:', c: ['In a straight line from the end of the lug or connector, perpendicular to the enclosure wall', 'From the center of the lug to the door', 'Along the curve of the conductor', 'From the knockout to the lug'], w: 'Table 312.9(B)(2) Note 1.', r: 'Table 312.9(B)(2)' },
     { l: 'boxinstall', q: 'When sizing a wiring gutter for parallel conductors, the gutter width is judged on the basis of:', c: ['The number of conductors in parallel', 'Only one conductor', 'The OCPD rating', 'The enclosure depth'], w: '312.9(A).', r: '312.9(A)' },
     { t: 'find', l: 'boxinstall', q: 'Where are the wire-bending space and gutter width rules for cabinets and panelboard enclosures?', c: ['312.9', '312.5', '314.28', '110.26'], w: '2026: 312.9 with Tables 312.9(A) and 312.9(B)(2). (Older books: 312.6.)', r: '312.9' },
-    { t: 'find', l: 'pipe', q: 'Where are the rules for conduit bodies (LBs) that contain splices?', c: ['314.16(C)', '314.28', '300.17', '314.23'], w: '314.16(C)(2).', r: '314.16(C)' }
+    { t: 'find', l: 'pipe', q: 'Where are the rules for conduit bodies (LBs) that contain splices?', c: ['314.16(C)', '314.28', '300.17', '314.23'], w: '314.16(C)(2).', r: '314.16(C)' },
+  
+    { t: 'find', l: 'damage', q: 'Where in the 2026 NEC is "Scope"?', c: ['300.1', '300.12', '300.7', '300.5'], w: 'Auto-generated from Mike Holt Vol. 1 (300.1).', r: '300.1' },
+    { t: 'find', l: 'damage', q: 'Where in the 2026 NEC is "Length of Free Conductors"?', c: ['300.14', '300.17', '300.12', '300.5'], w: 'Auto-generated from Mike Holt Vol. 1 (300.14).', r: '300.14' },
+    { t: 'find', l: 'damage', q: 'Where in the 2026 NEC is "Induced Alternating Currents"?', c: ['300.20', '300.15', '300.11', '300.18'], w: 'Auto-generated from Mike Holt Vol. 1 (300.20).', r: '300.20' },
+    { t: 'find', l: 'damage', q: 'Where in the 2026 NEC is "Note"?', c: ['300.21', '300.16', '300.12', '300.5'], w: 'Auto-generated from Mike Holt Vol. 1 (300.21).', r: '300.21' },
+    { t: 'find', l: 'boxfill', q: 'Where in the 2026 NEC is "Scope"?', c: ['314.1', '314.23', '314.6', '314.71'], w: 'Auto-generated from Mike Holt Vol. 1 (314.1).', r: '314.1' },
+    { t: 'find', l: 'boxfill', q: 'Where in the 2026 NEC is "Ex 1"?', c: ['314.3', '314.71', '314.16', '314.5'], w: 'Auto-generated from Mike Holt Vol. 1 (314.3).', r: '314.3' },
+    { t: 'find', l: 'boxfill', q: 'Where in the 2026 NEC is "Two threaded I MC or RMC can support an"?', c: ['314.23(E)', '314.1', '314.103', '314.30'], w: 'Auto-generated from Mike Holt Vol. 1 (314.23(E)).', r: '314.23(E)' },
+    { t: 'find', l: 'boxfill', q: 'Where in the 2026 NEC is "VIOLATION: A free­"?', c: ['314.23(F)', '314.1', '314.24', '314.102'], w: 'Auto-generated from Mike Holt Vol. 1 (314.23(F)).', r: '314.23(F)' },
+    { t: 'find', l: 'boxfill', q: 'Where in the 2026 NEC is "Handhole Enclosures"?', c: ['314.30', '314.20', '314.7', '314.25'], w: 'Auto-generated from Mike Holt Vol. 1 (314.30).', r: '314.30' },
+    { t: 'find', l: 'wire', q: 'Where in the 2026 NEC is "Scope"?', c: ['310.1', '310.6', '310.18', '310.14'], w: 'Auto-generated from Mike Holt Vol. 1 (310.1).', r: '310.1' },
+    { t: 'find', l: 'wire', q: 'Where in the 2026 NEC is "Conductor Construction and Application"?', c: ['310.4', '310.12', '310.15', '310.19'], w: 'Auto-generated from Mike Holt Vol. 1 (310.4).', r: '310.4' },
+    { t: 'find', l: 'methods', q: 'Where in the 2026 NEC is "O Uses Permitted"?', c: ['376.1', '376.70', '376.22', '376.100'], w: 'Auto-generated from Mike Holt Vol. 1 (376.1).', r: '376.1' },
+    { t: 'find', l: 'methods', q: 'Where in the 2026 NEC is "Conductors Connected in Parallel"?', c: ['376.20', '376.21', '376.22', '376.100'], w: 'Auto-generated from Mike Holt Vol. 1 (376.20).', r: '376.20' },
+    { t: 'find', l: 'methods', q: 'Where in the 2026 NEC is "Construction"?', c: ['376.100', '376.10', '376.12', '376.3'], w: 'Auto-generated from Mike Holt Vol. 1 (376.100).', r: '376.100' },
+    { t: 'find', l: 'pipe', q: 'Where in the 2026 NEC is "Scope"?', c: ['344.1', '344.22', '344.29', '344.24'], w: 'Auto-generated from Mike Holt Vol. 1 (344.1).', r: '344.1' },
+    { t: 'find', l: 'pipe', q: 'Where in the 2026 NEC is "Definition"?', c: ['344.2', '344.30', '344.20', '344.29'], w: 'Auto-generated from Mike Holt Vol. 1 (344.2).', r: '344.2' },
+    { t: 'find', l: 'pipe', q: 'Where in the 2026 NEC is "Dissimilar Metals"?', c: ['344.14', '344.1', '344.28', '344.22'], w: 'Auto-generated from Mike Holt Vol. 1 (344.14).', r: '344.14' },
+    { t: 'find', l: 'pipe', q: 'Where in the 2026 NEC is "Number of Conductors"?', c: ['344.22', '344.100', '344.3', '344.29'], w: 'Auto-generated from Mike Holt Vol. 1 (344.22).', r: '344.22' },
+    { t: 'find', l: 'pipe', q: 'Where in the 2026 NEC is "Securing and Supporting"?', c: ['344.30', '344.28', '344.120', '344.10'], w: 'Auto-generated from Mike Holt Vol. 1 (344.30).', r: '344.30' },
   ]
 });

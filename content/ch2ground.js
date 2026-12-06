@@ -3,8 +3,7 @@
   blurb: 'The most-tested article in the book: why we ground, the main bonding jumper, electrodes, GEC and EGC sizing, bonding.',
   lessons: [
     {
-      id: 'why', title: 'Grounding vs. bonding: what each one does',
-      html: `
+      id: 'why', title: 'Grounding vs. bonding: what each one does', html: `
 <p>Two different jobs, often confused ([[250.4(A)]]):</p>
 <ul>
 <li><b>Grounding</b> (connecting to the earth): limits voltage from lightning, line surges, and accidental contact with higher-voltage lines, and stabilizes voltage to earth.</li>
@@ -29,7 +28,35 @@
 [[fig:250-3]]
 [[fig:250-4]]
 [[fig:250-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:250-6]]
+[[fig:250-7]]
+[[fig:250-8]]
+[[fig:250-9]]
+[[fig:250-10]]
+[[fig:250-11]]
+[[fig:250-12]]
+[[fig:250-13]]
+[[fig:250-14]]
+[[fig:250-15]]
+[[fig:250-19]]
+[[fig:250-22]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[250.1]]: Article 250 covers the general requirements for the grounding and bonding of electrical installations. ►Figure 250-1 Service Grounding and Bonding 250. 1 Scope Transformer Copyright 2020, www.MikeHolt.com Legend EGG: Equipment Grounding Conductor GEC: Groundin</li>
+<li><b>Protection of Ground Clamps and Fittings</b> [[250.10]]: Ground clamps and fittings subject to physical damage must be protected. ►Figure 250-42 EGCs, GECs, and bonding conductors can be connected by self-tapping machine screws that engage at least two threads in the enclosure. Legend EGC: Equipment Grounding Conduc</li>
+<li><b>Ungrounded Systems</b> [[250.21]]: (B) Ground Detectors. Ungrounded alternating-current systems from 50V to 1,000V or less are not required to be grounded if: (1) The ungrounded systems operating between 120V and 1,000V as permitted in 250.21 (A) have ground detectors installed on the system. (</li>
+<li><b>Legeod</b> [[250.21(C)]]: EGC: Equipment Grounding Conductor GEC: Grounding Bectrode Conductor SBJ: System Bonding Jumper SSBJ: Supp!y-Slde Bonding Jumper Transformer Disconnect CAUTION Ungrounded System Operating - Volts Between Conductors Ungrounded systems must be legibly marked "Ca</li>
+<li><b>Generators-Portable and</b> [[250.34]]: Vehicle- or Trailer-Mounted --------- (A) Portable Generators. A portable generator is not required to be connected to a grounding electrode (grounded) where all the following conditions are met: (1) The generator only supplies equipment and/or receptacles mou</li>
+<li><b>High-Impedance Grounded Systems</b> [[250.36]]: High-impedance grounded three-phase systems up to 1 ,000V are permitted where all the following conditions are met: ►Figure 250-102 (1 ) Conditions of maintenance and supervision ensure that only qual- ified persons service the installation. (2) Ground detecto</li>
+<li><b>Auxiliary Grounding Electrodes</b> [[250.54]]: Grounding electrodes that are not required by the NEC are called "auxil­ iary electrodes" and can be connected to the equipment grounding conductors. Since they serve no purpose related to the electrical safety addressed by the Code, they have no NEC requireme</li>
+<li><b>Service Raceways and Enclosures</b> [[250.80]]: Metal enclosures and raceways containing service conductors must be bonded to the service neutral conductor if the electrical system is grounded.</li>
+<li><b>General</b> [[250.90]]: Bonding must be provided where necessary to ensure electrical continuity and the capacity to conduct safely any fault current likely to be imposed</li>
+<li><b>Metal Enclosures</b> [[250.109]]: ---------- Metal enclosures can be used to connect bonding jumpers or equipment grounding conductors ( or both) together to become part of an effective ground-fault current path. Metal covers and metal fittings attached to these metal enclosures are considered</li>
+<li><b>Equipment Connected by</b> [[250.134]]: Permanent Wiring Methods Except as permitted for services or separately derived systems [250.142(A)], metal parts of equipment, raceways, and enclosures must be connected to an equipment grounding conductor by any of the following methods: (D_Equipment Groundi</li>
+<li><b>Cord-and-Plug-Connected</b> [[250.138]]: (A) Equipment Grounding Conductor. Metal parts of cord-and­ plug-connected equipment must be connected to an equipment grounding conductor that terminates to a grounding-type attachment plug. ►Figure 250-239 Equipment Grounding Conductor 250. 138(A) Metal part</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'service', title: 'At the service: the one place neutral meets ground',
@@ -60,6 +87,18 @@
 [[fig:250-20]]
 [[fig:250-21]]
 [[fig:250-25]]
+[[fig:250-23]]
+[[fig:250-24]]
+[[fig:250-26]]
+[[fig:250-27]]
+[[fig:250-28]]
+[[fig:250-29]]
+[[fig:250-30]]
+[[fig:250-31]]
+[[fig:250-32]]
+[[fig:250-33]]
+[[fig:250-34]]
+[[fig:250-35]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -103,6 +142,18 @@
 [[fig:250-75]]
 [[fig:250-80]]
 [[fig:250-82]]
+[[fig:250-36]]
+[[fig:250-37]]
+[[fig:250-38]]
+[[fig:250-39]]
+[[fig:250-40]]
+[[fig:250-41]]
+[[fig:250-42]]
+[[fig:250-43]]
+[[fig:250-44]]
+[[fig:250-45]]
+[[fig:250-46]]
+[[fig:250-47]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -140,6 +191,18 @@
 [[fig:250-92]]
 [[fig:250-93]]
 [[fig:250-94]]
+[[fig:250-48]]
+[[fig:250-49]]
+[[fig:250-50]]
+[[fig:250-51]]
+[[fig:250-52]]
+[[fig:250-53]]
+[[fig:250-54]]
+[[fig:250-55]]
+[[fig:250-56]]
+[[fig:250-57]]
+[[fig:250-58]]
+[[fig:250-59]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -166,6 +229,18 @@
 [[fig:250-112]]
 [[fig:250-113]]
 [[fig:250-115]]
+[[fig:250-60]]
+[[fig:250-61]]
+[[fig:250-62]]
+[[fig:250-63]]
+[[fig:250-64]]
+[[fig:250-65]]
+[[fig:250-66]]
+[[fig:250-67]]
+[[fig:250-68]]
+[[fig:250-69]]
+[[fig:250-70]]
+[[fig:250-76]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -225,6 +300,18 @@
 [[fig:250-133]]
 [[fig:250-135]]
 [[fig:250-140]]
+[[fig:250-77]]
+[[fig:250-78]]
+[[fig:250-79]]
+[[fig:250-81]]
+[[fig:250-83]]
+[[fig:250-84]]
+[[fig:250-85]]
+[[fig:250-86]]
+[[fig:250-87]]
+[[fig:250-88]]
+[[fig:250-89]]
+[[fig:250-95]]
 <!--HOLT_FIGS_END-->`
     }
   ],
@@ -312,6 +399,13 @@
     { l: 'egc', q: 'A receptacle on a surface-mounted metal box may use direct metal-to-metal yoke contact for grounding if:', c: ['At least one insulating washer is removed so the yoke contacts the box', 'The box is painted', 'The cover is plastic', 'Never'], w: '250.146(A)(1).', r: '250.146' },
     { t: 'find', l: 'egc', q: 'Where are the rules for bonding metal water piping, gas piping, and building steel?', c: ['250.104', '250.92', '250.66', '250.122'], w: '250.104.', r: '250.104' },
     { t: 'find', l: 'egc', q: 'Where are the grounding rules for separately derived systems (transformers)?', c: ['250.30', '250.32', '250.24', '250.36'], w: '250.30.', r: '250.30' },
-    { t: 'find', l: 'egc', q: 'Where is the table for sizing main bonding jumpers and supply-side bonding jumpers?', c: ['Table 250.102(C)(1)', 'Table 250.122', 'Table 250.66', 'Table 310.16'], w: 'Table 250.102(C)(1).', r: 'Table 250.102(C)(1)' }
+    { t: 'find', l: 'egc', q: 'Where is the table for sizing main bonding jumpers and supply-side bonding jumpers?', c: ['Table 250.102(C)(1)', 'Table 250.122', 'Table 250.66', 'Table 310.16'], w: 'Table 250.102(C)(1).', r: 'Table 250.102(C)(1)' },
+  
+    { t: 'find', l: 'why', q: 'Where in the 2026 NEC is "Scope"?', c: ['250.1', '250.148', '250.96', '250.114'], w: 'Auto-generated from Mike Holt Vol. 1 (250.1).', r: '250.1' },
+    { t: 'find', l: 'why', q: 'Where in the 2026 NEC is "Protection of Ground Clamps and Fittings"?', c: ['250.10', '250.126', '250.100', '250.109'], w: 'Auto-generated from Mike Holt Vol. 1 (250.10).', r: '250.10' },
+    { t: 'find', l: 'why', q: 'Where in the 2026 NEC is "Ungrounded Systems"?', c: ['250.21', '250.6', '250.100', '250.86'], w: 'Auto-generated from Mike Holt Vol. 1 (250.21).', r: '250.21' },
+    { t: 'find', l: 'why', q: 'Where in the 2026 NEC is "Legeod"?', c: ['250.21(C)', '250.54', '250.4', '250.66'], w: 'Auto-generated from Mike Holt Vol. 1 (250.21(C)).', r: '250.21(C)' },
+    { t: 'find', l: 'why', q: 'Where in the 2026 NEC is "Generators-Portable and"?', c: ['250.34', '250.176', '250.134', '250.92'], w: 'Auto-generated from Mike Holt Vol. 1 (250.34).', r: '250.34' },
+    { t: 'find', l: 'why', q: 'Where in the 2026 NEC is "High-Impedance Grounded Systems"?', c: ['250.36', '250.166', '250.12', '250.20'], w: 'Auto-generated from Mike Holt Vol. 1 (250.36).', r: '250.36' },
   ]
 });

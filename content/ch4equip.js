@@ -3,8 +3,7 @@
   blurb: 'Flexible cords, fixture wire, switches and receptacles, panelboards, luminaires, appliances, and space heating.',
   lessons: [
     {
-      id: 'cords', title: 'Flexible cords and fixture wire (400, 402)',
-      html: `
+      id: 'cords', title: 'Flexible cords and fixture wire (400, 402)', html: `
 <p>Cords are for things that move, vibrate, or get unplugged, not a shortcut around real wiring.</p>
 <h3>Allowed uses [[400.10]]</h3>
 <p>Pendants, wiring of luminaires, portable and mobile equipment, elevator cables, cranes and hoists, equipment that's frequently interchanged, preventing noise or vibration transmission, appliances designed to be removed for maintenance, connecting moving parts, and where specifically permitted elsewhere. When used for portable equipment, frequently interchanged equipment, or removable appliances, the cord needs an attachment plug and must be fed from a receptacle.</p>
@@ -40,11 +39,26 @@
 [[fig:400-3]]
 [[fig:400-4]]
 [[fig:400-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:400-6]]
+[[fig:400-7]]
+[[fig:400-8]]
+[[fig:400-9]]
+[[fig:400-10]]
+[[fig:400-11]]
+[[fig:400-12]]
+[[fig:400-13]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[400.1]]: Article 400 covers the general requirements, applications, and construc­ tion specifications for flexible cords and flexible cables as contained in Table 400.4. ►Figure 400-1 ' Copyright 2020, WWW. ikeHoll.com • :.v. , o, __ _ Article 400 covers the general re</li>
+<li><b>Suitability</b> 400.3: Flexible cords and flexible cables, as well as their fittings, must be suitable for the use and location. ►Figure 400-2 - . -.--­--- -------, s and Flex· bles Flexible cords and flexible cables, as well as their fittings must be suitable for the use and locati</li>
+<li><b>Types of Flexible Cords and Flexible Cables</b> [[400.4]]: </li>
+<li><b>Ampacity of Flexible Cords</b> [[400.5]]: and Flexible Cables (A) Ampacity Tables. Table 400.5(A)(1) lists the ampacity for the individual conductors inside manufactured flexible cords while Table 400.5(A)(2) lists the ampacity for overall cord assemblies with not more than three current-carrying cond</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'switches', title: 'Switches (404 and 406)',
-      html: `
+      id: 'switches', title: 'Switches (404 and 406)', html: `
 <p>In the 2026 NEC, <b>general-use snap switches</b> (regular light switches), dimmers, and control switches moved into <b>Article 406</b> (Wiring Devices). Article 404 now mostly covers knife switches, enclosed switches, and similar.</p>
 <ul>
 <li><b>Hot side only</b>: 3-way and 4-way switches switch only the ungrounded conductor. In metal raceways, keep the travelers with the circuit (300.22). Switches can't open the neutral unless they open all conductors together ([[406.30]]).</li>
@@ -78,7 +92,29 @@
 [[fig:404-8]]
 [[fig:404-10]]
 [[fig:404-12]]
-<!--HOLT_FIGS_END-->`
+[[fig:406-4]]
+[[fig:406-5]]
+[[fig:406-6]]
+[[fig:406-7]]
+[[fig:406-9]]
+[[fig:406-11]]
+[[fig:406-13]]
+[[fig:406-14]]
+[[fig:406-16]]
+[[fig:406-17]]
+[[fig:406-18]]
+[[fig:406-19]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[406.1]]: Article 406 covers the rating, type, and installation of receptacles and attachment plugs. ►Figure 406-1 Receptacles and Attachment Plugs (Caps) 406. 1 Scope Copyright 2020, www.MikeHoll.com Article 406 covers the rating, type, and installation of receptacles</li>
+<li><b>Definition</b> [[406.2]]: A housing shield (hood) over a faceplate for flush­ mounted wiring devices, or an integral component of an outlet box or a faceplate for flush-mounted wiring devices, commonly known as a "bubble cover." ►Figure 406-2406.3 Receptacle Rating and Type (A) Recepta</li>
+<li><b>Grounding-Type Receptacle</b> 406.4(A): With Bonding Jumper Self-Grounding Type No Bonding Jumper Copyright 2020, www.MikeHolt.com Receptacles installed on 15A and 20A branch circuits must be of the grounding type. ►Figure 406-7 Multiple Receptacle Rating 210.21(8)(3) Comment Copyright 2020, www.Mik</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> 406.4(C): The EGC contacts of receptacles must be connected to the EGC of the circuit supplying the receptacle. Note: For installation requirements for reducing electromagnetic inter­ ference, see 250.146(0). The branch-circuit wiring method must include or provide an e</li>
+<li><b>Receptacle Mounting</b> 406.5: Receptacles must be installed in outlet boxes that are securely fastened in place in accordance with 314.23.</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> 406.5(J): Receptacles must not be in enclosures with other devices if the voltage between devices exceeds 300V unless the devices are separated by an identified barrier. ►Figure 406-22406.6 Receptacle Faceplates Faceplates for receptacles must completely cover the outle</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'receptacles', title: 'Receptacles (406)',
@@ -116,11 +152,22 @@
 [[fig:406-12]]
 [[fig:406-15]]
 [[fig:406-20]]
+[[fig:406-21]]
+[[fig:406-22]]
+[[fig:406-23]]
+[[fig:406-24]]
+[[fig:406-25]]
+[[fig:406-26]]
+[[fig:406-27]]
+[[fig:406-28]]
+[[fig:406-29]]
+[[fig:406-30]]
+[[fig:406-31]]
+[[fig:406-32]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'panels', title: 'Panelboards and switchboards (408)',
-      html: `
+      id: 'panels', title: 'Panelboards and switchboards (408)', html: `
 <ul>
 <li><b>Circuit directory</b>: every circuit must be clearly and specifically described, including spares. "Lights" or "Kitchen" isn't specific. Descriptions can't depend on who lives in a room ("Bobby's room") ([[408.4(A)]]).</li>
 <li><b>Source of supply</b>: panels fed by feeders in other than one- or two-family dwellings must be marked with where the power comes from (for example, "Fed from MDP, Elec Rm 101"), on a permanent label that isn't handwritten ([[408.4(B)]]).</li>
@@ -146,11 +193,27 @@
 [[fig:408-3]]
 [[fig:408-4]]
 [[fig:408-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:408-6]]
+[[fig:408-7]]
+[[fig:408-8]]
+[[fig:408-9]]
+[[fig:408-10]]
+[[fig:408-11]]
+[[fig:408-12]]
+[[fig:408-13]]
+[[fig:408-14]]
+[[fig:408-15]]
+[[fig:408-16]]
+[[fig:408-17]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[408.1]]: Article 408 covers the requirements for switchboards and panel boards that control power and lighting circuits. ►Figure 408-1 --•-wrr:---..--.HM iinl Ţ Switchboards and Panelboards 408. 1 Scope Article 408 covers the requirements for switchboards and panelboar</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'lights', title: 'Luminaires (410)',
-      html: `
+      id: 'lights', title: 'Luminaires (410)', html: `
 <h3>Bathtubs and showers [[410.10(D)]]</h3>
 <p>No cord-connected, chain-, cable-, or cord-hung luminaires, track lighting, pendants, or ceiling fans with light kits within <b>3 ft horizontally and 8 ft vertically</b> from the top of the tub rim or shower threshold. Luminaires within the actual tub or shower footprint up to 8 ft must be marked for damp or wet locations, and <b>wet</b> if subject to shower spray.</p>
 <h3>Clothes closets [[410.16]]</h3>
@@ -180,11 +243,41 @@
 [[fig:410-3]]
 [[fig:410-4]]
 [[fig:410-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:410-6]]
+[[fig:410-7]]
+[[fig:410-8]]
+[[fig:410-9]]
+[[fig:410-10]]
+[[fig:410-11]]
+[[fig:410-12]]
+[[fig:410-13]]
+[[fig:410-14]]
+[[fig:410-15]]
+[[fig:410-16]]
+[[fig:410-17]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[410.1]]: Article 410 covers luminaires, lampholders, lamps, decorative lighting products, lighting accessories for temporary seasonal and holiday use, portable flexible lighting products, and the wiring and equipment of such products and lighting installations. ►Figure</li>
+<li><b>Listing Required</b> 410.6: Luminaires, lampholders, and retrofit kits must be listed. ►Figure 410-3 ► Figure 410-3410. 7 Reconditioned Equipment Luminaires, lampholders, and retrofit kits are permitted to be recon­ ditioned. If a retrofit kit is installed in a luminaire in accordance wi</li>
+<li><b>Connection of Electric­</b> [[410.24]]: Discharge and LED Luminaires (A) Luminaires Supported Independently of the Outlet Box. Electric-discharge and LED luminaires supported independently of the outlet box must be connected to the branch circuit with a raceway or with Types MC, AC, or NM cable. ►Fi</li>
+<li><b>Permitted Wiring Methods</b> [[410.24(A)]]: • Metal or Nonmetallic Raceways • Types MC, AC, or N M Cable • Flexible Cords installed per 410.62(8) or (C). Copyright 2020, www.MikeHolt.com Connection of Electric­ Discharge and LED Luminaires Independent of Outlet Box</li>
+<li><b>Supports</b> [[410.30]]: (B) Poles. Poles used to support luminaires can be used as a raceways to enclose supply conductors where the following conditions are met:</li>
+<li><b>Cord-Connected Luminaires</b> [[410.62]]: (C) Electric-Discharge and LED Luminaires. 552 I Mike Holt's Illustrated Guide to Understanding the 2020 National Electrical Code, Volume 1 (1) Cord-Connected Installation. A luminaire or a listed assembly in compliance with any of the conditions in 410.62(C)(</li>
+<li><b>Access to Other Boxes</b> [[410.118]]: Luminaires recessed in ceilings, floors, or walls must not be used to access outlet, pull, junction boxes, or conduit bodies unless the box or conduit body is an integral part of the listed luminaire. Part XII. Electric-Discharge Lighting</li>
+<li><b>General</b> [[410.130]]: (G) Disconnecting Means. (1) General. In indoor locations, other than dwellings and associated accessory structures, fluorescent luminaires that utilize double-ended lamps must have a disconnect connector located internal to the lumi­ naire. ►Figure 410-29 Flu</li>
+<li><b>Installation</b> 410.151: (A) Track Lighting. Track lighting must be permanently installed and permanently connected to the branch-circuit wiring. (B) Circuit Rating. The connected load on a lighting track is not permitted to exceed the rating of the track, and the track must not be su</li>
+<li><b>Fastening</b> [[410.154]]: Track lighting must be securely mounted to support the weight of the luminaires. A single track section 4 ft or shorter in length must have two supports and, where installed in a continuous row, each indi­ vidual track section of not more than 4 ft in length m</li>
+<li><b>General</b> [[410.170]]: ------ Luminaires complying with Parts I, II, Ill, IV, V, VI, VII, IX, X, XI, and XII of this article are permitted to be used for horticultural lighting. Part XVI additionally applies to lighting equipment specifically identified for horticultural use. Note:</li>
+<li><b>Installation and Use</b> 410.174: Lighting equipment identified for horticultural use must be installed and used in accordance with the manufacturer's installation instruc­ tions and installation markings on the equipment.</li>
+<li><b>Locations Not Permitted</b> [[410.176]]: (A) General Lighting. Lighting equipment identified tor horticultural use is not permitted for general illumination unless such use is indi­ cated in the manufacturer's instructions. (B) Installed Location. Lighting equipment identified for horticultural use m</li>
+<li><b>Flexible Cord</b> [[410.178]]: -------- Flexible cord is only permitted when provided as part of listed lighting equipment identified for horticultural use for any of the following applications: (1) Connecting a horticultural lighting luminaire directly to a branch­ circuit outlet (2) Inter</li>
+<li><b>Ground-Fault Circuit-</b> [[410.184]]: - - - -- -- - -- ---- ----- l11Jʭrru_ptʮr_Pr_Ƴ!ʯ-ʰ!!Ƴ_'! Lighting equipment identified for horticultural use using flexible cord( s) must be supplied by GFCl-protected lighting outlets. Special fittings identified for the support of horticultural lighting equi</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'appliances', title: 'Appliances (422)',
-      html: `
+      id: 'appliances', title: 'Appliances (422)', html: `
 <ul>
 <li><b>Water heaters</b>: fixed storage water heaters of 120 gal or less are considered <b>continuous loads</b> ([[422.13]]), so the branch circuit is sized at 125%.</li>
 <li><b>Overcurrent protection</b> for a single non-motor appliance: not over the rating marked on it. If unmarked: 20 A max for appliances 13.3 A or less, or 150% of the rating for appliances over 13.3 A ([[422.11(E)]]).</li>
@@ -210,7 +303,30 @@
 [[fig:422-3]]
 [[fig:422-4]]
 [[fig:422-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:422-6]]
+[[fig:422-7]]
+[[fig:422-8]]
+[[fig:422-9]]
+[[fig:422-10]]
+[[fig:422-11]]
+[[fig:422-12]]
+[[fig:422-13]]
+[[fig:422-14]]
+[[fig:422-15]]
+[[fig:422-16]]
+[[fig:422-17]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[422.1]]: The scope of Article 422 includes appliances in any occupancy. ►Figure 422-1 Appliances 422. 1 Scope •• c&amp;Qe •• ■ G&gt;OG&gt; ..=. -=--- Waste. D == f.:a':i Water D Heaters Ovens Cooktops Disposals Ranges a:IJlllil •O • tlIIIIIIl eo o Ą Refrigerators Washers ąĆers i</li>
+<li><b>GFCI Protection</b> [[422.5]]: (A) General. The following appliances rated 60A or less must be GFCI protected by Class "A" protective devices [422.5(8)]. (1) Automotive vacuum machines. ►Figure 422-2 ►Figure 422-2 (2) Drinking water coolers and bottle fill stations. ►Figure 422-3 (3) Cord-a</li>
+<li><b>Central Heating Equipment</b> [[422.12]]: Central heating equipment must be supplied by an individual branch circuit.</li>
+<li><b>Central Vacuums</b> 422.15: (A) Circuit Loading. Listed central vacuum systems must be on a sepa­ rate circuit if the ampere rating of the equipment exceeds 50 percent of the ampere rating of the circuit [210.23(A)(2)]. ►Figure 422-11 Central Vacuums Circuit Loading 422. 15(A) A separate</li>
+<li><b>Support of Ceiling­</b> [[422.18]]: Suspended {Paddle) Fans Ceiling-suspended (paddle) fans must be supported independently of an outlet box or by one of the following: (1 ) A listed outlet box or listed outlet box system identified for the use in accordance with 314.27(C). ►Figure 422-18 Ceilin</li>
+<li><b>Space for Conductors</b> [[422.19]]: The combined volume of the canopy of ceiling-suspended (paddle) fans and outlet box must provide sufficient space so conductors and their connecting devices are capable of being installed in accor­ dance with 314.16.</li>
+<li><b>Disconnection-General</b> [[422.30]]: Each appliance must have a means to simultaneously disconnect all circuit phase conductors.</li></ul>
+<!--MH_RULES_END-->`
     }
   ],
   questions: [
@@ -286,6 +402,25 @@
     { v: 1, l: 'switches', q: 'Fused switches and breakers on busway may be at busway level if:', c: ['Suitable means are provided to operate the handle from the floor', 'They are labeled', 'They are under 100 A', 'Never'], w: '404.10(A)(2)(1).', r: '404.10(A)' },
     { v: 1, l: 'panels', q: 'Top and bottom wire-bending space in a panelboard enclosure is generally sized from:', c: ['Table 312.9(B)(2)', 'Table 312.9(A)', 'Table 314.16(A)', 'Table 310.16'], w: '408.55(A).', r: '408.55' },
     { v: 1, l: 'panels', q: 'Either the top or bottom wire-bending space may use Table 312.9(A) for a panelboard rated ___ or less with not over 42 OCPDs.', c: ['225 A', '200 A', '400 A', '100 A'], w: '408.55(A) Exception No. 1.', r: '408.55' },
-    { t: 'find', l: 'appliances', q: 'Where is the maximum handle height rule for enclosed switches and breakers used as switches?', c: ['404.10', '404.8', '406.38', '110.26'], w: '2026 NEC: 404.10(A)(2). (Snap switches: 406.38(A).)', r: '404.10' }
+    { t: 'find', l: 'appliances', q: 'Where is the maximum handle height rule for enclosed switches and breakers used as switches?', c: ['404.10', '404.8', '406.38', '110.26'], w: '2026 NEC: 404.10(A)(2). (Snap switches: 406.38(A).)', r: '404.10' },
+  
+    { t: 'find', l: 'cords', q: 'Where in the 2026 NEC is "Scope"?', c: ['400.1', '400.32', '400.47', '400.49'], w: 'Auto-generated from Mike Holt Vol. 1 (400.1).', r: '400.1' },
+    { t: 'find', l: 'cords', q: 'Where in the 2026 NEC is "Types of Flexible Cords and Flexible Cables"?', c: ['400.4', '400.1', '400.34', '400.30'], w: 'Auto-generated from Mike Holt Vol. 1 (400.4).', r: '400.4' },
+    { t: 'find', l: 'cords', q: 'Where in the 2026 NEC is "Ampacity of Flexible Cords"?', c: ['400.5', '400.42', '400.23', '400.41'], w: 'Auto-generated from Mike Holt Vol. 1 (400.5).', r: '400.5' },
+    { t: 'find', l: 'switches', q: 'Where in the 2026 NEC is "Scope"?', c: ['406.1', '406.3', '406.12', '406.11'], w: 'Auto-generated from Mike Holt Vol. 1 (406.1).', r: '406.1' },
+    { t: 'find', l: 'switches', q: 'Where in the 2026 NEC is "Definition"?', c: ['406.2', '406.1', '406.16', '406.40'], w: 'Auto-generated from Mike Holt Vol. 1 (406.2).', r: '406.2' },
+    { t: 'find', l: 'panels', q: 'Where in the 2026 NEC is "Scope"?', c: ['408.1', '408.43', '408.39', '408.19'], w: 'Auto-generated from Mike Holt Vol. 1 (408.1).', r: '408.1' },
+    { t: 'find', l: 'lights', q: 'Where in the 2026 NEC is "Scope"?', c: ['410.1', '410.71', '410.50', '410.22'], w: 'Auto-generated from Mike Holt Vol. 1 (410.1).', r: '410.1' },
+    { t: 'find', l: 'lights', q: 'Where in the 2026 NEC is "Connection of Electric­"?', c: ['410.24', '410.30', '410.150', '410.23'], w: 'Auto-generated from Mike Holt Vol. 1 (410.24).', r: '410.24' },
+    { t: 'find', l: 'lights', q: 'Where in the 2026 NEC is "Permitted Wiring Methods"?', c: ['410.24(A)', '410.51', '410.11', '410.141'], w: 'Auto-generated from Mike Holt Vol. 1 (410.24(A)).', r: '410.24(A)' },
+    { t: 'find', l: 'lights', q: 'Where in the 2026 NEC is "Supports"?', c: ['410.30', '410.153', '410.70', '410.139'], w: 'Auto-generated from Mike Holt Vol. 1 (410.30).', r: '410.30' },
+    { t: 'find', l: 'lights', q: 'Where in the 2026 NEC is "Cord-Connected Luminaires"?', c: ['410.62', '410.10', '410.69', '410.40'], w: 'Auto-generated from Mike Holt Vol. 1 (410.62).', r: '410.62' },
+    { t: 'find', l: 'lights', q: 'Where in the 2026 NEC is "Access to Other Boxes"?', c: ['410.118', '410.64', '410.97', '410.176'], w: 'Auto-generated from Mike Holt Vol. 1 (410.118).', r: '410.118' },
+    { t: 'find', l: 'appliances', q: 'Where in the 2026 NEC is "Scope"?', c: ['422.1', '422.10', '422.30', '422.13'], w: 'Auto-generated from Mike Holt Vol. 1 (422.1).', r: '422.1' },
+    { t: 'find', l: 'appliances', q: 'Where in the 2026 NEC is "GFCI Protection"?', c: ['422.5', '422.10', '422.35', '422.11'], w: 'Auto-generated from Mike Holt Vol. 1 (422.5).', r: '422.5' },
+    { t: 'find', l: 'appliances', q: 'Where in the 2026 NEC is "Central Heating Equipment"?', c: ['422.12', '422.45', '422.42', '422.48'], w: 'Auto-generated from Mike Holt Vol. 1 (422.12).', r: '422.12' },
+    { t: 'find', l: 'appliances', q: 'Where in the 2026 NEC is "Support of Ceiling­"?', c: ['422.18', '422.1', '422.21', '422.17'], w: 'Auto-generated from Mike Holt Vol. 1 (422.18).', r: '422.18' },
+    { t: 'find', l: 'appliances', q: 'Where in the 2026 NEC is "Space for Conductors"?', c: ['422.19', '422.61', '422.60', '422.1'], w: 'Auto-generated from Mike Holt Vol. 1 (422.19).', r: '422.19' },
+    { t: 'find', l: 'appliances', q: 'Where in the 2026 NEC is "Disconnection-General"?', c: ['422.30', '422.18', '422.60', '422.11'], w: 'Auto-generated from Mike Holt Vol. 1 (422.30).', r: '422.30' },
   ]
 });

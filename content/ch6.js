@@ -92,8 +92,7 @@
 </ul>`
     },
     {
-      id: 'elev', title: 'Elevators (620)',
-      html: `
+      id: 'elev', title: 'Elevators (620)', html: `
 <p>[[Art 620]] covers elevators, dumbwaiters, escalators, moving walks, platform lifts, and stairway chairlifts. On commercial jobs you'll pipe the machine room and pit.</p>
 <ul>
 <li><b>Main disconnect</b>: a single means to disconnect all ungrounded main power conductors for each elevator, with no pole operating independently. It's an enclosed, externally operable, listed <b>fused motor-circuit switch or circuit breaker</b>, lockable <b>only in the open</b> position ([[620.51]]).</li>
@@ -106,11 +105,15 @@
 <li>Required lighting can't be on the load side of a GFCI.</li>
 <li><b>GFCI</b>: 125 V, 15 and 20 A receptacles in pits, hoistways, on cars, and in machine rooms and control spaces need listed <b>Class A</b> GFCI protection ([[620.7]]).</li>
 <li>Where more than one driving machine is on the same source, their OCPDs must be <b>selectively coordinated</b> ([[620.62]]).</li>
-</ul>`
+</ul>
+<!--NEC26_RULES_START-->
+<h3>More rules from the 2026 NEC (verified against the book)</h3>
+<p class="dim small">Pulled from the 2026 NEC and not already covered above.</p>
+<ul><li><b>620.1</b>: Scope. This article covers the installation of electrical equipment and wiring used in connection with elevators, dumbwaiters, escalators, moving walks, platform lifis, and stair- way chairlifts. Informational Note No. 1: See ASME A17. [[620.1]]</li><li><b>620.4</b>: Voltage Limitations. The supply voltage shall not exceed 300 volts between conductors unless otherwise permitted in 620.4(A) and 620.4(B). (A) Power Circuits. [[620.4]]</li><li><b>620.5</b>: Live Parts Enclosed. All live parts of electrical apparatus in the hoistways, at the landings, in or on the cars of elevators and dumbwaiters, in the wellways or the landings of escalators or moving walks, or in the runways and machinery spaces of platform lifts and stairway chai [[620.5]]</li><li><b>620.6</b>: Working Clearances. Working space shall be provided about controllers, disconnecting means, and other electrical equipment in accordance with 110.26(A). [[620.6]]</li><li><b>620.11</b>: Insulation of Conductors. The insulation of conduc- tors shall comply with 620.11(A) through 620.11 (D). [[620.11]]</li><li><b>620.12</b>: Minimum Size of Conductors. The minimum size of conductors, other than conductors that form an integral part of control equipment, shall be in accordance with 620.12(A) and 620.12(B). (A) Traveling Cables. (1) Lighting Circuits. [[620.12]]</li><li><b>620.13</b>: Feeder and Branch-Circuit Conductors. Conductors shall have an ampacity in accordance with 620.13(A) through 620.13(D). [[620.13]]</li><li><b>620.14</b>: Motor feeder short- circuit and ground- 620.61(C) fault protection / Disconnecting means x 620.51 Motor branch-circuit short-circuit and CL 620.61(D) ground-fault protection Branch-circuit conductors 620. [[620.14]]</li><li><b>620.15</b>: Motor Controller Rating. The motor controller rating shall comply with 430.83. The rating shall be permitted to be less than the nominal rating of the elevator motor, when the controller inherently limits the available power to the motor and is marked as power limited. [[620.15]]</li><li><b>620.16</b>: Short-Circuit Current Rating. (A) Marking. [[620.16]]</li><li><b>620.21</b>: Wiring Methods. Conductors, cables, and optical fiber cables located in hoistways, escalator and moving walk wellways, platform lifts, stairway chairlift runways, machinery spaces, control spaces, in or on cars, machine rooms, and control rooms, not including the traveling cables [[620.21]]</li><li><b>620.25</b>: Branch Circuits for Other Utilization Equipment. (A) Additional Branch Circuits. Additional branch circuit(s) shall supply utilization equipment not identified in 620.22, 620.23, and 620.24. Other utilization equipment shall be restricted to that equipment identified in 620.1. [[620.25]]</li><li><b>620.34</b>: Supports. Supports for cables or raceways in a hoistway or in an escalator or moving walk wellway or platform lift and stairway chairlift runway shall be securely fastened to the guide rail; escalator or moving walk truss; or to the hoistway, wellway, or runway construction. [[620.34]]</li><li><b>620.35</b>: Auxiliary Gutters. Auxiliary gutters shall not be subject to the restrictions of 366.10(C) covering length or of 366.22 covering number of conductors. [[620.35]]</li><li><b>620.36</b>: Different Systems in One Raceway or Traveling Cable. [[620.36]]</li><li><b>620.37</b>: Wiring in Hoistways, Machine Rooms, Control Rooms, Machinery Spaces, and Control Spaces. (A) Uses Permitted. [[620.37]]</li><li><b>620.38</b>: Electrical Equipment in Garages and Similar Occupan- cies. Electrical equipment and wiring used for elevators, dumbwaiters, escalators, moving walks, and platform lifts and stairway chairlifts in garages shall comply with the require- ments of 511.5(A). [[620.38]]</li><li><b>620.41</b>: Suspension of Traveling Cables. Traveling cables shall be suspended at the car and hoistways’ ends, or counterweight end where applicable, so as to reduce the strain on the individ- ual copper conductors to a minimum. [[620.41]]</li><li><b>620.42</b>: Hazardous (Classified) Locations. In hazardous (classi- fied) locations, traveling cables shall be of a type approved for hazardous (classified) locations as_ permitted in Table 1.10(B) (2), Table 502.10(A) (2), Table 503.10(A) (3), Table 5.15(C) (2), and Table 506.15(A) (2). [[620.42]]</li><li><b>620.43</b>: Location of and Protection for Cables. Traveling cable supports shall be located so as to reduce to a minimum the possibility of damage due to the cables coming in contact with the hoistway construction or equipment in the hoistway. [[620.43]]</li></ul>
+<!--NEC26_RULES_END-->`
     },
     {
-      id: 'crane', title: 'Cranes and hoists (610), IT rooms (645)',
-      html: `
+      id: 'crane', title: 'Cranes and hoists (610), IT rooms (645)', html: `
 <h3>Cranes, monorail hoists, and runways [[Art 610]]</h3>
 <ul>
 <li><b>Wiring</b>: conductors in raceway, or Type AC cable with an insulated EGC, Type MC, or Type MI. Contact (runway) conductors and short exposed lengths at resistors and collectors don't need raceway. Flexible connections to motors use stranded conductors in FMC, LFMC, LFNC, multiconductor cable, or an approved flexible raceway ([[610.11]]).</li>
@@ -128,7 +131,12 @@
 <li><b>Under raised floors</b>: cords, cables, and receptacles for the IT equipment are allowed where the floor space is accessible. Branch-circuit wiring under the floor may be RMC, IMC, EMT, ENT, PVC, FMC, LFMC, LFNC, MC, AC, MI, wireway, and others listed in [[645.6(E)]].</li>
 <li><b>Disconnecting means</b> ([[645.10]]): an approved means to cut power to all electronic equipment in the room (or zone), and a similar means to shut down the dedicated HVAC and close the fire/smoke dampers. Remote controls are at approved, readily accessible locations for authorized people and firefighters, grouped and marked.</li>
 <li><b>UPS</b> in the room must follow 645.10 too, and the disconnect must also disconnect the battery from its load (with small exceptions, like 750 VA or less) ([[645.11]]).</li>
-</ul>`
+</ul>
+<!--NEC26_RULES_START-->
+<h3>More rules from the 2026 NEC (verified against the book)</h3>
+<p class="dim small">Pulled from the 2026 NEC and not already covered above.</p>
+<ul><li><b>610.1</b>: Scope. This article covers the installation of electrical equipment and wiring used in connection with cranes, mono- rail hoists, hoists, and all runways. [[610.1]]</li><li><b>610.4</b>: Special Requirements for Particular Locations. (A) Combustible Materials. [[610.4]]</li><li><b>610.22</b>: Collectors. Collectors shall be designed so as to reduce to a minimum sparking between them and the contact conduc- tor; and, where operated in rooms used for the storage of easily ignitible combustible fibers and materials, they shall comply with 503.1 Part IV. [[610.22]]</li><li><b>610.41</b>: Feeders, Runway Conductors. (A) Single Feeder. [[610.41]]</li><li><b>610.42</b>: Branch-Circuit Short-Circuit and Ground-Fault Protec- tion. Branch circuits shall be protected in accordance with 610.42(A). Branch-circuit taps, where made, shall comply with 610.42(B). (A) Fuse or Circuit Breaker Rating. [[610.42]]</li><li><b>610.43</b>: Overload Protection. (A) Motor and Branch-Circuit Overload Protection. [[610.43]]</li><li><b>610.51</b>: Separate Controllers. Each motor shall be provided with an individual controller unless otherwise permitted in 610.51(A) or 610.51(B). (A) Motions with More Than One Motor. [[610.51]]</li><li><b>610.53</b>: Overcurrent Protection. Conductors of control circuits shall be provided with overcurrent protection. [[610.53]]</li></ul>
+<!--NEC26_RULES_END-->`
     }
   ],
   questions: [
@@ -197,5 +205,16 @@
     { l: 'crane', q: 'The alternate wiring methods of Article 645 may be used:', c: ['Only when all the conditions of 645.5 are met', 'In any office', 'In any room with computers', 'Only in hospitals'], w: '645.5.', r: '645.5' },
     { t: 'find', l: 'crane', q: 'Where are the crane runway conductor disconnect rules?', c: ['610.31', '610.32', '430.102', '610.11'], w: '610.31.', r: '610.31' },
     { t: 'find', l: 'crane', q: 'Where is the IT room disconnecting means requirement?', c: ['645.10', '645.5', '645.11', '700.12'], w: '645.10.', r: '645.10' }
+  ,
+    { t: 'find', l: 'elev', q: 'Where in the 2026 NEC: "Scope. This article covers the installation of electrical eq..."?', c: ['620.1', '620.65', '620.91', '620.43'], w: 'Auto-generated from the 2026 NEC (620.1).', r: '620.1' },
+    { t: 'find', l: 'elev', q: 'Where in the 2026 NEC: "Voltage Limitations. The supply voltage shall not exceed 300..."?', c: ['620.4', '620.38', '620.37', '620.5'], w: 'Auto-generated from the 2026 NEC (620.4).', r: '620.4' },
+    { t: 'find', l: 'elev', q: 'Where in the 2026 NEC: "Live Parts Enclosed. All live parts of electrical apparatus ..."?', c: ['620.5', '620.61', '620.12', '620.62'], w: 'Auto-generated from the 2026 NEC (620.5).', r: '620.5' },
+    { t: 'find', l: 'elev', q: 'Where in the 2026 NEC: "Working Clearances. Working space shall be provided about co..."?', c: ['620.6', '620.52', '620.54', '620.43'], w: 'Auto-generated from the 2026 NEC (620.6).', r: '620.6' },
+    { t: 'find', l: 'elev', q: 'Where in the 2026 NEC: "Insulation of Conductors. The insulation of conduc- tors sha..."?', c: ['620.11', '620.35', '620.83', '620.23'], w: 'Auto-generated from the 2026 NEC (620.11).', r: '620.11' },
+    { t: 'find', l: 'crane', q: 'Where in the 2026 NEC: "Scope. This article covers the installation of electrical eq..."?', c: ['610.1', '610.11', '610.57', '610.22'], w: 'Auto-generated from the 2026 NEC (610.1).', r: '610.1' },
+    { t: 'find', l: 'crane', q: 'Where in the 2026 NEC: "Special Requirements for Particular Locations. (A) Combustib..."?', c: ['610.4', '610.31', '610.53', '610.11'], w: 'Auto-generated from the 2026 NEC (610.4).', r: '610.4' },
+    { t: 'find', l: 'crane', q: 'Where in the 2026 NEC: "Collectors. Collectors shall be designed so as to reduce to ..."?', c: ['610.22', '610.31', '610.42', '610.43'], w: 'Auto-generated from the 2026 NEC (610.22).', r: '610.22' },
+    { t: 'find', l: 'crane', q: 'Where in the 2026 NEC: "Feeders, Runway Conductors. (A) Single Feeder. [[610.41]]..."?', c: ['610.41', '610.57', '610.32', '610.51'], w: 'Auto-generated from the 2026 NEC (610.41).', r: '610.41' },
+    { t: 'find', l: 'crane', q: 'Where in the 2026 NEC: "Branch-Circuit Short-Circuit and Ground-Fault Protec- tion. ..."?', c: ['610.42', '610.51', '610.61', '610.33'], w: 'Auto-generated from the 2026 NEC (610.42).', r: '610.42' },
   ]
 });

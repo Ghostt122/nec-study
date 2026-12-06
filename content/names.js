@@ -100,8 +100,7 @@ ${fig(D.flex, 'LFMC', '"Sealtite," liquidtight flex. Art 350')}
 <!--HOLT2026_END-->`
     },
     {
-      id: 'cables', title: 'Cables',
-      html: `
+      id: 'cables', title: 'Cables', html: `
 <p>A <b>cable</b> is a factory assembly of wires inside a jacket or armor. You don't pull wire into it; you install the whole thing.</p>
 <div class="fig">
 ${fig(D.mc, 'MC cable', 'Metal-clad. Art 330')}
@@ -128,6 +127,18 @@ ${fig(D.nm, 'NM ("Romex")', 'Nonmetallic-sheathed. Art 334')}
 [[fig:334-1]]
 [[fig:330-1]]
 [[fig:320-1]]
+[[fig:320-2]]
+[[fig:320-3]]
+[[fig:320-4]]
+[[fig:320-5]]
+[[fig:320-6]]
+[[fig:320-7]]
+[[fig:320-8]]
+[[fig:320-9]]
+[[fig:320-10]]
+[[fig:320-11]]
+[[fig:320-12]]
+[[fig:320-13]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -135,11 +146,24 @@ ${fig(D.nm, 'NM ("Romex")', 'Nonmetallic-sheathed. Art 334')}
 [[page2026:p2026_4939]]
 [[page2026:p2026_4940]]
 [[page2026:p2026_4942]]
-<!--HOLT2026_END-->`
+<!--HOLT2026_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[320.1]]: Armored Cable (Type AC). A fabricated assembly of conductors in a flexible interlocked metal armor with an internal bonding strip in intimate contact with the armor for its entire length. ►Figure 320-2 This article covers the use, installation, and constructio</li>
+<li><b>Definition</b> [[320.2]]: Armored Cable (Type AC) 320. 1 Scope Copyright 2020, www.MikeHolt.com This article covers the use, installation, and construction specifications of armored cable, Type AC. ► Figure 320-1320.2 Definition Il The definition in this section applies within this art</li>
+<li><b>Listing Requirements</b> 320.6: Type AC cable and associated fittings must be listed. Part II. Installation</li>
+<li><b>Uses Permitted</b> [[320.10]]: Type AC cable can be used or installed as follows: (1) For feeders and branch circuits in both exposed and concealed installations. (2) In cable trays. (3) In dry locations. (4) Embedded in dry plaster or brick. (5) In air voids where not exposed to excessive</li>
+<li><b>Uses Not Permitted</b> [[320.12]]: Type AC cable is not permitted to be installed: (1) Where subject to physical damage. (2) In damp or wet locations. (3) In air voids of masonry block or tile walls where such walls are exposed or subject to excessive moisture or dampness. (4) Where exposed to</li>
+<li><b>Exposed Work</b> [[320.15]]: Exposed Type AC cable, except as provided in 300.11 (B), must closely follow the surface of the building finish or running boards. If installed on the bottom of floor or ceiling joists it must be secured at every joist and must not be subject to physical damag</li>
+<li><b>In Accessible Attics or Roof Spaces</b> [[320.23]]: (A) Cables Run Across the Top of Floor Joists. Where run across the top of floor joists, or across the face of rafters or studding within 7 ft of the floor or floor joists, Type AC cable must be protected by guard strips that are at least as high as the cable.</li>
+<li><b>Begin</b> [[320.24]]: The Radius of the Curve 5 x 0.50 in. = 2.50 in. Copyright 2020, www.MikeHolt.com The radius of the inner edge of the curve must not be less than 5 times the diameter of the cable. ►Figure 320-8 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.C0DE (632.2633)</li>
+<li><b>Securing and Supporting</b> [[320.30]]: (A) General. Type AC cable must be supported and secured by staples; cable ties listed and identified for securing and supporting; straps, hangers, or similar fittings; or other approved means designed and installed so the cable is not damaged. ►Figure 320-9 ;</li>
+<li><b>Construction</b> [[320.100]]: Type AC cable must have an armor of flexible metal tape with an internal aluminum bonding strip in intimate contact with the armor for its entire length.</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'fittings', title: 'Fittings: connectors, couplings, locknuts, bushings',
-      html: `
+      id: 'fittings', title: 'Fittings: connectors, couplings, locknuts, bushings', html: `
 <p>Fittings join pipe to pipe and pipe to boxes. Use them only with the wiring method they're listed for: EMT fittings on EMT, MC fittings on MC ([[300.17]]).</p>
 <div class="fig">
 ${fig(D.ssconn, 'Set-screw connector', 'Dry locations, EMT to box')}
@@ -174,11 +198,36 @@ ${fig(D.sweep, 'Elbow / sweep', 'Factory 90° bend')}
 [[fig:314-1]]
 [[fig:314-2]]
 [[fig:344-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:300-1]]
+[[fig:300-2]]
+[[fig:300-3]]
+[[fig:300-4]]
+[[fig:300-5]]
+[[fig:300-6]]
+[[fig:300-7]]
+[[fig:300-8]]
+[[fig:300-9]]
+[[fig:300-10]]
+[[fig:300-11]]
+[[fig:300-12]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[300.1]]: (A) All Wiring Installations. Article 300 contains the general require­ ments for wiring methods and materials for power and lighting. ►Figure 300-1 General Requirements for All Wiring Installations 300. 1 (A) Scope Article 300 contains the general requirement</li>
+<li><b>Conductors</b> 300.3: (A) Single Conductors. Conductors must be installed in a Chapter 3 wiring method such as in a raceway, cable, or enclosure. ►Figure 300-3 VIOLATION: Single conductors must be installed in a Chapter 3 wiring method , such as a raceway, cable, or enclosure. ►Fig</li>
+<li><b>Underground Installations</b> [[300.5]]: (A) Minimum Cover Requirements. When cables or raceways are installed underground, they must have a minimum cover in accor­ dance with Table 300.5. ►Figure 300-24</li>
+<li><b>Ex 20000</b> [[300.5(C)]]: Type MC cable listed for direct burial or concrete encasement is permitted under a building without being installed in a raceway. ►Figure 300-31 (D) Protecting Underground Cables and Conductors. Direct­ buried conductors and cables such as Types MC, UF, and US</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> [[300.9]]: The interior of raceways installed in wet locations is considered a wet location and conductors must be listed for use in wet locations, such as THWN-2, per 310.1 O(C). ► Figure 300-45300.10 Electrical Continuity Metal raceways, cable armor, and other metal en</li>
+<li><b>Securing and Supporting</b> [[300.11]]: (A) Secured in Place. Raceways, cable assemblies, and enclosures must be securely fastened in place. (B) Wiring Systems Installed Above Suspended Ceilings. Ceiling­ support wires or the ceiling grid is not permitted to support raceways or cables. Independent s</li>
+<li><b>Length of Free Conductors</b> [[300.14]]: At least 6 in. of conductor, measured from the point in the box where the conductors enter the enclosure, must be available at each point for conductor splices or terminations. ►Figure 300-62 Boxes with openings less than 8 in. at any dimension must have at le</li>
+<li><b>Induced Alternating Currents</b> [[300.20]]: in Ferrous Metal Parts (A) Conductors Grouped Together. To minimize the induction heating of ferrous metal raceways and enclosures, and to maintain an effec­ tive ground-fault current path, all conductors of a circuit (including any neutral and equipment groun</li>
+<li><b>Note</b> [[300.21]]: 16 in.෼ 24 in. 16 in. Top View OKAY I I liioOi Top View • Copyright 2020, www.MikeHolt.com 3 examples (top view of wall) of outlet boxes installed on opposite sides of studs in a fire-rated assembly; a 24-in. minimum horizontal separation is required unless pr</li>
+<li><b>Note 1</b> [[300.22(C)]]: The sp r cavities above a suspend a raised floor used for environmental air are examples of t types of plenum spaces to which this section applies. Copyl'l9ht 2020, www.MikeHolt.com . - ,-------, -- c . r.:J,ci I ► Figure 300-92 Plenum Spaces for Environmental</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'boxes', title: 'Boxes and conduit bodies',
-      html: `
+      id: 'boxes', title: 'Boxes and conduit bodies', html: `
 <div class="fig">
 ${fig(D.box4, '4" square box', '"Four-square," "1900 box," with mud ring')}
 ${fig(D.handy, 'Handy box', 'Surface utility box')}
@@ -212,7 +261,32 @@ ${fig(D.tee, 'T', 'Three openings')}
 [[fig:314-4]]
 [[fig:314-5]]
 [[fig:314-6]]
-<!--HOLT_FIGS_END-->`
+[[fig:314-7]]
+[[fig:314-8]]
+[[fig:314-9]]
+[[fig:314-10]]
+[[fig:314-11]]
+[[fig:314-12]]
+[[fig:314-13]]
+[[fig:314-14]]
+[[fig:314-15]]
+[[fig:314-16]]
+[[fig:314-17]]
+[[fig:314-18]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[314.1]]: Article 314 contains the installation requirements for outlet boxes, pull and junction boxes, conduit bodies, and hand hole enclosures. ►Figure 314-1 Outlet, Pull, and Junction Boxes; Conduit Bodies; and Handhole Enclosures ,rt,--,ş • 314. 1 Scope Junction Box</li>
+<li><b>Ex 1</b> [[314.3]]: (/) Copyright 2020, www.MikeHolt.com Metal raceways and metal cables can be used with nonmetallic boxes if all raceways are bonded together in the nonmetallic box. ►Figure 314-2 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.CODE (632.2633) I 383314.4 I Ou</li>
+<li><b>Metal Boxes</b> [[314.4]]: Metal boxes must be connected to an equipment grounding conductor in accordance with 250.148. ►Figure 314-3 ► Figure 314-3 Metal Boxes Connected to an EGC</li>
+<li><b>Damp or Wet Locations</b> [[314.15]]: Boxes, conduit bodies, and fittings in damp or wet locations must be listed for use in wet locations. ►Figure 314-4 and ►Figure 314-5 amp or Wet Locations Conduit Bodies, and Fittings 314. 15 • Boxes, conduit bodies, and fittings in damp or wet locations must</li>
+<li><b>Conductors That Enter</b> 314.17: Boxes or Conduit Bodies (A) Openings to be Closed. Unused openings through which conduc­ tors enter a box must be closed in an approved manner identified for the application. ►Figure 314-31 Conductor Openings to be Closed 314. 17(A) Openings through which cond</li>
+<li><b>Outlet Box Requirements</b> [[314.27]]: (A) Boxes at Luminaire Outlets. (1) Luminaire Outlets in or on Vertical Surfaces. Boxes or fittings designed for the support of luminaires in or on a wall or other vertical surface must be identified and marked on the interior of the box to indicate the maximu</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> [[314.27(C)]]: Ceiling-mounted outlet boxes in a habitable room of a dwelling unit where a paddle fan could be installed must be listed for the support of a paddle fan. ►Figure 314-58 (1) Be listed for the support of a ceiling-suspended (paddle) fan. (2) An outlet box comply</li>
+<li><b>Sizing Pull and Junction Boxes</b> [[314.28]]: Boxes containing conductors 4 AWG and larger must be sized so the conductor insulation will not be damaged. ►Figure 314-61 and ►Figure 314-62 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.CODE (632.2633) I 399314.28 I Outlet, Pull, and Junction Boxes; Con</li>
+<li><b>Handhole Enclosures</b> [[314.30]]: ' Handhole enclosures must be identified for underground use and be designed and installed to withstand all loads likely to be imposed on them. ►Figure 314-75 Handhole Enclosures</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'supports', title: 'Supports and hardware',
@@ -240,11 +314,26 @@ ${fig(D.anchor, 'Anchor', 'Tapcon, wedge anchor, drop-in')}
 <div class="warn"><b>Never</b>Support pipe, boxes, or cable from drop-ceiling grid wires or the grid itself, from other trades' pipes, or from other conduits (unless the raceway is identified as a support). See [[300.13]].</div>
 <h3>What it looks like</h3>
 [[photo:strut-trapeze]]
-[[photo:spring-nut]]`
+[[photo:spring-nut]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-13]]
+[[fig:300-14]]
+[[fig:300-15]]
+[[fig:300-16]]
+[[fig:300-17]]
+[[fig:300-18]]
+[[fig:300-19]]
+[[fig:300-20]]
+[[fig:300-21]]
+[[fig:300-22]]
+[[fig:300-23]]
+[[fig:300-24]]
+<!--HOLT_FIGS_END-->`
     },
     {
-      id: 'tools', title: 'Tools of the trade',
-      html: `
+      id: 'tools', title: 'Tools of the trade', html: `
 <div class="fig">
 ${fig(D.bender, 'Hand bender', 'EMT/rigid, ½"–1¼"')}
 ${fig(D.reamer, 'Reamer', 'Cleans burrs from cut ends')}
@@ -279,7 +368,40 @@ ${fig(D.ko, 'Knockout punch', 'Makes holes in boxes')}
 [[photo:multimeter]]
 [[photo:clamp-meter]]
 [[photo:tester]]
-[[photo:tape]]`
+[[photo:tape]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-1]]
+[[fig:110-2]]
+[[fig:110-3]]
+[[fig:110-4]]
+[[fig:110-5]]
+[[fig:110-6]]
+[[fig:110-7]]
+[[fig:110-8]]
+[[fig:110-9]]
+[[fig:110-10]]
+[[fig:110-11]]
+[[fig:110-12]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[110.1]]: Article 110 covers the general requirements for the examination and approval, installation and use, and access to spaces about electrical equipment. ► Figure 110-1 Requirements for Electrical Installations 110. 1 Scope Article 110 covers the general requiremen</li>
+<li><b>Use and Product Listing</b> [[110.3]]: {Certification) of Equipment (A) Guidelines for Approval. The authority having jurisdiction must approve equipment. In doing so, consideration must be given to the following: (1) Suitability for installation and use in accordance with the NEC Note 1 : Equipmen</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> [[110.5]]: Conductors must be copper, aluminum, or copper-clad aluminum unless stated otherwise in the NEC. When conductor material is not specified, the Code rule is based on copper. ► Figure 110-5110.6 Conductor Sizes Conductor sizes are expressed in American Wire Gage</li>
+<li><b>Interrupting Rating (Overcurrent</b> [[110.9]]: Protective Devices) Overcurrent protective devices, such as circuit breakers and fuses, must have an interrupting rating capacity (AIC) equal to or greater than the fault current available at the line terminals of the equip­ ment. ►Figure 110-9 ► Figure 110-9</li>
+<li><b>Deteriorating Agents</b> [[110.11]]: Electrical equipment and conductors must be suitable for the environ­ ment and the conditions for which they will be used. Consideration must also be given to the presence of corrosive gases, fumes, vapors, liquids, or other substances that can have a deterior</li>
+<li><b>High-Leg Conductor Identification</b> [[110.15]]: On a 4-wire, delta-connected, three-phase system (where the midpoint of one phase winding of the secondary is grounded) the conductor with the resulting 208V to ground (high-leg) must be durably and perma­ nently marked by an outer finish (insulation) that is</li>
+<li><b>Arc Flash Hazard Warning</b> [[110.16]]: Scan this QR code for a video of Mike explaining this topic; it's a sample from the videos that accompany this textbook. www.MikeHolt.com/20UN1 videos (A) Arc Flash Hazard Warning Label. In other than dwelling units, switchboards, switchgear, panelboards, indu</li>
+<li><b>Markings</b> [[110.21]]: (A) Equipment Markings (1) General. The manufacturer's name, trademark, or other descrip­ tive marking by which the organization responsible for the product can be identified must be placed on all electrical equipment. Other markings indicating voltage, curren</li>
+<li><b>Identification of Disconnecting Means</b> [[110.22]]: (A) General. Each disconnect must be legibly marked to indicate its purpose unless located and arranged so the purpose is evident. In other than one- or two-family dwellings, the marking must include the identification of the circuit source that supplies the d</li>
+<li><b>Available Fault Current</b> [[110.24]]: (A) Field Marking. In other than dwelling units, service disconnects must be field marked with the available fault current on the line side of the service disconnect, the date the fault current calculation was performed, and the marking must be of sufficient d</li>
+<li><b>F!"!'!!!"i""'-,.i,._</b> [[110.24(A)]]: Available Fault Current: Calculation Date: A label indicating the maximum available fault current and the date the calculation was performed is required. The calculation must be available for designers. installers, inspectors, and others. ► Figure 110-53 (B) M</li>
+<li><b>Lockable Disconnecting Means</b> [[110.25]]: If the Code requires a disconnect to be lockable in the open position. the provisions for locking must remain in place whether the lock is installed or not. ► Figure 110-54 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.C0DE (632.2633) I 83110.26 I Require</li>
+<li><b>Spaces About Electrical Equipment</b> [[110.26]]: Scan this QR code for a video of Mike explaining this topic; it's a sample from the videos that accompany this textbook. www.MikeHolt.com/20UN1 videos For the purposes of safe operation and maintenance of equipment, access and working space must be provided ar</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'gear', title: "Equipment you'll see (photos)",

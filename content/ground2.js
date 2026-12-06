@@ -3,8 +3,7 @@
   blurb: 'Which systems must be grounded, the neutral at the service, no neutral-to-ground on the load side, what equipment must be grounded, and replacement receptacles.',
   lessons: [
     {
-      id: 'systems', title: 'Which systems are grounded, and which wire',
-      html: `
+      id: 'systems', title: 'Which systems are grounded, and which wire', html: `
 <h3>AC systems of 50 to 1000 V must be grounded if [[250.20(B)]]:</h3>
 <ol>
 <li>The system can be grounded so the ungrounded conductors are <b>150 V or less to ground</b> (120/240 V single-phase, 208Y/120 V).</li>
@@ -25,7 +24,53 @@
 [[fig:250-7]]
 [[fig:250-8]]
 [[fig:250-9]]
-<!--HOLT_FIGS_END-->`
+[[fig:250-1]]
+[[fig:250-2]]
+[[fig:250-3]]
+[[fig:250-4]]
+[[fig:250-5]]
+[[fig:250-10]]
+[[fig:250-11]]
+[[fig:250-12]]
+[[fig:250-13]]
+[[fig:250-14]]
+[[fig:250-15]]
+[[fig:250-16]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[250.1]]: Article 250 covers the general requirements for the grounding and bonding of electrical installations. ►Figure 250-1 Service Grounding and Bonding 250. 1 Scope Transformer Copyright 2020, www.MikeHolt.com Legend EGG: Equipment Grounding Conductor GEC: Groundin</li>
+<li><b>Objectionable Current, Improper Operation of Electronic Equipment</b> [[250.6]]: I,)</li>
+<li><b>Connection of Grounding</b> [[250.8]]: and Bonding Connectors (A) Permitted Methods. Equipment grounding conductors, grounding electrode conductors, and bonding jumpers must be connected by one or more of the following methods: (1) Listed pressure connectors (2) Terminal bars (3) Pressure connector</li>
+<li><b>Protection of Ground Clamps and Fittings</b> [[250.10]]: Ground clamps and fittings subject to physical damage must be protected. ►Figure 250-42 EGCs, GECs, and bonding conductors can be connected by self-tapping machine screws that engage at least two threads in the enclosure. Legend EGC: Equipment Grounding Conduc</li>
+<li><b>Ungrounded Systems</b> [[250.21]]: (B) Ground Detectors. Ungrounded alternating-current systems from 50V to 1,000V or less are not required to be grounded if: (1) The ungrounded systems operating between 120V and 1,000V as permitted in 250.21 (A) have ground detectors installed on the system. (</li>
+<li><b>Legeod</b> [[250.21(C)]]: EGC: Equipment Grounding Conductor GEC: Grounding Bectrode Conductor SBJ: System Bonding Jumper SSBJ: Supp!y-Slde Bonding Jumper Transformer Disconnect CAUTION Ungrounded System Operating - Volts Between Conductors Ungrounded systems must be legibly marked "Ca</li>
+<li><b>Service Rated</b> [[250.28(A)]]: Transfer Switch Bonding Jumper of the Wire Type The bonding jumper can be a wire. bus. or screw and can be made of copper. copper-clad aluminum or aluminum. Copyright 2020, www.MikeHolt.com Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.CODE (632.2633) I 2</li>
+<li><b>Note 1</b> [[250.30]]: Service Rated T/S Generator - (Not SDS) ST j N ƫ Ƭ ƭ Ʈ Ư - ư Ʊ Ʋ -=-- - Ƴ E- GC ƴ Ƶ Panelboard legend EGC: Equipment Grounding Conductor GEC: Grounding Electrode Conductor MBJ: Main Bonding Jumper N: Neutral A generator with a transfer switch that does not ope</li>
+<li><b>Panel</b> [[250.30(C)]]: An SBJ must be installed at the transformer's secondary neutral and a GEC must be run from there to one or more grounding electrodes in compliance with 250.50. ►Figure 250-89 Generator with Integral Disconnect, Outdoors System Bonding Jumper at Generator Copyr</li>
+<li><b>Ex ̀́</b> [[250.32(A)]]: "7!':;=-.,,.,___ A grounding electrode is not required for a building supplied by a single branch circuit or multiwire branch circuit. ► Figure 250-95 (B) Grounded Systems (Equipment Grounding Conductor). (1 ) To clear a ground fault and remove dangerous volta</li>
+<li><b>Generators-Portable and</b> [[250.34]]: Vehicle- or Trailer-Mounted --------- (A) Portable Generators. A portable generator is not required to be connected to a grounding electrode (grounded) where all the following conditions are met: (1) The generator only supplies equipment and/or receptacles mou</li>
+<li><b>High-Impedance Grounded Systems</b> [[250.36]]: High-impedance grounded three-phase systems up to 1 ,000V are permitted where all the following conditions are met: ►Figure 250-102 (1 ) Conditions of maintenance and supervision ensure that only qual- ified persons service the installation. (2) Ground detecto</li>
+<li><b>Grounding Electrode System</b> [[250.50]]: A grounding electrode system is comprised of bonding together the grounding electrodes described in 250.52(A)(1 ) through (A)(7) that are present at a building or structure. ►Figure 250-104 Grounding Electrodes</li>
+<li><b>Grounding Electrode</b> [[250.53]]: Installation Requirements (A) Ground Rods. DISCONNECT DISCONliECT (1) Below Permanent Moisture Level. If practicable, rod, pipe, and plate electrodes must be embedded below the permanent moisture level and must be free from nonconductive coatings such as paint</li>
+<li><b>Auxiliary Grounding Electrodes</b> [[250.54]]: Grounding electrodes that are not required by the NEC are called "auxil­ iary electrodes" and can be connected to the equipment grounding conductors. Since they serve no purpose related to the electrical safety addressed by the Code, they have no NEC requireme</li>
+<li><b>Common Grounding Electrode</b> [[250.58]]: Where more than one alternating-current system is connected to a grounding electrode at a building, the same grounding electrode must be used for all systems. ►Figure 250-137276 I Mike Holt's Illustrated Guide to Understanding the 2020 National Electrical Code</li>
+<li><b>Grounding Electrode Conductor</b> [[250.68]]: and Bonding Jumper Connection to Grounding Electrodes (A) Accessibility. The mechanical elements used to terminate a grounding electrode conductor or bonding jumper to a grounding electrode must be accessible. ►Figure 250-155 Ex 1: The termination is not requi</li>
+<li><b>Service Raceways and Enclosures</b> [[250.80]]: Metal enclosures and raceways containing service conductors must be bonded to the service neutral conductor if the electrical system is grounded.</li>
+<li><b>General</b> [[250.90]]: Bonding must be provided where necessary to ensure electrical continuity and the capacity to conduct safely any fault current likely to be imposed</li>
+<li><b>Bonding Equipment</b> [[250.92]]: Containing Service Conductors (A) Metal Raceways and Enclosures. The metal parts of equip­ ment indicated below must be bonded together in accordance with 250.92(8). ►Figure 250-168 Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.C0DE (632.2633) I 285250.92</li>
+<li><b>Metal</b> [[250.92(A)]]: Raceways ,---:=;'T°i'Д:=B.Е Legend mam.=i lmD̩ Metal raceways and enclosures containing service conductors must be bonded in accordance with 250.92(8). Copyright 2020, www.MlkeHolt.com ̦ ---- ----̧̨ --'----------- ► Figure 250-168 (1) Metal raceways containing</li>
+<li><b>Bonding Communications Systems</b> [[250.94]]: A bonding termination device must be provided for communications systems in accordance with (A) and (B).</li>
+<li><b>Bonding Other Enclosures</b> [[250.96]]: {A) Effective Ground-Fault Current Path. Metal parts intended to serve as equipment grounding conductors including raceways, cables, equipment, and enclosures must be bonded together to ensure they have the capacity to safely conduct any fault current likely t</li>
+<li><b>Bonding Loosely Jointed Metal Raceways</b> [[250.98]]: Expansion, expansion-deflection, or deflection fittings and telescoping sections of metal raceways must be made electrically continuous using equipment bonding jumpers. ►Figure 250-186 telescoping sections of metal raceways electrically continuous by the use o</li>
+<li><b>Metal Enclosures</b> [[250.109]]: ---------- Metal enclosures can be used to connect bonding jumpers or equipment grounding conductors ( or both) together to become part of an effective ground-fault current path. Metal covers and metal fittings attached to these metal enclosures are considered</li>
+<li><b>Types of Equipment</b> [[250.118]]: Grounding Conductors The equipment grounding conductor can be any one of the following types: ►Figure 250-209 Note: The equipment grounding conductor is intended to serve as part of the effective ground-fault current path [Article 100). ►Figure 250-210 Groundi</li>
+<li><b>Equipment Grounding</b> [[250.120]]: Conductor Installation An equipment grounding conductor must be installed as follows: (A) Fittings Made Tight. For raceways, cable trays, cable armor, cablebus framework, or cable sheaths, the fittings and terminations must be made tight using suitable tools.</li>
+<li><b>Sizing Equipment Grounding Conductors</b> [[250.122]]: equipment grounding conductor is subject to physical damage, it (A) General. Equipment grounding conductors must be sized not must be installed within a raceway or cable. smaller than shown in Table 250.122; however, the equipment grounding conductor is not re</li>
+<li><b>Equipment Connected by</b> [[250.134]]: Permanent Wiring Methods Except as permitted for services or separately derived systems [250.142(A)], metal parts of equipment, raceways, and enclosures must be connected to an equipment grounding conductor by any of the following methods: (D_Equipment Groundi</li>
+<li><b>Cord-and-Plug-Connected</b> [[250.138]]: (A) Equipment Grounding Conductor. Metal parts of cord-and­ plug-connected equipment must be connected to an equipment grounding conductor that terminates to a grounding-type attachment plug. ►Figure 250-239 Equipment Grounding Conductor 250. 138(A) Metal part</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'service', title: 'The neutral and the bond at the service (250.24)',
@@ -48,6 +93,18 @@
 [[fig:250-31]]
 [[fig:250-32]]
 [[fig:250-33]]
+[[fig:250-17]]
+[[fig:250-18]]
+[[fig:250-19]]
+[[fig:250-20]]
+[[fig:250-21]]
+[[fig:250-22]]
+[[fig:250-23]]
+[[fig:250-24]]
+[[fig:250-25]]
+[[fig:250-26]]
+[[fig:250-27]]
+[[fig:250-28]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -74,11 +131,22 @@
 [[fig:250-152]]
 [[fig:250-155]]
 [[fig:250-160]]
+[[fig:250-29]]
+[[fig:250-34]]
+[[fig:250-35]]
+[[fig:250-36]]
+[[fig:250-37]]
+[[fig:250-38]]
+[[fig:250-39]]
+[[fig:250-40]]
+[[fig:250-41]]
+[[fig:250-42]]
+[[fig:250-43]]
+[[fig:250-44]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'replace', title: 'Adding a ground to an old outlet (250.130(C))',
-      html: `
+      id: 'replace', title: 'Adding a ground to an old outlet (250.130(C))', html: `
 <p>Replacing a two-prong receptacle with a grounding-type one, or extending an old circuit, the new EGC can connect to:</p>
 <ol>
 <li>Any accessible point on the <b>grounding electrode system</b>.</li>
@@ -93,7 +161,29 @@
 [[fig:250-180]]
 [[fig:250-181]]
 [[fig:250-182]]
-<!--HOLT_FIGS_END-->`
+[[fig:406-1]]
+[[fig:406-2]]
+[[fig:406-3]]
+[[fig:406-4]]
+[[fig:406-5]]
+[[fig:406-6]]
+[[fig:406-7]]
+[[fig:406-8]]
+[[fig:406-9]]
+[[fig:406-10]]
+[[fig:406-11]]
+[[fig:406-12]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[406.1]]: Article 406 covers the rating, type, and installation of receptacles and attachment plugs. ►Figure 406-1 Receptacles and Attachment Plugs (Caps) 406. 1 Scope Copyright 2020, www.MikeHoll.com Article 406 covers the rating, type, and installation of receptacles</li>
+<li><b>Definition</b> [[406.2]]: A housing shield (hood) over a faceplate for flush­ mounted wiring devices, or an integral component of an outlet box or a faceplate for flush-mounted wiring devices, commonly known as a "bubble cover." ►Figure 406-2406.3 Receptacle Rating and Type (A) Recepta</li>
+<li><b>Grounding-Type Receptacle</b> 406.4(A): With Bonding Jumper Self-Grounding Type No Bonding Jumper Copyright 2020, www.MikeHolt.com Receptacles installed on 15A and 20A branch circuits must be of the grounding type. ►Figure 406-7 Multiple Receptacle Rating 210.21(8)(3) Comment Copyright 2020, www.Mik</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> 406.4(C): The EGC contacts of receptacles must be connected to the EGC of the circuit supplying the receptacle. Note: For installation requirements for reducing electromagnetic inter­ ference, see 250.146(0). The branch-circuit wiring method must include or provide an e</li>
+<li><b>Receptacle Mounting</b> 406.5: Receptacles must be installed in outlet boxes that are securely fastened in place in accordance with 314.23.</li>
+<li><b>Copyright 2020, www.MikeHolt.com</b> 406.5(J): Receptacles must not be in enclosures with other devices if the voltage between devices exceeds 300V unless the devices are separated by an identified barrier. ►Figure 406-22406.6 Receptacle Faceplates Faceplates for receptacles must completely cover the outle</li></ul>
+<!--MH_RULES_END-->`
     }
   ],
   questions: [
@@ -114,6 +204,15 @@
     { l: 'equipment', q: 'A listed double-insulated drill doesn\'t need an EGC if it is:', c: ['Distinctively marked as double-insulated', 'Used outdoors', 'Under 10 A', 'Cordless'], w: '250.114 Exception.', r: '250.114' },
     { l: 'equipment', q: 'Metal raceways for feeders and branch circuits (not service) must be:', c: ['Connected to the equipment grounding conductor', 'Connected to the neutral', 'Left floating', 'Painted green'], w: '250.86.', r: '250.86' },
     { l: 'replace', q: 'When adding a grounding-type receptacle to an old ungrounded outlet, the new EGC can connect to:', c: ['The equipment grounding bar in the panel where the circuit starts', 'The neutral in the box', 'A water pipe anywhere in the building', 'The metal box only'], w: '250.130(C)(3).', r: '250.130(C)' },
-    { l: 'replace', q: 'Can that new EGC connect to an EGC of another branch circuit from the same panel?', c: ['Yes', 'No', 'Only in dwellings', 'Only with a GFCI'], w: '250.130(C)(4).', r: '250.130(C)' }
+    { l: 'replace', q: 'Can that new EGC connect to an EGC of another branch circuit from the same panel?', c: ['Yes', 'No', 'Only in dwellings', 'Only with a GFCI'], w: '250.130(C)(4).', r: '250.130(C)' },
+  
+    { t: 'find', l: 'systems', q: 'Where in the 2026 NEC is "Scope"?', c: ['250.1', '250.148', '250.96', '250.114'], w: 'Auto-generated from Mike Holt Vol. 1 (250.1).', r: '250.1' },
+    { t: 'find', l: 'systems', q: 'Where in the 2026 NEC is "Objectionable Current, Improper Operation of Electronic Equipment"?', c: ['250.6', '250.112', '250.25', '250.66'], w: 'Auto-generated from Mike Holt Vol. 1 (250.6).', r: '250.6' },
+    { t: 'find', l: 'systems', q: 'Where in the 2026 NEC is "Connection of Grounding"?', c: ['250.8', '250.6', '250.120', '250.167'], w: 'Auto-generated from Mike Holt Vol. 1 (250.8).', r: '250.8' },
+    { t: 'find', l: 'systems', q: 'Where in the 2026 NEC is "Protection of Ground Clamps and Fittings"?', c: ['250.10', '250.126', '250.100', '250.109'], w: 'Auto-generated from Mike Holt Vol. 1 (250.10).', r: '250.10' },
+    { t: 'find', l: 'systems', q: 'Where in the 2026 NEC is "Ungrounded Systems"?', c: ['250.21', '250.6', '250.100', '250.86'], w: 'Auto-generated from Mike Holt Vol. 1 (250.21).', r: '250.21' },
+    { t: 'find', l: 'systems', q: 'Where in the 2026 NEC is "Legeod"?', c: ['250.21(C)', '250.54', '250.4', '250.66'], w: 'Auto-generated from Mike Holt Vol. 1 (250.21(C)).', r: '250.21(C)' },
+    { t: 'find', l: 'replace', q: 'Where in the 2026 NEC is "Scope"?', c: ['406.1', '406.3', '406.12', '406.11'], w: 'Auto-generated from Mike Holt Vol. 1 (406.1).', r: '406.1' },
+    { t: 'find', l: 'replace', q: 'Where in the 2026 NEC is "Definition"?', c: ['406.2', '406.1', '406.16', '406.40'], w: 'Auto-generated from Mike Holt Vol. 1 (406.2).', r: '406.2' },
   ]
 });

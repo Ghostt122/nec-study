@@ -3,8 +3,7 @@
   blurb: 'Hazardous locations and seals, garages, gas stations, hospitals, assembly occupancies, and temporary power on job sites.',
   lessons: [
     {
-      id: 'classes', title: 'Hazardous locations: Class, Division, Group',
-      html: `
+      id: 'classes', title: 'Hazardous locations: Class, Division, Group', html: `
 <p>Where flammable gas, vapor, dust, or fibers could be in the air, a spark from normal electrical equipment could cause an explosion. [[Art 500]] classifies these areas. The class tells you <b>what</b> the hazard is; the division tells you <b>how likely</b> it is to be present.</p>
 <div class="tablewrap"><table>
 <tr><th>Class</th><th>Hazard</th><th>Examples</th></tr>
@@ -27,11 +26,15 @@
 <tr><td>Class II, Group F</td><td>Carbonaceous dusts with more than 8% entrapped volatiles (coal, carbon black, charcoal, coke)</td></tr>
 <tr><td>Class II, Group G</td><td>Other dusts (flour, grain, wood, plastic, chemicals)</td></tr>
 </table></div>
-<p>There's also a <b>Zone</b> system ([[Art 505]] for gases and vapors, Zone 0, 1, 2; [[Art 506]] for dusts and fibers, Zone 20, 21, 22) used mostly in plants designed to international standards. Class II rules are in [[Art 502]], Class III in Article 503.</p>`
+<p>There's also a <b>Zone</b> system ([[Art 505]] for gases and vapors, Zone 0, 1, 2; [[Art 506]] for dusts and fibers, Zone 20, 21, 22) used mostly in plants designed to international standards. Class II rules are in [[Art 502]], Class III in Article 503.</p>
+<!--NEC26_RULES_START-->
+<h3>More rules from the 2026 NEC (verified against the book)</h3>
+<p class="dim small">Pulled from the 2026 NEC and not already covered above.</p>
+<ul><li><b>500.1</b>: Scope. (A) Covered. This article covers area classification and general requirements for electrical and electronic equipment and wiring rated at all voltages where fire or explosion hazards might exist due to flammable gases, flammable liquid- produced vapors, combustible liquid~ [[500.1]]</li><li><b>500.2</b>: Listing Requirements. Gas detection equipment shall be listed for Class I, Division | and for the detection of the specific gas or vapor to be encountered. [[500.2]]</li><li><b>500.4</b>: Documentation. Areas designated as hazardous (classi- fied) locations or determined to be unclassified shall be docu- mented on an area classification drawing and other associated documentation. [[500.4]]</li><li><b>500.7</b>: Protection Techniques. Electrical and electronic equip- ment in hazardous (classified) locations shall be protected by one or more of the techniques in 500.7(A) through 500.7(U). [[500.7]]</li></ul>
+<!--NEC26_RULES_END-->`
     },
     {
-      id: 'wiring', title: 'Class I wiring, threads, and seals',
-      html: `
+      id: 'wiring', title: 'Class I wiring, threads, and seals', html: `
 <ul>
 <li><b>Wiring methods</b> for Class I, Division 1 are listed in [[Table 501.10(A)(1)]]: mainly <b>threaded RMC or IMC</b>, MI cable, and (in restricted industrial establishments) MC-HL, ITC-HL, TC-ER-HL, and Type P cable. PVC is allowed only underground, encased in at least <b>2 in.</b> of concrete with at least <b>24 in.</b> of cover, with RMC or IMC for the last 24 in. to where it comes up.</li>
 <li>All boxes and fittings must be <b>identified for Class I, Division 1</b> ([[501.10(A)]]).</li>
@@ -65,7 +68,12 @@
 <li>Switches, breakers, motor controllers, and fuses: <b>dusttight</b> enclosures ([[503.115]]).</li>
 <li>Fixed luminaires keep fibers out and sparks in, marked with the max lamp wattage that keeps the exposed surface at or below <b>165°C (329°F)</b> ([[503.130]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Pour seals <b>after</b> the wire is pulled and the dam fiber is packed. Inspectors usually want to see them before pouring, then the poured seal. Never put a splice in an EYS.</div>`
+<div class="job"><b>On the job</b>Pour seals <b>after</b> the wire is pulled and the dam fiber is packed. Inspectors usually want to see them before pouring, then the poured seal. Never put a splice in an EYS.</div>
+<!--NEC26_RULES_START-->
+<h3>More rules from the 2026 NEC (verified against the book)</h3>
+<p class="dim small">Pulled from the 2026 NEC and not already covered above.</p>
+<ul><li><b>501.1</b>: Scope. This article covers the requirements for electri- cal and electronic equipment and wiring for all voltages in Class I, Division 1 and Division 2 locations where flammable gases, flammable liquid-produced vapors, or combustible liquid-produced vapors are or might be present [[501.1]]</li><li><b>501.3</b>: Reconditioned Equipment. (A) Permitted to be Installed. Any changes to the explosion protection features of reconditioned equipment shall be assessed as a part of the reconditioning process. The installa- tion of the reconditioned equipment specified in 501.3(A) (1) and 501. [[501.3]]</li><li><b>501.5</b>: Zone Equipment. Equipment listed and marked in accordance with 505.9(C)(2) for use in Zone 0, 1, or 2 loca- tions shall be permitted in Class I, Division 2 locations for the same gas and with a suitable temperature class. Equipment listed and marked in accordance with 505. [[501.5]]</li><li><b>501.17</b>: Process Sealing. Process-connected equipment, includ- ing, but not limited to, canned pumps, submersible pumps, and flow, pressure, temperature, or analysis measurement instruments, shall be sealed with process seals. [[501.17]]</li><li><b>501.20</b>: Conductor Insulation, Class I, Divisions 1 and 2. [[501.20]]</li><li><b>501.25</b>: Uninsulated Exposed Parts, Class I, Divisions 1 and 2. There shall be no uninsulated exposed parts, such as electrical conductors, buses, terminals, or components, that operate at more than 30 volts (15 volts in wet locations). [[501.25]]</li><li><b>501.35</b>: Surge Protection. (A) Class I, Division 1. Surge arresters, surge-protective devi- ces, and capacitors shall be installed in enclosures identified for Class I, Division 1 locations. Surge-protective capacitors shall be of a type designed for specific duty. [[501.35]]</li><li><b>501.100</b>: Transformers and Capacitors. (A) Class I, Division 1. In Class I, Division 1 locations, trans- formers and capacitors shall comply with 501.100(A) (1) and 501.100(A) (2). (1) Containing Liquid That Will Burn. [[501.100]]</li><li><b>501.105</b>: Meters, Instruments, and Relays. (A) Class I, Division 1. Meters, instrument transformers, resis- tors, rectifiers, and thermionic tubes shall be identified for Class I, Division 1 locations or installed in enclosures identified for Class I, Division 1 locations. [[501.105]]</li><li><b>501.115</b>: Switches, Circuit Breakers, Motor Controllers, and Fuses. (A) Class I, Division 1. [[501.115]]</li><li><b>501.120</b>: Control Transformers and Resistors. Transformers, impedance coils, and resistors used as, or in conjunction with, control equipment for motors, generators, and appliances shall comply with 501.120(A) and 501.120(B). (A) Class I, Division 1. [[501.120]]</li><li><b>501.125</b>: Motors and Generators. ion 1 locations, motors, (A) Class I, Division 1. In Class I, Di generators, and other rotating electrical machinery shall be one of the following: Identified for Class I, Division 1 locations. [[501.125]]</li><li><b>501.130</b>: Luminaires. Luminaires shall comply with 501.130(A) or 501.130(B). Retrofitted luminaires shall comply with 501.130(C). (A) Glass I, Division 1. In Class I, Division 1 locations, lumin- aires shall comply with 501.130(A) (1) through 501.130(A) (4). (1) Luminaires. [[501.130]]</li><li><b>501.135</b>: Utilization Equipment. (A) Class I, Division 1. In Class I, Division 1 locations, all utilization equipment shall be identified for Class I, Division 1 locations. (B) Class I, Division 2. In Class I, Division 2 locations, all utilization equipment shall comply with 501. [[501.135]]</li><li><b>501.140</b>: Flexible Cords, Class I, Divisions 1 and 2. (A) Permitted Uses. Flexible cord shall be permitted as follows: (1) For connection between portable lighting equipment or other portable utilization equipment and the fixed portion of their supply circuit. [[501.140]]</li><li><b>501.141</b>: Flexible Cables, Class I, Division 2. Flexible cables installed in Class I, Division 2 locations shall comply with 501.141(A) and 501.141(B). (A) Permitted Uses. Flexible cables shall be permitted to be installed in accordance with 501.141(A) (1) and 501.141(A) (2). [[501.141]]</li><li><b>501.145</b>: Receptacles and Attachment Plugs, Class I, Division 1 and Division 2. Receptacles and attachment plugs listed for the location shall be installed, except as permitted by 501.105(B) (6). (A) Receptacles. Receptacles shall be part of the premises wiring, except as permitted by 501. [[501.145]]</li><li><b>501.150</b>: Signaling, Alarm, Remote-Control, and Communica- tions Systems. (A) Class I, Division 1. [[501.150]]</li></ul>
+<!--NEC26_RULES_END-->`
     },
     {
       id: 'garages', title: 'Garages and gas stations (511, 514)',
@@ -87,8 +95,7 @@
 </ul>`
     },
     {
-      id: 'health', title: 'Health care facilities (517)',
-      html: `
+      id: 'health', title: 'Health care facilities (517)', html: `
 <ul>
 <li>Patient care spaces and their systems are designed and installed to <b>risk categories 1 through 4</b> (Category 1 = critical care, the highest risk), which are described in NFPA 99 ([[517.7]]).</li>
 <li><b>Redundant grounding</b> in patient care spaces: branch circuits must be in a <b>metal raceway or metal-armored cable</b> that itself qualifies as an EGC, <b>and</b> have an <b>insulated green copper EGC</b> ([[517.13]]). That's why hospitals use EMT or "hospital grade" MC (HCF) with a green wire.</li>
@@ -97,7 +104,12 @@
 <li><b>GFCI</b>: receptacles in patient bathrooms and toilet rooms in Category 2 spaces need GFCI ([[517.21]]).</li>
 <li>Hospitals have an <b>essential electrical system</b> with life safety, critical, and equipment branches fed from generators. It's a specialty area. You'll learn it on those jobs.</li>
 </ul>
-<div class="job"><b>On the job</b>On hospital work, the color coding, separate raceways for emergency branches, and the double ground are inspected closely. Follow the drawings exactly.</div>`
+<div class="job"><b>On the job</b>On hospital work, the color coding, separate raceways for emergency branches, and the double ground are inspected closely. Follow the drawings exactly.</div>
+<!--NEC26_RULES_START-->
+<h3>More rules from the 2026 NEC (verified against the book)</h3>
+<p class="dim small">Pulled from the 2026 NEC and not already covered above.</p>
+<ul><li><b>517.1</b>: Scope. This article applies to electrical construction and installation criteria in health care facilities that provide services to human beings. [[517.1]]</li><li><b>517.3</b>: Reconditioned Equipment. (A) Permitted to be Installed. The installation of the following reconditioned equipment shall be permitted: (1) Patient care-related electrical equipment (2) As permitted by other sections of this code Informational Note No. [[517.3]]</li><li><b>517.10</b>: Applicability. (A) Applicability. Part II shall apply to patient care space of all health care facilities. (B) Not Covered. [[517.10]]</li></ul>
+<!--NEC26_RULES_END-->`
     },
     {
       id: 'assembly', title: 'Assembly occupancies and theaters (518, 520)',
@@ -198,5 +210,18 @@
     { l: 'wiring', q: 'In Class III locations, switches, breakers, motor controllers, and fuses must be in:', c: ['Dusttight enclosures', 'Explosionproof enclosures', 'Any enclosure', 'Open panels'], w: '503.115.', r: '503.115' },
     { l: 'wiring', q: 'Class III fixed luminaires must be marked with the max lamp wattage that keeps the exposed surface at or below:', c: ['165°C (329°F)', '100°C (212°F)', '200°C (392°F)', '120°C (248°F)'], w: '503.130(A).', r: '503.130' },
     { t: 'find', l: 'assembly', q: 'Where are Class II sealing (dust seal) rules?', c: ['502.15', '501.15', '503.10', '500.8'], w: '502.15.', r: '502.15' }
+  ,
+    { t: 'find', l: 'classes', q: 'Where in the 2026 NEC: "Scope. (A) Covered. This article covers area classification ..."?', c: ['500.1', '500.5', '500.30', '500.7'], w: 'Auto-generated from the 2026 NEC (500.1).', r: '500.1' },
+    { t: 'find', l: 'classes', q: 'Where in the 2026 NEC: "Listing Requirements. Gas detection equipment shall be liste..."?', c: ['500.2', '500.7', '500.8', '500.1'], w: 'Auto-generated from the 2026 NEC (500.2).', r: '500.2' },
+    { t: 'find', l: 'classes', q: 'Where in the 2026 NEC: "Documentation. Areas designated as hazardous (classi- fied) ..."?', c: ['500.4', '500.30', '500.5', '500.1'], w: 'Auto-generated from the 2026 NEC (500.4).', r: '500.4' },
+    { t: 'find', l: 'classes', q: 'Where in the 2026 NEC: "Protection Techniques. Electrical and electronic equip- ment..."?', c: ['500.7', '500.4', '500.30', '500.1'], w: 'Auto-generated from the 2026 NEC (500.7).', r: '500.7' },
+    { t: 'find', l: 'wiring', q: 'Where in the 2026 NEC: "Scope. This article covers the requirements for electri- cal..."?', c: ['501.1', '501.15', '501.5', '501.120'], w: 'Auto-generated from the 2026 NEC (501.1).', r: '501.1' },
+    { t: 'find', l: 'wiring', q: 'Where in the 2026 NEC: "Reconditioned Equipment. (A) Permitted to be Installed. Any ..."?', c: ['501.3', '501.1', '501.135', '501.141'], w: 'Auto-generated from the 2026 NEC (501.3).', r: '501.3' },
+    { t: 'find', l: 'wiring', q: 'Where in the 2026 NEC: "Zone Equipment. Equipment listed and marked in accordance wi..."?', c: ['501.5', '501.105', '501.115', '501.35'], w: 'Auto-generated from the 2026 NEC (501.5).', r: '501.5' },
+    { t: 'find', l: 'wiring', q: 'Where in the 2026 NEC: "Process Sealing. Process-connected equipment, includ- ing, b..."?', c: ['501.17', '501.125', '501.20', '501.3'], w: 'Auto-generated from the 2026 NEC (501.17).', r: '501.17' },
+    { t: 'find', l: 'wiring', q: 'Where in the 2026 NEC: "Conductor Insulation, Class I, Divisions 1 and 2. [[501.20]]..."?', c: ['501.20', '501.120', '501.125', '501.35'], w: 'Auto-generated from the 2026 NEC (501.20).', r: '501.20' },
+    { t: 'find', l: 'health', q: 'Where in the 2026 NEC: "Scope. This article applies to electrical construction and i..."?', c: ['517.1', '517.72', '517.20', '517.160'], w: 'Auto-generated from the 2026 NEC (517.1).', r: '517.1' },
+    { t: 'find', l: 'health', q: 'Where in the 2026 NEC: "Reconditioned Equipment. (A) Permitted to be Installed. The ..."?', c: ['517.3', '517.43', '517.76', '517.33'], w: 'Auto-generated from the 2026 NEC (517.3).', r: '517.3' },
+    { t: 'find', l: 'health', q: 'Where in the 2026 NEC: "Applicability. (A) Applicability. Part II shall apply to pat..."?', c: ['517.10', '517.21', '517.160', '517.44'], w: 'Auto-generated from the 2026 NEC (517.10).', r: '517.10' },
   ]
 });

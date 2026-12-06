@@ -3,8 +3,7 @@
   blurb: 'Motor wire, breakers, overloads and disconnects; A/C equipment; generators; transformers; stationary batteries. Big for industrial work and the exam.',
   lessons: [
     {
-      id: 'flc', title: 'Motor current: table vs. nameplate',
-      html: `
+      id: 'flc', title: 'Motor current: table vs. nameplate', html: `
 <p>The first rule of motor math: use the right current for the right job ([[430.6(A)]]).</p>
 <div class="tablewrap"><table>
 <tr><th>To size…</th><th>Use…</th></tr>
@@ -30,7 +29,35 @@
 [[fig:430-3]]
 [[fig:430-4]]
 [[fig:430-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:430-6]]
+[[fig:430-7]]
+[[fig:430-8]]
+[[fig:430-9]]
+[[fig:430-14]]
+[[fig:430-15]]
+[[fig:430-16]]
+[[fig:430-17]]
+[[fig:430-18]]
+[[fig:430-19]]
+[[fig:430-25]]
+[[fig:430-26]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[430.1]]: Article 430 covers motors, motor branch-circuit and feeder conduc­ tors and their protection, motor overload protection, motor control circuits, motor controllers, and motor control centers. ►Figure 430-1 Article 430 covers motors, motor branch-circuit and fee</li>
+<li><b>Definition</b> 430.2: Drum Switch Faceless GFCI lg! ̲ Horsepower­ Rated Switch Cord and Plug (Limited Use) Any switch or device used to start and stop a motor by making and breaking the motor circuit current. ► Figure 430-3</li>
+<li><b>Location of Motors</b> [[430.14]]: (A) Ventilation and Maintenance. Motors must be located so adequate ventilation is provided and maintenance can be readily accomplished.</li>
+<li><b>Highest Rated Motor</b> [[430.17]]: When sizing motor circuits for a group of motors, the highest rated motor of the group will be the motor with the largest full-load current (FLC) rating as listed in Tables 430.248 and 430.250. ► Example Question: Which of the following motors has the highest</li>
+<li><b>Note 2</b> [[430.31]]: An overload is a condition where equipment is operated above its current rating, or where the current exceeds the conductor ampacity. When an overload condition persists for a sufficient length of time, equipment failure or a fire could occur. A fault, such as</li>
+<li><b>General</b> [[430.51]]: A branch-circuit short-circuit and ground-fault protective device protects the motor, the motor control equipment, and the conductors against short circuits or ground faults, but not against overload. ►Figure 430-20 ►Figure 430-20 Short-Circuit and Ground-Faul</li>
+<li><b>Combined Overcurrent Protective Device</b> [[430.55]]: A motor can be protected against overload, short circuit, and ground fault by a single overcurrent protective device sized to the overload requirements contained in 430.32. Mike Holt Enterprises • www.MikeHolt.com • 888.NEC.CODE (632.2633) I 581430.62 I Motors</li>
+<li><b>General</b> [[430.120]]: The installation provisions of Part I through Part IX are applicable unless modified or supplemented by this part.</li>
+<li><b>Conductor Sizing</b> [[430.122]]: (A) Branch/Feeder-Circuit Conductors. Circuit conductors for an adjustable-speed drive system must have an ampacity of not less than 125 percent of the rated input current of the adjustable-speed drive system. ►Figure 430-41586 I Mike Holt's Illustrated Guide</li>
+<li><b>Overload Protection</b> [[430.124]]: </li>
+<li><b>Disconnecting Means</b> [[430.128]]: sion equipment. The disconnect for an adjustable-speed drive system must have a (2) The maximum branch-circuit short-circuit and ground-fault protec- rating of not less than 115 percent of the rated input current of the tive ratings must be in accordance with</li>
+<li><b>Branch-Circuit Short-Circuit</b> [[430.130]]: and Ground-Fault Protection (A) Circuits Containing an Adjustable-Speed Drive System. Circuits containing power conversion equipment must be protected by a branch-circuit short-circuit and ground-fault protective device in accordance with all of the following:</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'conductors', title: 'Motor conductors and overloads',
@@ -57,6 +84,15 @@
 [[fig:430-11]]
 [[fig:430-12]]
 [[fig:430-13]]
+[[fig:430-27]]
+[[fig:430-28]]
+[[fig:430-29]]
+[[fig:430-34]]
+[[fig:430-41]]
+[[fig:430-42]]
+[[fig:430-43]]
+[[fig:430-44]]
+[[fig:430-45]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -118,8 +154,7 @@
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'ac', title: 'Air conditioning and refrigeration (440)',
-      html: `
+      id: 'ac', title: 'Air conditioning and refrigeration (440)', html: `
 <p>Hermetic refrigerant motor-compressors (A/C units, condensers, coolers) use <b>nameplate</b> values: rated-load current (RLA) or branch-circuit selection current, whichever is greater.</p>
 <ul>
 <li><b>Conductors</b>: at least <b>125%</b> of the RLA or branch-circuit selection current, whichever is greater ([[440.32]]). In practice, use the <b>MCA</b> (minimum circuit ampacity) on the unit's nameplate.</li>
@@ -136,11 +171,30 @@
 [[fig:440-3]]
 [[fig:440-4]]
 [[fig:440-5]]
-<!--HOLT_FIGS_END-->`
+[[fig:440-6]]
+[[fig:440-7]]
+[[fig:440-8]]
+[[fig:440-9]]
+[[fig:440-10]]
+[[fig:440-11]]
+[[fig:440-12]]
+[[fig:440-13]]
+[[fig:440-14]]
+[[fig:440-15]]
+[[fig:440-16]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[440.1]]: Branch-Circuit Selection Current. The value in amperes to be used instead of the rated-load current in determining the ratings of motor branch-circuit conductors, disconnecting means, controllers, and branch-circuit short-circuit and ground-fault protective de</li>
+<li><b>Other Articles</b> 440.3: (B) Equipment with No Hermetic Motor-Compressors. Air­ conditioning and refrigeration equipment that do not have hermetic refrigerant motor-compressors (such as furnaces with evaporator coils) must comply with Article 422 for appliances, Article 424 for electr</li>
+<li><b>Grounding and Bonding</b> [[440.9]]: Scan this QR code for a video of Mike explaining this topic; it's a sample from the videos that accompany this textbook. www.MikeHolt.com/20UN1 videos Where air-conditioning or refrigeration equipment is installed on a roof and connected with a metallic racewa</li>
+<li><b>General</b> [[440.21]]: The branch-circuit conductors, control equipment, and circuits supplying hermetic refrigerant motor-compressors must be protected against short circuits and ground faults in accordance with 440.22.</li>
+<li><b>Motor-Compressor{s) With or</b> [[440.33]]: Without Additional Motor Loads Conductors supplying one or more motor-compressor(s) with or without an additional motor load(s) must have an ampacity not less than the sum of each of the following: ►Figure 440-12 Air-Conditioning and Refrigeration Equipment I</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'gen', title: 'Generators and transformers (445, 450)',
-      html: `
+      id: 'gen', title: 'Generators and transformers (445, 450)', html: `
 <h3>Generators [[Art 445]]</h3>
 <ul>
 <li>Conductors from the generator terminals to the first overcurrent device: at least <b>115%</b> of the nameplate current ([[445.13]]).</li>
@@ -172,11 +226,18 @@
 [[fig:450-1]]
 [[fig:450-2]]
 [[fig:450-3]]
-<!--HOLT_FIGS_END-->`
+[[fig:445-4]]
+[[fig:445-5]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Scope</b> [[445.1]]: Article 445 contains the installation and other requirements for gener­ ators. ►Figure 445-1 ► Figure 445-1</li>
+<li><b>Marking</b> [[445.11]]: Generators must have a nameplate giving the manufacturer's name, the rated frequency, number of phases, rating in kilowatts or kilovolt­ amperes, power factor, and the volts and amperes corresponding to the rating. ►Figure 445-2 Generators, Marking 445. 11 GEN</li></ul>
+<!--MH_RULES_END-->`
     },
     {
-      id: 'batt', title: 'Stationary batteries (480)',
-      html: `
+      id: 'batt', title: 'Stationary batteries (480)', html: `
 <p>[[Art 480]] covers stationary batteries over <b>1 kWh</b> (3.6 MJ): UPS battery racks, switchgear trip batteries, telecom DC plants ([[480.1]]). Listed energy storage systems (ESS) are in [[Art 706]].</p>
 <ul>
 <li><b>Disconnect</b>: required for all ungrounded conductors from a battery over <b>60 V DC</b>. It must be <b>readily accessible</b> and <b>within sight</b> of the battery ([[480.7(A)]]).</li>
@@ -194,7 +255,18 @@
 [[fig:480-1]]
 [[fig:480-2]]
 [[fig:480-3]]
-<!--HOLT_FIGS_END-->`
+[[fig:480-4]]
+[[fig:480-5]]
+<!--HOLT_FIGS_END-->
+<!--MH_RULES_START-->
+<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
+<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
+<ul><li><b>Battery and Cell Terminations</b> [[480.4]]: (A) Dissimilar Metals. Where connections between dissimilar metals occur, antioxidant material must be used. ►Figure 480-3 ry and Cell Termi Where connections between dissimilar metals occur, antioxidant material must be used. ► Figure 480-3 Note: The manufact</li>
+<li><b>Insulation of Batteries</b> [[480.8]]: system must be located at a readily accessible location outside Batteries constructed of an electrically conductive container must the building for emergency use. The disconnect must be labeled have insulating support if a voltage is present between the contai</li>
+<li><b>Battery Support Systems</b> [[480.9]]: means are not located within sight of the stationary battery system, Structures that support batteries must be able to resist the corro- the disconnecting means must be capable of being locked in the open sion inherent in this type of environment. Therefore, t</li>
+<li><b>Battery Interconnections</b> [[480.12]]: Flexible cables, as identified in Article 400, in sizes 2/0 AWG and larger are permitted within the battery enclosure from battery terminals to a nearby junction box where they must be connected to an approved wiring method. Flexible battery cables are also pe</li>
+<li><b>Ground-Fault Detection</b> [[480.13]]: Battery circuits exceeding 100V between the conductors orto ground are permitted to operate with phase conductors provided a ground­ fault detector and indicator is installed to monitor for ground faults. 61 O I Mike Holt's Illustrated Guide to Understanding t</li></ul>
+<!--MH_RULES_END-->`
     },
     {
       id: 'controllers', title: 'Controllers, control circuits, overload units, motor feeders',
@@ -309,6 +381,24 @@
     { t: 'find', l: 'batt', q: 'Where are motor disconnect location (in sight) rules?', c: ['430.102', '430.109', '440.14', '430.32'], w: '430.102.', r: '430.102' },
     { t: 'find', l: 'batt', q: 'Where are the conductor sizing rules for a single motor-compressor?', c: ['440.32', '440.22', '430.22', '440.14'], w: '440.32.', r: '440.32' },
     { t: 'find', l: 'batt', q: 'Where are generator conductor sizing rules (115%)?', c: ['445.13', '445.18', '250.34', '700.12'], w: '445.13.', r: '445.13' },
-    { t: 'find', l: 'batt', q: 'Where is the stationary battery disconnect requirement?', c: ['480.7', '706.15', '480.10', '240.21'], w: '480.7.', r: '480.7' }
+    { t: 'find', l: 'batt', q: 'Where is the stationary battery disconnect requirement?', c: ['480.7', '706.15', '480.10', '240.21'], w: '480.7.', r: '480.7' },
+  
+    { t: 'find', l: 'flc', q: 'Where in the 2026 NEC is "Scope"?', c: ['430.1', '430.11', '430.32', '430.54'], w: 'Auto-generated from Mike Holt Vol. 1 (430.1).', r: '430.1' },
+    { t: 'find', l: 'flc', q: 'Where in the 2026 NEC is "Location of Motors"?', c: ['430.14', '430.108', '430.96', '430.16'], w: 'Auto-generated from Mike Holt Vol. 1 (430.14).', r: '430.14' },
+    { t: 'find', l: 'flc', q: 'Where in the 2026 NEC is "Highest Rated Motor"?', c: ['430.17', '430.23', '430.94', '430.85'], w: 'Auto-generated from Mike Holt Vol. 1 (430.17).', r: '430.17' },
+    { t: 'find', l: 'flc', q: 'Where in the 2026 NEC is "Note 2"?', c: ['430.31', '430.75', '430.11', '430.101'], w: 'Auto-generated from Mike Holt Vol. 1 (430.31).', r: '430.31' },
+    { t: 'find', l: 'flc', q: 'Where in the 2026 NEC is "General"?', c: ['430.51', '430.36', '430.31', '430.17'], w: 'Auto-generated from Mike Holt Vol. 1 (430.51).', r: '430.51' },
+    { t: 'find', l: 'flc', q: 'Where in the 2026 NEC is "Combined Overcurrent Protective Device"?', c: ['430.55', '430.122', '430.44', '430.132'], w: 'Auto-generated from Mike Holt Vol. 1 (430.55).', r: '430.55' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Scope"?', c: ['440.1', '440.34', '440.15', '440.64'], w: 'Auto-generated from Mike Holt Vol. 1 (440.1).', r: '440.1' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Grounding and Bonding"?', c: ['440.9', '440.53', '440.63', '440.15'], w: 'Auto-generated from Mike Holt Vol. 1 (440.9).', r: '440.9' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "General"?', c: ['440.21', '440.10', '440.53', '440.4'], w: 'Auto-generated from Mike Holt Vol. 1 (440.21).', r: '440.21' },
+    { t: 'find', l: 'ac', q: 'Where in the 2026 NEC is "Motor-Compressor{s) With or"?', c: ['440.33', '440.13', '440.21', '440.2'], w: 'Auto-generated from Mike Holt Vol. 1 (440.33).', r: '440.33' },
+    { t: 'find', l: 'gen', q: 'Where in the 2026 NEC is "Scope"?', c: ['445.1', '445.16', '445.12', '445.14'], w: 'Auto-generated from Mike Holt Vol. 1 (445.1).', r: '445.1' },
+    { t: 'find', l: 'gen', q: 'Where in the 2026 NEC is "Marking"?', c: ['445.11', '445.2', '445.12', '445.14'], w: 'Auto-generated from Mike Holt Vol. 1 (445.11).', r: '445.11' },
+    { t: 'find', l: 'batt', q: 'Where in the 2026 NEC is "Battery and Cell Terminations"?', c: ['480.4', '480.14', '480.1', '480.9'], w: 'Auto-generated from Mike Holt Vol. 1 (480.4).', r: '480.4' },
+    { t: 'find', l: 'batt', q: 'Where in the 2026 NEC is "Insulation of Batteries"?', c: ['480.8', '480.14', '480.5', '480.6'], w: 'Auto-generated from Mike Holt Vol. 1 (480.8).', r: '480.8' },
+    { t: 'find', l: 'batt', q: 'Where in the 2026 NEC is "Battery Support Systems"?', c: ['480.9', '480.7', '480.4', '480.12'], w: 'Auto-generated from Mike Holt Vol. 1 (480.9).', r: '480.9' },
+    { t: 'find', l: 'batt', q: 'Where in the 2026 NEC is "Battery Interconnections"?', c: ['480.12', '480.2', '480.4', '480.8'], w: 'Auto-generated from Mike Holt Vol. 1 (480.12).', r: '480.12' },
+    { t: 'find', l: 'batt', q: 'Where in the 2026 NEC is "Ground-Fault Detection"?', c: ['480.13', '480.9', '480.8', '480.5'], w: 'Auto-generated from Mike Holt Vol. 1 (480.13).', r: '480.13' },
   ]
 });
