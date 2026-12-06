@@ -344,13 +344,14 @@
 <li>Unsupported allowed: fished; or up to <b>4½ ft</b> from the last support to a luminaire or equipment in an accessible ceiling, but only in one-, two-, or multifamily dwellings.</li>
 </ul>
 <h3>Tray cable (TC) [[336.30]]</h3>
-<ul><li>Supported and secured by listed cable ties, listed straps/hangers/cleats, or other approved means that won't damage the cable.</li></ul>
+<ul><li>Supported and secured by listed cable ties, listed staples, cable cleats, straps, hangers, or similar fittings. TC fittings and connectors count as support. <b>No fixed distance interval</b> in 336.30 — it relies on the design and the cable tray rules in [[392.30]] or [[392.30(A)]].</li></ul>
 <h3>MI cable [[332.30]]</h3>
 <ul><li>Supported and secured at intervals not exceeding <b>6 ft</b>.</li></ul>
 <h3>Wireways, gutters, and cable tray</h3>
 <ul>
-<li><b>Metal wireway</b>: horizontal at each end and every 5 ft (or each end/joint for sections longer than 5 ft, never more than 10 ft apart). Vertical every 15 ft, with no more than one joint between supports ([[376.30]]).</li>
-<li><b>Sheet metal auxiliary gutters</b>: supported and secured every 5 ft along the whole length ([[366.30]]).</li>
+<li><b>Metal wireway</b>: horizontal at each end and every <b>5 ft</b> (or each end/joint for sections longer than 5 ft, never more than <b>10 ft</b> apart). Vertical every <b>15 ft</b>, with no more than one joint between supports ([[376.30]]).</li>
+<li><b>Sheet metal auxiliary gutters</b>: supported and secured every <b>5 ft</b> along the whole length ([[366.30(A)]]).</li>
+<li><b>Nonmetallic auxiliary gutters</b>: every <b>3 ft</b> AND at each end or joint. Between supports can never exceed <b>10 ft</b> ([[366.30(B)]]).</li>
 <li><b>Cable tray</b>: supported at intervals per the <b>installation instructions</b>. Cables in other than horizontal runs are fastened to the tray's cross members ([[392.30]]).</li>
 <li>In industrial facilities with qualified maintenance, a cable tray system designed for the load may support raceways, cables, boxes, and conduit bodies. A raceway ending at the tray is fastened with a listed tray clamp or adapter ([[392.18]]).</li>
 </ul>
@@ -416,8 +417,13 @@
 <tr><td>MC</td><td>12 in. (≤4 cond., ≤10 AWG)</td><td>6 ft</td><td>[[330.30]]</td></tr>
 <tr><td>NM</td><td>12 in.</td><td>4½ ft</td><td>[[334.30]]</td></tr>
 <tr><td>MI</td><td>-</td><td>6 ft</td><td>[[332.30]]</td></tr>
-<tr><td>Metal wireway</td><td>each end</td><td>5 ft (10 ft max); vertical 15 ft</td><td>[[376.30]]</td></tr>
-<tr><td>Cable tray</td><td>-</td><td>per installation instructions</td><td>[[392.30]]</td></tr>
+<tr><td>Metal wireway (horiz.)</td><td>each end</td><td>5 ft (10 ft max)</td><td>[[376.30(A)]]</td></tr>
+<tr><td>Metal wireway (vert.)</td><td>-</td><td>15 ft, max 1 joint between</td><td>[[376.30(B)]]</td></tr>
+<tr><td>Sheet metal auxiliary gutter</td><td>-</td><td>5 ft</td><td>[[366.30(A)]]</td></tr>
+<tr><td>Nonmetallic auxiliary gutter</td><td>each end/joint</td><td>3 ft (10 ft max)</td><td>[[366.30(B)]]</td></tr>
+<tr><td>Cable tray</td><td>-</td><td>per installation instructions</td><td>[[392.30(A)]]</td></tr>
+<tr><td>Cables in cable tray, non-horizontal</td><td>fastened to transverse members</td><td>-</td><td>[[392.30(B)]]</td></tr>
+<tr><td>Cable tray to raceway/equipment transition</td><td>-</td><td>6 ft max unsecured</td><td>[[392.30(B)]]</td></tr>
 </table></div>
 <div class="tablewrap"><table>
 <tr><th>Unsupported lengths allowed</th><th></th></tr>
@@ -535,6 +541,25 @@
     { t: 'find', l: 'cheat', q: 'Where is the through-framing rule for MC cable?', c: ['330.17', '300.6', '320.17', '334.17'], w: '330.17 points back to 300.6.', r: '330.17' },
     { t: 'find', l: 'cheat', q: 'Where is the through-framing rule for NM cable?', c: ['334.17', '300.6', '320.17', '330.17'], w: '334.17 points back to 300.6.', r: '334.17' },
     { t: 'find', l: 'cheat', q: 'Where is the accessible-attic rule for AC, MC, and NM cables?', c: ['320.23', '334.23', '330.23', '300.6'], w: '330.23 and 334.23 both point to 320.23.', r: '320.23' },
-    { t: 'find', l: 'cheat', q: 'Where is the NM-cable physical-damage protection rule?', c: ['334.15(B)', '300.6', '334.30', '300.13'], w: '334.15 Exposed Work, (B) Protection from Physical Damage.', r: '334.15(B)' }
+    { t: 'find', l: 'cheat', q: 'Where is the NM-cable physical-damage protection rule?', c: ['334.15(B)', '300.6', '334.30', '300.13'], w: '334.15 Exposed Work, (B) Protection from Physical Damage.', r: '334.15(B)' },
+
+    /* --- Nonmetallic gutter (newly verified against the 2026 page image) --- */
+    { l: 'cable', q: 'Nonmetallic auxiliary gutters must be supported at intervals not exceeding:', c: ['3 ft', '5 ft', '6 ft', '10 ft'], w: '366.30(B): 900 mm (3 ft) and at each end or joint.', r: '366.30(B)' },
+    { l: 'cable', q: 'Between supports, a nonmetallic auxiliary gutter can never exceed:', c: ['10 ft', '5 ft', '15 ft', '20 ft'], w: '366.30(B).', r: '366.30(B)' },
+    { l: 'cable', q: 'Sheet metal auxiliary gutters must be supported throughout their length at intervals not exceeding:', c: ['5 ft', '3 ft', '6 ft', '10 ft'], w: '366.30(A): 1.5 m (5 ft).', r: '366.30(A)' },
+    { l: 'cable', q: 'Horizontal metal wireways must be supported at each end and at intervals not exceeding:', c: ['5 ft', '6 ft', '10 ft', '15 ft'], w: '376.30(A): 1.5 m (5 ft), with distance between supports never exceeding 3 m (10 ft).', r: '376.30(A)' },
+    { l: 'cable', q: 'Distance between supports for horizontal metal wireway can never exceed:', c: ['10 ft', '5 ft', '15 ft', '20 ft'], w: '376.30(A).', r: '376.30(A)' },
+    { l: 'cable', q: 'Vertical runs of metal wireway can have no more than ___ between supports.', c: ['one joint', 'two joints', 'three joints', 'any number of joints'], w: '376.30(B).', r: '376.30(B)' },
+
+    /* --- Cable tray transitions (392.30(B) specifics) --- */
+    { l: 'cable', q: 'In a cable tray system, where cables pass from one tray to another, or from a tray to raceway or equipment, the distance between them cannot exceed:', c: ['6 ft', '3 ft', '10 ft', '12 in.'], w: '392.30(B)(3): 1.8 m (6 ft) maximum.', r: '392.30(B)' },
+    { l: 'cable', q: 'Cables in a cable tray in other than horizontal runs must be:', c: ['Fastened securely to transverse members of the tray', 'Zip-tied to the side rails', 'Taped together', 'Left loose'], w: '392.30(B)(1).', r: '392.30(B)' },
+    { l: 'cable', q: 'Cable ties used in cable tray systems must be:', c: ['Listed and identified for the application and for securement and support', 'Black nylon', 'Any size', 'Metal only'], w: '392.30(B)(4).', r: '392.30(B)' },
+
+    /* --- TC cable interval clarification --- */
+    { l: 'cable', q: 'Type TC cable has what fixed support interval under 336.30?', c: ['No fixed interval — just approved means', '6 ft', '4½ ft', '3 ft'], w: '336.30 lists methods (ties, staples, straps, hangers) but no fixed distance — it relies on cable tray or raceway rules.', r: '336.30' },
+
+    /* --- MI cable through framing --- */
+    { l: 'cable', q: 'In horizontal runs through framing members (not vertical), MI cable is considered supported and secured if the support does not exceed:', c: ['6 ft', '4½ ft', '3 ft', '10 ft'], w: '332.30(A): 1.8 m (6 ft).', r: '332.30(A)' }
   ]
 });
