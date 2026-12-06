@@ -199,47 +199,58 @@ function nextLesson() {
   return null;
 }
 
+// A compact module tile used by Home and Learn. ONE place, no duplication.
+const moduleItem = m => {
+  const s = moduleStats(m);
+  return `<a class="item" href="#/m/${m.id}"><div class="ico">${m.icon}</div><div class="grow">
+    <div class="t">${esc(m.title)}</div><div class="s">${s.done}/${s.total} lessons · ${esc(m.blurb)}</div>
+    <div class="bar"><i style="width:${s.pct}%"></i></div></div></a>`;
+};
+
 views.home = () => {
   const due = dueQs().length, nw = newQs().length, nx = nextLesson(), st = streak();
+  const ns = nextStudy();
+  // One home card: streak + ONE "what should I do now?" action. No full module list here
+  // (the Learn tab is the module list — keep them separate).
+  const todayAction = due + nw
+    ? `<a class="btn primary" href="#/cards/review">Review (${due + nw}) — 5 min</a>`
+    : nx
+      ? `<a class="btn primary" href="#/l/${nx.m.id}/${nx.l.id}">Next lesson: ${esc(nx.l.title)} →</a>`
+      : `<a class="btn primary" href="#/practice">Pick a drill</a>`;
   app.innerHTML = `
     <h1>NEC Study</h1>
-    <p class="dim">2026 NEC · Texas journeyman track</p>
+    <p class="dim small">2026 NEC · Texas journeyman</p>
     <div class="card">
-      <div class="row"><div class="grow"><b>Today</b><div class="dim small">${due} due for review · ${nw} new from your lessons</div></div>
-      <div style="text-align:center"><div style="font-size:26px">🔥 ${st}</div><div class="dim small">day streak</div></div></div>
-      <a class="btn primary" href="#/cards/review">${due + nw ? '5-minute review' : 'Nothing due — quick mixed quiz'}</a>
+      <div class="row">
+        <div class="grow"><b>Today</b><div class="dim small">${due} due · ${nw} new${nx ? ` · up next: ${esc(nx.m.title)}` : ''}</div></div>
+        <div style="text-align:center"><div style="font-size:26px">🔥 ${st}</div><div class="dim small">streak</div></div>
+      </div>
+      ${todayAction}
     </div>
-    <div class="card"><b>Study program</b><div class="dim small">Each section: read it slowly, then drill until every question is mastered.</div>
-      <a class="btn primary" href="#/study/${(nextStudy() || MODULES[0]).id}">${nextStudy() ? 'Continue: ' + esc(nextStudy().title) : 'Review mastered sections'}</a>
-      <a class="btn" href="#/study">All sections</a></div>
-    ${nx ? `<div class="card"><b>Up next</b><div class="dim small">${esc(nx.m.title)}</div>
-      <a class="btn" href="#/l/${nx.m.id}/${nx.l.id}">${esc(nx.l.title)} →</a></div>` : ''}
-    <h2>Your path</h2>
-    <div class="list">${MODULES.map(m => { const s = moduleStats(m); return `
-      <a class="item" href="#/m/${m.id}"><div class="ico">${m.icon}</div><div class="grow">
-      <div class="t">${esc(m.title)}</div><div class="s">${s.done}/${s.total} lessons</div>
-      <div class="bar"><i style="width:${s.pct}%"></i></div></div></a>`; }).join('')}</div>`;
+    ${ns ? `<a class="btn" href="#/study/${ns.id}">Keep working on: ${esc(ns.title)}</a>` : ''}
+    <a class="btn" href="#/learn">All sections</a>
+    <a class="btn" href="#/practice">Practice & mock exam</a>`;
 };
 
 views.learn = () => {
-  app.innerHTML = `<h1>Learn</h1><p class="dim">Short lessons. Do one on break, then hit "Mark done" to quiz yourself.</p>
-    <div class="list">${MODULES.map(m => { const s = moduleStats(m); return `
-      <a class="item" href="#/m/${m.id}"><div class="ico">${m.icon}</div><div class="grow">
-      <div class="t">${esc(m.title)}</div><div class="s">${esc(m.blurb)}</div>
-      <div class="bar"><i style="width:${s.pct}%"></i></div></div></a>`; }).join('')}</div>
-    <p class="dim small">Every lesson's section numbers open the exact page in your imported code book.</p>`;
+  app.innerHTML = `<h1>Learn</h1>
+    <p class="dim small">Tap a section to see its lessons.</p>
+    <div class="list">${MODULES.map(moduleItem).join('')}</div>`;
 };
 
 views.m = ([mid]) => {
   const m = modById(mid); if (!m) return views.learn();
-  app.innerHTML = `<a href="#/learn" class="dim">← Learn</a><h1>${m.icon} ${esc(m.title)}</h1><p class="dim">${esc(m.blurb)}</p>
+  const s = moduleStats(m);
+  // One section page. Lessons listed. ONE primary action (Study), ONE secondary (Quiz).
+  // Flashcards/Pretest live INSIDE each lesson — no need to surface them here too.
+  app.innerHTML = `<a href="#/learn" class="dim">← Learn</a>
+    <h1>${m.icon} ${esc(m.title)}</h1>
+    <p class="dim">${esc(m.blurb)}</p>
+    <div class="dim small" style="margin-bottom:8px">${s.done}/${s.total} lessons done</div>
     <div class="list">${m.lessons.map((l, i) => `
       <a class="item" href="#/l/${m.id}/${l.id}"><div class="ico">${prog.done[m.id + '/' + l.id] ? '<span class="check">✓</span>' : i + 1}</div>
       <div class="grow"><div class="t">${esc(l.title)}</div><div class="s">${lessonQs(m.id, l.id).length} questions</div></div></a>`).join('')}</div>
-    <a class="btn primary" href="#/study/${m.id}">🎯 Master this section (learn → drill)</a>
-    <a class="btn primary" href="#/flash/${m.id}/-/pretest/0">📝 Pretest — find what you don't know yet</a>
-    <a class="btn primary" href="#/flash/${m.id}/-">🃏 Flashcards: pretest → teach → match → quiz</a>
-    <a class="btn" href="#/flash/${m.id}/-/match/0">🔗 Match mode only — question to code section</a>
+    <a class="btn primary" href="#/study/${m.id}">🎯 Study this section</a>
     <a class="btn" href="#/quiz/module/${m.id}">Quiz the whole section</a>`;
 };
 
@@ -247,12 +258,13 @@ views.l = ([mid, lid]) => {
   const m = modById(mid), i = m?.lessons.findIndex(l => l.id === lid);
   if (!m || i < 0) return views.learn();
   const l = m.lessons[i], next = m.lessons[i + 1], key = mid + '/' + lid, nq = lessonQs(mid, lid).length;
+  // One lesson page. Content, then ONE main action. Flashcards on a secondary row.
   app.innerHTML = `<a href="#/m/${mid}" class="dim">← ${esc(m.title)}</a>
     <h1>${esc(l.title)}</h1><article class="lesson">${refs(l.html)}</article>
-    ${nq ? `<a class="btn primary" href="#/quiz/lesson/${mid}/${lid}" data-done>Mark done &amp; quiz me (${nq})</a>
-           <a class="btn primary" href="#/flash/${mid}/${lid}/pretest/0">📝 Pretest — skip what you already know</a>
-           <a class="btn" href="#/flash/${mid}/${lid}">🃏 Flashcards: pretest → teach → match → quiz</a>`
-         : `<button class="btn primary" data-done>Mark done</button>`}
+    ${nq
+      ? `<a class="btn primary" href="#/quiz/lesson/${mid}/${lid}" data-done>Mark done &amp; quiz me (${nq})</a>
+         <a class="btn" href="#/flash/${mid}/${lid}">🃏 Flashcards (pretest → teach → match → quiz)</a>`
+      : `<button class="btn primary" data-done>Mark done</button>`}
     ${next ? `<a class="btn" href="#/l/${mid}/${next.id}">Next: ${esc(next.title)} →</a>` : `<a class="btn" href="#/m/${mid}">Back to section</a>`}`;
   app.querySelectorAll('[data-done]').forEach(b => b.addEventListener('click', () => {
     prog.done[key] = Date.now(); save();
@@ -477,22 +489,25 @@ views.flash = ([mid, lid, phase, idxStr]) => {
 
 views.practice = () => {
   const due = dueQs().length, finds = QUESTIONS.filter(q => q.t === 'find').length;
+  // Three clear groups. No duplicate "by section" list (that's the Learn tab).
   app.innerHTML = `<h1>Practice</h1>
-    <a class="btn primary" href="#/cards/review">Flashcard review (${due} due)</a>
-    <a class="btn primary" href="#/calc">🧮 Calculation trainer</a>
-    <a class="btn primary" href="#/race">🏁 Code Lookup Race — open-book speed drill</a>
-    <a class="btn" href="#/quiz/mixed">Quick quiz — 10 mixed</a>
-    <a class="btn" href="#/quiz/find">Find it in the book (${finds} drills)</a>
+
+    <h2>Quick — 5 to 10 min</h2>
+    <a class="btn primary" href="#/cards/review">Review due flashcards (${due})</a>
+    <a class="btn" href="#/quiz/mixed">10 mixed questions</a>
     <a class="btn" href="#/quiz/missed">Redo ones I've missed</a>
+
+    <h2>Deep — 20 min+</h2>
+    <a class="btn primary" href="#/race">🏁 Code lookup race</a>
+    <a class="btn primary" href="#/calc">🧮 Calculation trainer</a>
+    <a class="btn" href="#/quiz/find">Find it in the book (${finds})</a>
+
     <h2>Mock exam</h2>
-    <p class="dim small">The Texas journeyman exam (PSI bulletin updated 9/15/2026) has two parts, both open book with the 2026 NEC. You need 70% on each. New random questions every time.</p>
-    <a class="btn primary" href="#/quiz/mockk">Part 1: NEC Knowledge · 59 Q · 130 min</a>
+    <p class="dim small">Two parts, open book, 70% to pass each. New questions every time.</p>
+    <a class="btn primary" href="#/quiz/mockk">Part 1: Knowledge · 59 Q · 130 min</a>
     <a class="btn primary" href="#/quiz/mockc">Part 2: Calculations · 26 Q · 110 min</a>
-    <p class="dim small">Questions follow the PSI outline. Knowledge: 10 branch circuits, 10 wiring methods, 10 equipment, 6 services, 6 special occupancies, 5 motors, 3 feeders, 3 definitions/theory, 2 PV/EV, 1 disconnects. Calculations: 4 services, 4 branch circuits, 3 feeders, 3 special occupancies, 2 each theory, raceways/boxes, A/C and appliances, motors, and 1 each disconnects, EV/PV. The real test adds a few unscored questions; so does this one. Unless a question says otherwise, conductors are copper, and don't use exceptions or optional methods unless the question tells you to.</p>
     <div class="grid2"><a class="btn" href="#/quiz/timed/20">20 Q · 60 min</a><a class="btn" href="#/quiz/timed/40">40 Q · 2 hr</a></div>
-    <h2>By section</h2>
-    <div class="list">${MODULES.map(m => `<a class="item" href="#/quiz/module/${m.id}"><div class="ico">${m.icon}</div>
-      <div class="grow"><div class="t">${esc(m.title)}</div><div class="s">${(m.questions || []).length} questions</div></div></a>`).join('')}</div>`;
+    <p class="dim small">Follows the PSI outline. Assume copper, don't use exceptions unless the question says so.</p>`;
 };
 
 /* flashcards: self-graded, feeds spaced repetition */
