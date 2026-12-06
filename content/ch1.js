@@ -73,10 +73,9 @@
 [[fig:110-36]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
-<h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
-<p class="dim small">Rules not detailed above; each 2026 NEC section button opens the page in the Code Book.</p>
-<ul><li><b>Scope</b> [[110.1]]: Article 110 covers the general requirements for the examination and approval, installation and use, and access to spaces about electrical equipment. ► Figure 110-1 Requirements for Electrical Installations 110. 1 Scope Article 110 covers the general requiremen</li>
-<li><b>Deteriorating Agents</b> [[110.11]]: Electrical equipment and conductors must be suitable for the environ­ ment and the conditions for which they will be used. Consideration must also be given to the presence of corrosive gases, fumes, vapors, liquids, or other substances that can have a deterior</li></ul>
+<h3>More 2026 NEC rules (verified from the book, with Mike Holt labels)</h3>
+<p class="dim small">Every rule below is the actual 2026 NEC text (verified against the book file). The code section button opens that page of your 2026 NEC.</p>
+<ul><li><b>Scope</b> [[110.1]]: Scope. This article covers general requirements for the examination and approval, installation and use, access to and spaces about electrical conductors and equipment; enclosures intended for personnel entry; and tunnel installations.</li><li><b>Deteriorating Agents</b> [[110.11]]: Deteriorating Agents. Unless identified for use in the operating environment, no conductors or equipment shall be located in damp or wet locations; where exposed to gases, fumes, vapors, liquids, or other agents that have a deteriorating effect on the conductors or equipment; or…</li></ul>
 <!--MH_RULES_END-->`
     },
     {
@@ -329,7 +328,7 @@
     { t: 'find', l: 'guarding', q: 'Where are the requirements for arc-flash labels?', c: ['110.16', '110.21(B)', '110.24', '110.26'], w: '110.16.', r: '110.16' },
     { t: 'find', l: 'guarding', q: 'Where is the definition of "in sight from / within sight"?', c: ['110.29', 'Article 100', '430.102', '110.26'], w: 'In the 2026 NEC it\'s in 110.29.', r: '110.29' },
   
-    { t: 'find', l: 'basics', q: 'Where in the 2026 NEC is "Scope"?', c: ['110.1', '110.71', '110.14', '110.76'], w: 'Auto-generated from Mike Holt Vol. 1 (110.1).', r: '110.1' },
-    { t: 'find', l: 'basics', q: 'Where in the 2026 NEC is "Deteriorating Agents"?', c: ['110.11', '110.40', '110.2', '110.22'], w: 'Auto-generated from Mike Holt Vol. 1 (110.11).', r: '110.11' },
+    { t: 'find', l: 'basics', q: 'Find the 2026 NEC rule on Scope: "This article covers general requirements for the examination and approval, installation…"', c: ['110.1', '110.71', '110.14', '110.76'], w: 'Auto-generated from Mike Holt Vol. 1 (110.1).', r: '110.1' },
+    { t: 'find', l: 'basics', q: 'Find the 2026 NEC rule on Deteriorating Agents: "Unless identified for use in the operating environment, no conductors or equipment shall…"', c: ['110.11', '110.40', '110.2', '110.22'], w: 'Auto-generated from Mike Holt Vol. 1 (110.11).', r: '110.11' },
   ]
 });

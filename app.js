@@ -19,7 +19,7 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem('nec.' + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('nec.' + k, JSON.stringify(v)); } catch { /* private mode: progress just won't stick */ } }
 };
-const prog = Object.assign({ done: {}, q: {}, days: {} }, store.get('prog', {}));
+const prog = Object.assign({ done: {}, q: {}, days: {}, known: {} }, store.get('prog', {}));
 const save = () => store.set('prog', prog);
 const today = () => new Date().toLocaleDateString('en-CA');
 const DAY = 864e5, GAPS = [0, 1, 3, 7, 16, 35, 90]; // spaced repetition: days until next review per box
@@ -258,7 +258,8 @@ views.l = ([mid, lid]) => {
   }));
 };
 
-/* Flashcard mode — three phases: teach, match, quiz. Each one can be jumped to from the overview. */
+/* Flashcard mode — four phases: pretest, teach, match, quiz. Pretest skips cards you already know.
+   Each one can be jumped to from the overview. */
 views.flash = ([mid, lid, phase, idxStr]) => {
   const m = modById(mid); if (!m) return views.learn();
   // Module-scoped URLs use "-" as the lid placeholder.
@@ -276,25 +277,82 @@ views.flash = ([mid, lid, phase, idxStr]) => {
     app.innerHTML = `${header}<h1>Flashcards</h1><p>No flashcard-ready questions here yet.</p>`;
     return;
   }
+  // Pretest filters the study deck: questions you got right on pretest are skipped from
+  // teach/match/quiz so you spend time on what you don't know.
+  const isKnown = q => !!prog.known[q.id];
+  const studyDeck = pool.filter(q => !isKnown(q));
+  const knownCount = pool.length - studyDeck.length;
   if (!phase) {
     // Overview: shows how it works and lets the user jump to any phase.
+    const studyLabel = studyDeck.length ? `${studyDeck.length} to study` : 'all known';
     app.innerHTML = `${header}<h1>🃏 Flashcards</h1>
-      <p>${pool.length} question${pool.length === 1 ? '' : 's'} in this ${l ? 'lesson' : 'section'}. Three phases:</p>
-      <a class="btn primary" href="${base}/teach/0"><b>1.</b> Teach — see every question with its answer and code section</a>
+      <p>${pool.length} question${pool.length === 1 ? '' : 's'} in this ${l ? 'lesson' : 'section'}.
+        ${knownCount ? `<b>${knownCount} marked known</b> from pretest, <b>${studyLabel}</b>.` : ''}
+      </p>
+      <a class="btn primary" href="${base}/pretest/0"><b>0.</b> Pretest — quick quiz first, skip what you already know</a>
+      <a class="btn primary" href="${base}/teach/0"><b>1.</b> Teach — see every question with its answer and code section${knownCount ? ` <span class="dim small">(${studyDeck.length} cards)</span>` : ''}</a>
       <a class="btn primary" href="${base}/match/0"><b>2.</b> Match — tap each question to its code section</a>
       <a class="btn primary" href="${base}/quiz/0"><b>3.</b> Quiz — multiple choice with a score</a>
-      <p class="dim small">Start with Teach if it's new to you. The deck is the same each phase, so you see every item.</p>`;
+      ${knownCount ? `<button class="btn" id="resetKnown">Reset "known" and re-pretest everything</button>` : ''}
+      <p class="dim small">Start with Pretest: cards you get right get skipped so you study only what you don't know yet. ("Pretesting effect" — Agarwal et al.)</p>`;
+    const rk = $('#resetKnown');
+    if (rk) rk.onclick = () => {
+      for (const q of pool) delete prog.known[q.id];
+      save();
+      views.flash([mid, lid || '-']);
+    };
     return;
   }
-  const deck = pool;
+  // Pretest uses the full pool so every card gets a chance to be marked known;
+  // all other phases use the filtered studyDeck. If everything is known, fall back to pool.
+  const deck = (phase === 'pretest') ? pool : (studyDeck.length ? studyDeck : pool);
   const idx = Math.max(0, Math.min(deck.length - 1, +idxStr || 0));
   const progBar = `<div class="bar"><i style="width:${Math.round((idx + 1) / deck.length * 100)}%"></i></div>`;
   const nextPhaseBtn = () => {
-    const nxt = phase === 'teach' ? 'match' : phase === 'match' ? 'quiz' : null;
+    const nxt = phase === 'pretest' ? 'teach' : phase === 'teach' ? 'match' : phase === 'match' ? 'quiz' : null;
+    const label = { teach: '1. Teach', match: '2. Match', quiz: '3. Quiz' }[nxt];
     return nxt
-      ? `<a class="btn primary" href="${base}/${nxt}/0">Done — on to ${nxt === 'match' ? '2. Match' : '3. Quiz'} →</a>`
+      ? `<a class="btn primary" href="${base}/${nxt}/0">Done — on to ${label} →</a>`
       : `<a class="btn primary" href="${base}">Back to Flashcards</a><a class="btn" href="${back}">Back to lesson</a>`;
   };
+
+  if (phase === 'pretest') {
+    // Diagnostic: multi-choice over the full pool. Right on first try → mark known, skipped later.
+    // Wrong → clear any previous "known" flag so it comes back into study.
+    const q = deck[idx];
+    const opts = shuffle(q.c);
+    const sec = q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : '';
+    const alreadyKnown = isKnown(q);
+    app.innerHTML = `${header}<h1>0. Pretest</h1>${progBar}
+      <div class="dim small" style="margin:6px 0">Card ${idx + 1} of ${deck.length} · right the first time → skipped in study${alreadyKnown ? ' · <b>already marked known</b>' : ''}</div>
+      <div class="q">${esc(q.q)}</div>
+      ${opts.map(o => `<button class="btn choice" data-o="${esc(o)}">${esc(o)}</button>`).join('')}
+      <div id="fb"></div>`;
+    let answered = false;
+    app.querySelectorAll('.choice').forEach(btn => btn.onclick = () => {
+      if (answered) return;
+      answered = true;
+      const ok = btn.dataset.o === q.c[0];
+      if (ok) { prog.known[q.id] = Date.now(); }
+      else { delete prog.known[q.id]; }
+      save();
+      app.querySelectorAll('.choice').forEach(x => x.classList.add(x.dataset.o === q.c[0] ? 'right' : x === btn ? 'wrong' : 'x'));
+      const isLast = idx + 1 >= deck.length;
+      const nxt = isLast
+        ? (() => {
+            const stillStudy = pool.filter(qq => !prog.known[qq.id]).length;
+            const summary = `<div class="why"><b>Pretest done.</b>
+              <p class="small">${pool.length - stillStudy} marked known, <b>${stillStudy} to study</b>.</p></div>`;
+            return `${summary}${nextPhaseBtn()}<a class="btn" href="${base}">← Overview</a>`;
+          })()
+        : `<a class="btn primary" href="${base}/pretest/${idx + 1}">Next →</a>`;
+      $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Known — will skip' : '✗ Keep studying this one'}</b>
+        <p class="small">Correct: <b>${esc(q.c[0])}</b>. ${refs(esc(q.w || ''))}</p>
+        ${sec ? `<div class="small">Code: ${sec}</div>` : ''}</div>${nxt}`;
+      $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+    return;
+  }
 
   if (phase === 'teach') {
     // Full-answer card. Shows question, correct answer up front, why, and the section button.
