@@ -21,7 +21,16 @@
 <tr><td>50</td><td>143</td><td>130</td><td>65</td></tr>
 <tr><td>100</td><td>273</td><td>248</td><td>124</td></tr>
 </table></div>
-<div class="test"><b>Exam habit</b>Every motor question: open Table 430.250 (or 430.248), find the HP and voltage, and write down the FLC before doing anything else. The nameplate amps only matter for overloads.</div>`
+<div class="test"><b>Exam habit</b>Every motor question: open Table 430.250 (or 430.248), find the HP and voltage, and write down the FLC before doing anything else. The nameplate amps only matter for overloads.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:430-1]]
+[[fig:430-2]]
+[[fig:430-3]]
+[[fig:430-4]]
+[[fig:430-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'conductors', title: 'Motor conductors and overloads',
@@ -40,7 +49,15 @@
 <tr><td>All other motors</td><td>115%</td></tr>
 </table></div>
 <p>If that won't let the motor start, you may go up to <b>140%</b> (SF 1.15+ or 40°C rise) or <b>130%</b> (all others) ([[430.32(C)]]).</p>
-<div class="tip"><b>Example</b>Nameplate 32 A, SF 1.15: overload ≤ 32 × 1.25 = <b>40 A</b> (max 32 × 1.40 = 44.8 A if it won't start).</div>`
+<div class="tip"><b>Example</b>Nameplate 32 A, SF 1.15: overload ≤ 32 × 1.25 = <b>40 A</b> (max 32 × 1.40 = 44.8 A if it won't start).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:430-10]]
+[[fig:430-11]]
+[[fig:430-12]]
+[[fig:430-13]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'ocpd', title: 'Motor breakers and fuses (430.52)',
@@ -61,7 +78,16 @@
 </ul>
 <div class="tip"><b>Example</b>25 hp, 460 V: FLC 34 A. Inverse time breaker: 34 × 2.5 = 85 A, next standard size up = <b>90 A</b>. (The 8 AWG wire on a 90 A breaker is fine here, because the overloads protect the wire from overload.)</div>
 <h3>Motor feeders [[430.62(A)]]</h3>
-<p>Feeder breaker ≤ the largest motor's branch-circuit breaker rating + the sum of the other motors' FLCs. Here you <b>round down</b>; don't go to the next size up.</p>`
+<p>Feeder breaker ≤ the largest motor's branch-circuit breaker rating + the sum of the other motors' FLCs. Here you <b>round down</b>; don't go to the next size up.</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:430-20]]
+[[fig:430-21]]
+[[fig:430-22]]
+[[fig:430-23]]
+[[fig:430-24]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'disconnect', title: 'Motor disconnects and controllers',
@@ -81,7 +107,15 @@
 <li><b>⅛ hp or less</b> (stationary): the branch-circuit breaker or fuse can be the disconnect ([[430.109(B)]]).</li>
 <li><b>2 hp or less, 300 V or less</b>: a general-use switch rated at least <b>twice</b> the motor FLC, or an AC-only snap switch where the motor FLC is not more than <b>80%</b> of the switch rating.</li>
 </ul>
-<div class="job"><b>On the job</b>That's why every rooftop unit and exhaust fan has a "local disconnect" right next to it: lockout at the machine where you can see it.</div>`
+<div class="job"><b>On the job</b>That's why every rooftop unit and exhaust fan has a "local disconnect" right next to it: lockout at the machine where you can see it.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:430-30]]
+[[fig:430-31]]
+[[fig:430-32]]
+[[fig:430-33]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'ac', title: 'Air conditioning and refrigeration (440)',
@@ -93,7 +127,16 @@
 <li><b>Disconnect</b>: <b>within sight</b> of and <b>readily accessible</b> from the unit. It may be on or in the unit, but <b>not on the access panels</b> or covering the nameplate ([[440.14]]).</li>
 <li>Don't forget the service receptacle within 25 ft, GFCI protected ([[210.63]], [[210.8(E)]]).</li>
 </ul>
-<div class="test"><b>Why 12 AWG on a 30 A breaker can be legal</b>A/C nameplate MCA 18 A, MOCP 30 A: 12 AWG (rated for 20 A or more) is fine with a 30 A breaker, because 240.4(G) lets Article 440 override the small conductor rule.</div>`
+<div class="test"><b>Why 12 AWG on a 30 A breaker can be legal</b>A/C nameplate MCA 18 A, MOCP 30 A: 12 AWG (rated for 20 A or more) is fine with a 30 A breaker, because 240.4(G) lets Article 440 override the small conductor rule.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:440-1]]
+[[fig:440-2]]
+[[fig:440-3]]
+[[fig:440-4]]
+[[fig:440-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'gen', title: 'Generators and transformers (445, 450)',
@@ -119,7 +162,17 @@
 <li><b>Disconnect</b>: within sight of the transformer, or remote if lockable and its location is marked on the transformer ([[450.16]]).</li>
 <li>A transformer creates a <b>separately derived system</b>: system bonding jumper and grounding electrode per [[250.30]].</li>
 </ul>
-<div class="tip"><b>Transformer current</b>Three-phase: I = kVA × 1000 ÷ (V × 1.732). A 75 kVA, 480 V primary: 75,000 ÷ (480 × 1.732) = 90.2 A. Primary-only protection at 125% = 112.8 A, so use a 125 A breaker (next standard size).</div>`
+<div class="tip"><b>Transformer current</b>Three-phase: I = kVA × 1000 ÷ (V × 1.732). A 75 kVA, 480 V primary: 75,000 ÷ (480 × 1.732) = 90.2 A. Primary-only protection at 125% = 112.8 A, so use a 125 A breaker (next standard size).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:445-1]]
+[[fig:445-2]]
+[[fig:445-3]]
+[[fig:450-1]]
+[[fig:450-2]]
+[[fig:450-3]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'batt', title: 'Stationary batteries (480)',
@@ -134,7 +187,14 @@
 <li><b>Working space</b> per 110.26, measured from the edge of the cabinet, rack, or tray. Keep at least <b>1 in.</b> between a cell container and a wall on the side not needing service.</li>
 <li><b>Vents</b>: each vented cell has a <b>flame arrester</b>; sealed cells that can build pressure have a pressure-release vent ([[480.11]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Battery rooms: no open flames or sparks, eye wash nearby, and insulated tools. Lead-acid batteries vent hydrogen while charging.</div>`
+<div class="job"><b>On the job</b>Battery rooms: no open flames or sparks, eye wash nearby, and insulated tools. Lead-acid batteries vent hydrogen while charging.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:480-1]]
+[[fig:480-2]]
+[[fig:480-3]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'controllers', title: 'Controllers, control circuits, overload units, motor feeders',
@@ -157,7 +217,17 @@
 <p>At least one of the disconnecting means must be <b>readily accessible</b> ([[430.107]]). Rating: at least <b>115%</b> of FLC ([[430.110(A)]]).</p>
 <h3>Motor feeder protection [[430.62(A)]]</h3>
 <p>Feeder breaker or fuse: not greater than the <b>largest branch-circuit device</b> (the maximum allowed by 430.52) <b>plus the FLC of all the other motors</b>. Then pick the standard size that does <b>not exceed</b> that total.</p>
-<div class="tip"><b>Annex D Example D8</b>Largest motor: 25 hp, 34 A × 250% = 85 A → next standard 90 A. Other motors 40 A + 40 A. 90 + 40 + 40 = 170 A → feeder breaker <b>150 A</b> (the standard size that doesn't exceed 170 A).</div>`
+<div class="tip"><b>Annex D Example D8</b>Largest motor: 25 hp, 34 A × 250% = 85 A → next standard 90 A. Other motors 40 A + 40 A. 90 + 40 + 40 = 170 A → feeder breaker <b>150 A</b> (the standard size that doesn't exceed 170 A).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:430-35]]
+[[fig:430-36]]
+[[fig:430-37]]
+[[fig:430-38]]
+[[fig:430-39]]
+[[fig:430-40]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

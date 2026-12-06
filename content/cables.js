@@ -20,7 +20,14 @@
 <tr><td><b>TC</b> with metallic shielding</td><td>12 × overall diameter</td><td>[[336.24]]</td></tr>
 </table></div>
 <div class="tip"><b>Flat cables</b>For flat NM, SE, and UF: bending on the flat side, use the <b>small (minor) dimension</b>; any other bend, use the <b>large (major) dimension</b> ([[334.24]], [[338.24]], [[340.24]]).</div>
-<div class="job"><b>On the job</b>Example: ½ in. diameter MC (interlocked): 7 × ½ = 3½ in. minimum radius to the inside of the bend. Make a nice sweep instead of a sharp kink where it comes out of a box.</div>`
+<div class="job"><b>On the job</b>Example: ½ in. diameter MC (interlocked): 7 × ½ = 3½ in. minimum radius to the inside of the bend. Make a nice sweep instead of a sharp kink where it comes out of a box.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:330-3]]
+[[fig:334-3]]
+[[fig:336-1]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'mc', title: 'MC cable (Article 330)',
@@ -46,7 +53,16 @@
 <li>Vertical runs of listed cable with ungrounded conductors <b>250 kcmil and larger</b>: secured at intervals up to <b>10 ft</b>.</li>
 </ul>
 <h3>Grounding</h3>
-<p>When MC is used as the equipment grounding conductor, it must meet [[250.118(A)]](10) and [[Table 250.122]] ([[330.108]]). The common interlocked MC has an insulated green EGC inside; don't count on the armor unless the cable is the type listed for it.</p>`
+<p>When MC is used as the equipment grounding conductor, it must meet [[250.118(A)]](10) and [[Table 250.122]] ([[330.108]]). The common interlocked MC has an insulated green EGC inside; don't count on the armor unless the cable is the type listed for it.</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:330-4]]
+[[fig:330-5]]
+[[fig:330-6]]
+[[fig:330-7]]
+[[fig:330-8]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'ac', title: 'AC cable (Article 320)',
@@ -68,7 +84,15 @@
 <h3>In thermal insulation [[320.80]]</h3>
 <p>AC in thermal insulation must have <b>90°C</b> conductors, but its ampacity can't go over the <b>60°C</b> value. You can start from the 90°C value for correction and adjustment.</p>
 <h3>Grounding [[320.108]]</h3>
-<p>AC cable's armor (with its bonding strip) must give an adequate fault current path to act as the equipment grounding conductor.</p>`
+<p>AC cable's armor (with its bonding strip) must give an adequate fault current path to act as the equipment grounding conductor.</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:320-3]]
+[[fig:320-4]]
+[[fig:320-5]]
+[[fig:320-6]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'nm', title: 'NM cable (Romex, Article 334)',
@@ -97,7 +121,17 @@
 </ul>
 <h3>Ampacity [[334.80]]</h3>
 <p>NM ampacity can't exceed the <b>60°C</b> value, even though the conductors are 90°C. Use the 90°C value only as a starting point for correction and adjustment.</p>
-<div class="tip"><b>Support</b>NM: every 4½ ft and within 12 in. of boxes ([[334.30]]); see the Securing &amp; Supporting section.</div>`
+<div class="tip"><b>Support</b>NM: every 4½ ft and within 12 in. of boxes ([[334.30]]); see the Securing &amp; Supporting section.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:334-4]]
+[[fig:334-5]]
+[[fig:334-6]]
+[[fig:334-7]]
+[[fig:334-8]]
+[[fig:334-9]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'others', title: 'TC, SE/USE, UF, and MI cable',
@@ -121,7 +155,17 @@
 <li>Ampacity: <b>60°C</b> conductors ([[340.80]]).</li>
 </ul>
 <h3>MI: mineral-insulated</h3>
-<p>Copper sheath packed with magnesium oxide. Bend radius 5 × or 10 × its diameter ([[332.24]]).</p>`
+<p>Copper sheath packed with magnesium oxide. Bend radius 5 × or 10 × its diameter ([[332.24]]).</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:336-2]]
+[[fig:336-3]]
+[[fig:338-1]]
+[[fig:338-2]]
+[[fig:340-1]]
+[[fig:340-2]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

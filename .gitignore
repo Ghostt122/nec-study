@@ -1,0 +1,5 @@
+# Internal audit/registry files — holt_figures.js is the only one the app needs
+content/holt_audit.json
+content/holt_figures.json
+content/holt_sections.json
+content/holt_renumber.json

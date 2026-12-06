@@ -77,7 +77,16 @@ ${fig(D.flex, 'LFMC', '"Sealtite," liquidtight flex. Art 350')}
 [[photo:conduit-strut]]
 [[photo:deck-conduit]]
 [[photo:pvc-stubups]]
-[[photo:duct-bank]]`
+[[photo:duct-bank]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:358-1]]
+[[fig:344-1]]
+[[fig:352-1]]
+[[fig:348-1]]
+[[fig:362-1]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'cables', title: 'Cables',
@@ -101,7 +110,14 @@ ${fig(D.nm, 'NM ("Romex")', 'Nonmetallic-sheathed. Art 334')}
 <h3>What it looks like</h3>
 [[photo:nm]]
 [[photo:cable-tray]]
-[[photo:tray-trapeze]]`
+[[photo:tray-trapeze]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:334-1]]
+[[fig:330-1]]
+[[fig:320-1]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'fittings', title: 'Fittings: connectors, couplings, locknuts, bushings',
@@ -133,7 +149,14 @@ ${fig(D.sweep, 'Elbow / sweep', 'Factory 90° bend')}
 <div class="job"><b>On the job</b>"Raintight" (compression) fittings outside, set-screw inside. Ream every cut end ([[358.28(A)]]), and make every set screw tight. Loose EMT fittings break the ground path.</div>
 <h3>What it looks like</h3>
 [[photo:straps-fittings]]
-[[photo:ac-connectors]]`
+[[photo:ac-connectors]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:314-1]]
+[[fig:314-2]]
+[[fig:344-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'boxes', title: 'Boxes and conduit bodies',
@@ -163,7 +186,15 @@ ${fig(D.tee, 'T', 'Three openings')}
 [[photo:box-4sq]]
 [[photo:box-4sq-deep]]
 [[photo:box-handy]]
-[[photo:offset-box]]`
+[[photo:offset-box]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:314-3]]
+[[fig:314-4]]
+[[fig:314-5]]
+[[fig:314-6]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'supports', title: 'Supports and hardware',

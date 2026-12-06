@@ -131,6 +131,18 @@ const refs = html => html.replace(/\[\[([^\]]+)\]\]/g, (_, r) => {
     const p = window.PHOTOS?.[r.slice(6)];
     return p ? `<figure class="photo"><img src="img/${r.slice(6)}.webp" alt="${esc(p.cap.replace(/\[\[[^\]]+\]\]/g, ''))}" loading="lazy"><figcaption>${refs(esc(p.cap))}<small>Photo: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by)}, ${esc(p.lic)}</a>, resized</small></figcaption></figure>` : '';
   }
+  if (r.startsWith('fig:')) {
+    const k = r.slice(4), h = window.HOLT?.[k];
+    if (!h) return '';
+    const sec = h.sec_2026 || h.sec_2020;
+    const badge = h.status === 'moved'
+      ? `<div class="holt-note moved"><b>2026 update:</b> ${esc(h.note)}. Illustration shows the 2020 numbering — use <button class="ref" data-ref="${esc(h.sec_2026)}">${esc(h.sec_2026)}</button> in the 2026 Code.</div>`
+      : h.note
+        ? `<div class="holt-note"><b>2026 note:</b> ${esc(h.note)}</div>`
+        : '';
+    const secBtn = sec ? ` · <button class="ref" data-ref="${esc(sec)}">${esc(sec)}</button>` : '';
+    return `<figure class="holt"><img src="img/holt/${esc(k)}.webp" alt="Mike Holt Figure ${esc(k)}" loading="lazy"><figcaption><small>Mike Holt Figure ${esc(k)}${secBtn} · © Mike Holt Enterprises, 2020</small>${badge}</figcaption></figure>`;
+  }
   if (r.startsWith('img:')) { const src = pack?.images?.[r.slice(4)]; return src ? `<img class="packimg" src="${src}" alt="">` : ''; }
   return `<button class="ref${r.startsWith('doc:') ? ' docref' : ''}" data-ref="${esc(r)}">${esc(refLabel(r))}</button>`;
 });

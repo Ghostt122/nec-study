@@ -13,7 +13,17 @@
 <li><b>New products</b>: if the code requires a product that isn't available yet, the AHJ may allow products that comply with the most recent previous edition the jurisdiction adopted ([[90.4(D)]]).</li>
 <li><b>Listed equipment</b>: factory-installed internal wiring of listed equipment doesn't have to be inspected at installation, except to detect alterations or damage ([[90.7]]).</li>
 </ul>
-<div class="test"><b>For the test</b>"Who decides?" questions are almost always the AHJ. "Is this enforceable?" questions about informational notes or annexes are "no" ([[90.5(C)]]).</div>`
+<div class="test"><b>For the test</b>"Who decides?" questions are almost always the AHJ. "Is this enforceable?" questions about informational notes or annexes are "no" ([[90.5(C)]]).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:90-1]]
+[[fig:90-2]]
+[[fig:90-3]]
+[[fig:90-6]]
+[[fig:90-12]]
+[[fig:90-15]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'basics', title: 'Approval, listing, and instructions',
@@ -28,7 +38,17 @@
 <li><b>Neat and workmanlike</b>: installed in a professional and skillful manner ([[110.12]]). Unused openings get closed ([[110.12(A)]]). Don't let paint, plaster, or cleaners contaminate busbars and terminals ([[110.12(B)]]).</li>
 <li><b>Mounting and cooling</b>: equipment must be firmly secured. <b>Wooden plugs</b> driven into holes in masonry, concrete, or plaster can't be used for mounting ([[110.13(A)]]). Ventilation openings and airflow can't be blocked ([[110.13(B)]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Keep panel covers on during drywall and paint. Overspray on a bus or breaker is a code violation, and it's yours to clean or replace.</div>`
+<div class="job"><b>On the job</b>Keep panel covers on during drywall and paint. Overspray on a bus or breaker is a code violation, and it's yours to clean or replace.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-2]]
+[[fig:110-3]]
+[[fig:110-4]]
+[[fig:110-5]]
+[[fig:110-6]]
+[[fig:110-7]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'fault', title: 'Interrupting ratings and fault current',
@@ -40,7 +60,15 @@
 <li><b>Field marking</b>: service equipment in <b>other than dwelling units</b> must be marked with the available fault current and the <b>date</b> the calculation was done ([[110.24(A)]]). Update it if changes affect the available fault current ([[110.24(B)]]). Exception: not required in industrial installations where only qualified persons service the equipment.</li>
 <li><b>Series ratings</b>: when breakers are applied using a series combination rating, the enclosure gets a field marking saying so, including "IDENTIFIED REPLACEMENT COMPONENTS REQUIRED" ([[110.22(B)]] engineered, [[110.22(C)]] tested).</li>
 </ul>
-<div class="test"><b>Vocabulary</b>"AIC" or "kAIC" = amps interrupting capacity. "SCCR" = short-circuit current rating. You'll see both on breaker and panel labels.</div>`
+<div class="test"><b>Vocabulary</b>"AIC" or "kAIC" = amps interrupting capacity. "SCCR" = short-circuit current rating. You'll see both on breaker and panel labels.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-9]]
+[[fig:110-10]]
+[[fig:110-11]]
+[[fig:110-12]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'connections', title: 'Connections and terminal temperature (110.14)',
@@ -59,7 +87,19 @@
 <tr><td>Circuits <b>over 100 A</b>, or terminals marked for wire larger than 1 AWG</td><td><b>75°C</b> column</td></tr>
 </table></div>
 <p>Higher-rated wire (THHN, 90°C) is still useful: you can start from its 90°C ampacity when you apply derating (correction and adjustment), as long as the final answer doesn't exceed the terminal-rated column.</p>
-<div class="test"><b>Exam trap</b>A question about 10 AWG THHN on a 30 A breaker: the 90°C ampacity is 40 A, but the terminal limits it to the 60°C value, 30 A (and 240.4(D) also caps it at 30 A).</div>`
+<div class="test"><b>Exam trap</b>A question about 10 AWG THHN on a 30 A breaker: the 90°C ampacity is 40 A, but the terminal limits it to the 60°C value, 30 A (and 240.4(D) also caps it at 30 A).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-15]]
+[[fig:110-16]]
+[[fig:110-17]]
+[[fig:110-18]]
+[[fig:110-19]]
+[[fig:110-20]]
+[[fig:110-21]]
+[[fig:110-22]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'markings', title: 'Labels and markings',
@@ -71,7 +111,17 @@
 <li><b>Field-applied hazard markings</b> (caution, warning, danger signs) must warn of the hazard with effective words, colors, and symbols, be permanently attached, and <b>not be handwritten</b> (except parts that may change) ([[110.21(B)]]).</li>
 <li><b>Disconnect identification</b>: each disconnect must be marked to show its purpose. In other than one- or two-family dwellings, the marking must also identify the <b>circuit source and its location</b> ([[110.22(A)]]). For example: "AHU-1 · fed from Panel 2A, circuit 14, Elec Rm 101."</li>
 <li><b>Lockable disconnects</b>: where the code requires a disconnect to be lockable open, the locking provision must stay in place with or without the lock installed ([[110.25]]). A removable lock-off clip that falls off doesn't count.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-27]]
+[[fig:110-28]]
+[[fig:110-29]]
+[[fig:110-30]]
+[[fig:110-31]]
+[[fig:110-32]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'workspace', title: 'Working space (110.26)',
@@ -111,7 +161,19 @@
 <li><b>Outdoors</b>: dedicated space runs from grade to 6 ft above the equipment. Structural overhangs and roof extensions are allowed in it.</li>
 <li><b>Locked rooms</b>: electrical rooms or enclosures controlled by locks count as accessible to qualified persons ([[110.26(F)]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Mark out the working space in tape before the plumbers and HVAC guys arrive. Water pipes over a panel are a classic failed inspection.</div>`
+<div class="job"><b>On the job</b>Mark out the working space in tape before the plumbers and HVAC guys arrive. Water pipes over a panel are a classic failed inspection.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-40]]
+[[fig:110-41]]
+[[fig:110-42]]
+[[fig:110-43]]
+[[fig:110-44]]
+[[fig:110-46]]
+[[fig:110-47]]
+[[fig:110-48]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'guarding', title: 'Guarding, enclosures, and "within sight"',
@@ -123,7 +185,15 @@
 <li><b>Enclosure types</b>: enclosures must be marked with a type number from [[Table 110.28]]. Common ones: <b>Type 1</b> indoor general purpose; <b>Type 3R</b> outdoor rainproof (most outdoor panels and disconnects); <b>Type 4</b> watertight (hosedown); <b>4X</b> watertight and corrosion resistant (stainless or fiberglass); <b>Type 12</b> indoor industrial, dust and drip tight.</li>
 <li><b>"Within sight"</b> means visible and not more than <b>50 ft</b> away ([[110.29]]). This matters for motor and AC disconnects later.</li>
 <li>Over 1000 V installations (Part III) have their own working space table, [[Table 110.34(A)]].</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:110-50]]
+[[fig:110-51]]
+[[fig:110-52]]
+[[fig:110-53]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

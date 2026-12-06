@@ -17,7 +17,15 @@
 <li>Single-phase, 3-wire: the <b>neutral</b>.</li>
 <li>Multiphase with one wire common to all phases: the <b>neutral</b>.</li>
 <li>Multiphase with one phase grounded (corner-grounded delta): <b>that phase</b>.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-6]]
+[[fig:250-7]]
+[[fig:250-8]]
+[[fig:250-9]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'service', title: 'The neutral and the bond at the service (250.24)',
@@ -32,7 +40,15 @@
 <li>The GEC is sized from [[Table 250.66]] ([[250.24(E)]]).</li>
 <li>GEC material: copper, aluminum, copper-clad aluminum (or items in 250.68(C)); solid or stranded; insulated, covered, or bare ([[250.62]]).</li>
 </ul>
-<div class="test"><b>For the test</b>"Load-side neutral bonding" questions: the answer is almost always that it's <b>not permitted</b> after the service disconnect ([[250.24(B)]], [[250.142(B)]]). The exceptions are separately derived systems (250.30) and some existing detached buildings (250.32).</div>`
+<div class="test"><b>For the test</b>"Load-side neutral bonding" questions: the answer is almost always that it's <b>not permitted</b> after the service disconnect ([[250.24(B)]], [[250.142(B)]]). The exceptions are separately derived systems (250.30) and some existing detached buildings (250.32).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-30]]
+[[fig:250-31]]
+[[fig:250-32]]
+[[fig:250-33]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'equipment', title: 'What equipment must be grounded',
@@ -49,7 +65,16 @@
 <h3>Other enclosures [[250.86]]</h3>
 <p>Metal enclosures and raceways for <b>non-service</b> conductors must be connected to the EGC (with narrow exceptions for short additions to old NM or knob-and-tube).</p>
 <h3>Never use the neutral as a ground downstream [[250.142(B)]]</h3>
-<p>Don't connect the grounded conductor to equipment metal on the load side of the service disconnect (or a separately derived system's disconnect). Exception: existing ranges and dryers wired the old 3-wire way under 250.140.</p>`
+<p>Don't connect the grounded conductor to equipment metal on the load side of the service disconnect (or a separately derived system's disconnect). Exception: existing ranges and dryers wired the old 3-wire way under 250.140.</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-150]]
+[[fig:250-151]]
+[[fig:250-152]]
+[[fig:250-155]]
+[[fig:250-160]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'replace', title: 'Adding a ground to an old outlet (250.130(C))',
@@ -61,7 +86,14 @@
 <li>The <b>equipment grounding bar</b> in the panel where that circuit starts.</li>
 <li>An EGC of <b>another branch circuit</b> that starts from the same enclosure.</li>
 </ol>
-<p>(Or use a GFCI in place of a missing ground, under the replacement rules in [[406.12(D)]].)</p>`
+<p>(Or use a GFCI in place of a missing ground, under the replacement rules in [[406.12(D)]].)</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-180]]
+[[fig:250-181]]
+[[fig:250-182]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

@@ -20,7 +20,16 @@
 <tr><td><b>Main bonding jumper (MBJ)</b></td><td>The link (screw, strap, or wire) that connects the neutral bar to the ground bar and enclosure at the <b>service</b></td></tr>
 <tr><td><b>System bonding jumper</b></td><td>Same link, but at a separately derived system like a transformer</td></tr>
 </table></div>
-<p>Connections for grounding and bonding: listed pressure connectors, terminal bars, exothermic welding, machine screws with at least two threads engaged, and similar. Never <b>solder only</b> ([[250.8]]).</p>`
+<p>Connections for grounding and bonding: listed pressure connectors, terminal bars, exothermic welding, machine screws with at least two threads engaged, and similar. Never <b>solder only</b> ([[250.8]]).</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-1]]
+[[fig:250-2]]
+[[fig:250-3]]
+[[fig:250-4]]
+[[fig:250-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'service', title: 'At the service: the one place neutral meets ground',
@@ -41,7 +50,17 @@
 <li>Metal water piping and exposed building steel in the area the transformer serves get bonded to its neutral at that same point. Size from Table 250.102(C)(1), never more than 3/0 Cu or 250 kcmil Al ([[250.104(D)]]).</li>
 </ul>
 <h3>Separate buildings</h3>
-<p>A building fed by a feeder from another building gets an <b>EGC run with the feeder</b>, its own grounding electrode, and the <b>neutral kept separate</b> from ground at that building ([[250.32(B)]]). Old installs that used the neutral as the ground return are allowed to remain only under strict conditions. A building fed by only <b>one branch circuit</b> (a multiwire branch circuit counts as one) that has an EGC doesn't need its own electrode ([[250.32(A)]]).</p>`
+<p>A building fed by a feeder from another building gets an <b>EGC run with the feeder</b>, its own grounding electrode, and the <b>neutral kept separate</b> from ground at that building ([[250.32(B)]]). Old installs that used the neutral as the ground return are allowed to remain only under strict conditions. A building fed by only <b>one branch circuit</b> (a multiwire branch circuit counts as one) that has an EGC doesn't need its own electrode ([[250.32(A)]]).</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-16]]
+[[fig:250-17]]
+[[fig:250-18]]
+[[fig:250-20]]
+[[fig:250-21]]
+[[fig:250-25]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'electrodes', title: 'Grounding electrodes',
@@ -73,7 +92,18 @@
 <li>Ground clamps must be listed for the electrode and conductor materials. <b>One conductor per clamp</b> unless the clamp is listed for more. Clamps that get buried or encased must be listed for direct burial or concrete encasement ([[250.70]]).</li>
 <li>Every system in a building uses the <b>same</b> grounding electrode system ([[250.58]]). Lightning protection ground terminals are bonded to it too ([[250.106]]).</li>
 </ul>
-<div class="job"><b>On the job</b>On commercial jobs, the electrician ties into the footing rebar (Ufer) before the concrete pour, usually with a 4 AWG copper tail coming up. Miss that and it's gone forever.</div>`
+<div class="job"><b>On the job</b>On commercial jobs, the electrician ties into the footing rebar (Ufer) before the concrete pour, usually with a 4 AWG copper tail coming up. Miss that and it's gone forever.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-71]]
+[[fig:250-72]]
+[[fig:250-73]]
+[[fig:250-74]]
+[[fig:250-75]]
+[[fig:250-80]]
+[[fig:250-82]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'gec', title: 'Grounding electrode conductor (GEC)',
@@ -101,7 +131,16 @@
 <li>Connections to electrodes must be accessible, except buried or encased ones and exothermic or irreversible connections ([[250.68(A)]]).</li>
 <li>Interior metal water pipe can extend the electrode connection only within <b>5 ft</b> of where the pipe enters the building ([[250.68(C)]]). In industrial, commercial, and institutional buildings with only qualified people servicing it, exposed water pipe beyond 5 ft can be used.</li>
 <li>The building's <b>steel frame</b> can be used as a GEC or to connect electrodes together. A <b>rebar stub</b> brought out of the footing to an accessible spot can be the connection point for a concrete-encased electrode ([[250.68(C)]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-90]]
+[[fig:250-91]]
+[[fig:250-92]]
+[[fig:250-93]]
+[[fig:250-94]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'bonding', title: 'Bonding at the service and over 250 V',
@@ -117,7 +156,17 @@
 <li><b>Expansion fittings</b> and telescoping sections in <b>metal</b> raceway must be bonded around with an equipment bonding jumper or other means, because the slip joint isn't a reliable ground path ([[250.98]]).</li>
 <li><b>Metal raceways and enclosures</b> for anything other than service conductors must be connected to the EGC. Short sections used only to protect or support cable are exempt ([[250.86]]).</li>
 <li><b>Isolated ground</b>: an equipment enclosure can be isolated from its raceway with a listed nonmetallic fitting at the enclosure, but the raceway still has to be grounded, and an insulated EGC is run inside to ground the equipment ([[250.96(B)]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-109]]
+[[fig:250-110]]
+[[fig:250-111]]
+[[fig:250-112]]
+[[fig:250-113]]
+[[fig:250-115]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'egc', title: 'Equipment grounding conductors (EGC)',
@@ -166,7 +215,17 @@
 <li>Metal boxes need a connection to the EGC used for <b>no other purpose</b>, sized from Table 250.122 for the largest OCPD in the box ([[250.148(C)]]).</li>
 <li>Receptacles in metal boxes need a bonding jumper to the box, except for surface-mounted boxes with direct metal-to-metal yoke contact (remove at least one of the insulating washers), or self-grounding receptacles ([[250.146]]).</li>
 <li><b>Isolated ground receptacles</b> have the ground terminal insulated from the yoke and are connected to an insulated EGC run with the circuit ([[250.146(D)]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:250-130]]
+[[fig:250-131]]
+[[fig:250-132]]
+[[fig:250-133]]
+[[fig:250-135]]
+[[fig:250-140]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

@@ -17,7 +17,16 @@
 <li>Luminaires aren't raceways unless listed for it, identified for through-wiring, or designed to connect end to end ([[410.64]]).</li>
 <li>Branch-circuit conductors within <b>3 in.</b> of a ballast, LED driver, power supply, or transformer need <b>90°C</b> insulation unless the luminaire is marked otherwise ([[410.68]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Fixture whips into troffers on a commercial job are usually MC or flex: that's 410.24(A) at work. Use 90°C wire (THHN) inside the fixture near the driver (410.68).</div>`
+<div class="job"><b>On the job</b>Fixture whips into troffers on a commercial job are usually MC or flex: that's 410.24(A) at work. Use 90°C wire (THHN) inside the fixture near the driver (410.68).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:410-6]]
+[[fig:410-7]]
+[[fig:410-8]]
+[[fig:410-9]]
+[[fig:410-10]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'ac', title: 'A/C and refrigeration (Article 440)',
@@ -31,7 +40,16 @@
 <li>Room A/C supply cord: max <b>10 ft</b> at 120 V, <b>6 ft</b> at 208 or 240 V ([[440.64]]).</li>
 <li>Single-phase cord-and-plug room A/C needs a factory-installed <b>LCDI, AFCI, or HDCI</b> in the plug or within 12 in. of it ([[440.65]]).</li>
 </ul>
-<div class="tip"><b>Nameplate words</b>MCA = minimum circuit ampacity (size the wire to it). MOCP or "max fuse/breaker" = the largest OCPD allowed. On the job, the nameplate numbers already include the 125% and 175% math.</div>`
+<div class="tip"><b>Nameplate words</b>MCA = minimum circuit ampacity (size the wire to it). MOCP or "max fuse/breaker" = the largest OCPD allowed. On the job, the nameplate numbers already include the 125% and 175% math.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:440-6]]
+[[fig:440-7]]
+[[fig:440-8]]
+[[fig:440-9]]
+[[fig:440-10]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'heat', title: 'Heating equipment (Articles 422 and 424)',
@@ -41,7 +59,16 @@
 <li>Fixed electric space-heating equipment keeps the required spacing from combustibles unless listed for direct contact ([[424.13]]).</li>
 <li>A <b>thermostat</b> can also be the disconnect if it has a marked <b>"off"</b> position, opens <b>all ungrounded conductors</b> when manually turned off, and can't turn itself back on automatically from off ([[424.20(A)]]).</li>
 <li>Ceiling paddle fans: supported independently of the box, or by a box or system listed and identified for fan support ([[422.18(A)]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:424-1]]
+[[fig:424-2]]
+[[fig:424-3]]
+[[fig:424-4]]
+[[fig:424-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'xfmr', title: 'Transformers (Article 450)',
@@ -54,7 +81,16 @@
 <li>Terminal wire-bending space follows [[312.9]] ([[450.14]]).</li>
 <li>Paralleled transformers switched as a unit need overcurrent protection per [[450.5(B)]] for 1000 V and less ([[450.9]]).</li>
 </ul>
-<div class="tip"><b>Overcurrent protection</b>For 1000 V and less, the primary/secondary OCPD percentages are in [[Table 450.5(B)]] (it was 450.3(B) in older codes).</div>`
+<div class="tip"><b>Overcurrent protection</b>For 1000 V and less, the primary/secondary OCPD percentages are in [[Table 450.5(B)]] (it was 450.3(B) in older codes).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:450-4]]
+[[fig:450-5]]
+[[fig:450-6]]
+[[fig:450-7]]
+[[fig:450-8]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

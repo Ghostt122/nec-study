@@ -31,7 +31,16 @@
 <li><b>Allowed</b>: inside luminaires and similar equipment where enclosed and protected and not bent or twisted in use, or to connect luminaires to the branch-circuit conductors (402.10).</li>
 <li><b>Not allowed</b> as branch-circuit conductors, except where the code permits elsewhere (402.12). Overcurrent protection is per 240.5 (402.14).</li>
 <li>A fixture wire used as the neutral is identified by one or more continuous <b>white stripes</b> on other than green insulation ([[402.8]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:400-1]]
+[[fig:400-2]]
+[[fig:400-3]]
+[[fig:400-4]]
+[[fig:400-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'switches', title: 'Switches (404 and 406)',
@@ -58,7 +67,18 @@
 <ul>
 <li><b>Height</b> ([[404.10(A)]]): these switches and circuit breakers used as switches must be operable from a readily accessible place, with the <b>center of the grip</b> of the handle in its highest position no more than <b>6 ft 7 in.</b> above the floor, grade, or working platform. The same 6 ft 7 in. limit applies to all circuit breakers and fused switches as overcurrent devices ([[240.24(A)]]), which is why a panel's top breaker can't be mounted higher.</li>
 <li>Exceptions: fused switches and breakers on <b>busway</b> may be at the busway level if there's a way to operate them from the floor; switches next to the motors or equipment they supply may be higher and reached by portable means (a ladder); hookstick-operated isolating switches may be higher.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:404-1]]
+[[fig:404-2]]
+[[fig:404-3]]
+[[fig:404-5]]
+[[fig:404-8]]
+[[fig:404-10]]
+[[fig:404-12]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'receptacles', title: 'Receptacles (406)',
@@ -84,7 +104,19 @@
 <ul>
 <li><b>Damp</b> (covered porch): enclosure weatherproof with the cover closed and no plug inserted. All 125 V and 250 V nonlocking receptacles must be listed <b>weather-resistant (WR)</b>.</li>
 <li><b>Wet</b>: 15 and 20 A receptacles need an enclosure that's weatherproof <b>whether or not a plug is inserted</b> (an "in-use" or "bubble" cover). The outlet box hood must be listed and identified as <b>extra-duty</b>.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:406-1]]
+[[fig:406-2]]
+[[fig:406-3]]
+[[fig:406-8]]
+[[fig:406-10]]
+[[fig:406-12]]
+[[fig:406-15]]
+[[fig:406-20]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'panels', title: 'Panelboards and switchboards (408)',
@@ -105,7 +137,16 @@
 <li>Switchboards and switchgear (not totally enclosed) need <b>3 ft</b> of space to a combustible ceiling, unless there's a noncombustible shield ([[408.18]]).</li>
 <li><b>Wire-bending space in panelboards</b> ([[408.55]]): top and bottom space is sized by [[Table 312.9(B)(2)]] for the largest conductor entering or leaving. Side space uses Table 312.9(A) for the largest conductor terminated there. Exceptions let the top <i>or</i> bottom use the smaller Table 312.9(A) spacing, for example a panel rated 225 A or less with no more than 42 OCPDs, or a space where no conductors are terminated (but not both top and bottom under that last exception).</li>
 </ul>
-<div class="job"><b>On the job</b>Typing up a neat panel schedule with specific descriptions ("Rm 204 receptacles, north wall") is part of the job, and inspectors do read them.</div>`
+<div class="job"><b>On the job</b>Typing up a neat panel schedule with specific descriptions ("Rm 204 receptacles, north wall") is part of the job, and inspectors do read them.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:408-1]]
+[[fig:408-2]]
+[[fig:408-3]]
+[[fig:408-4]]
+[[fig:408-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'lights', title: 'Luminaires (410)',
@@ -130,7 +171,16 @@
 <li><b>Fixture whips</b>: tap conductors from the luminaire to a junction box at least <b>1 ft</b> away, in raceway or AC or MC cable at least <b>18 in.</b> and no more than <b>6 ft</b> long ([[410.117(C)]]).</li>
 </ul>
 <h3>Disconnects for fluorescent and LED fixtures [[410.71]]</h3>
-<p>Indoors in other than dwellings, fluorescent and LED fixtures with double-ended lamps and ballasts or drivers that can be serviced in place need a disconnect, internal or external (the little in-line plug connector). Required when replacing a ballast or driver in existing fixtures too.</p>`
+<p>Indoors in other than dwellings, fluorescent and LED fixtures with double-ended lamps and ballasts or drivers that can be serviced in place need a disconnect, internal or external (the little in-line plug connector). Required when replacing a ballast or driver in existing fixtures too.</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:410-1]]
+[[fig:410-2]]
+[[fig:410-3]]
+[[fig:410-4]]
+[[fig:410-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'appliances', title: 'Appliances (422)',
@@ -151,7 +201,16 @@
 <li>Baseboard heaters, unit heaters, and duct heaters are a <b>continuous load</b>, including their motors ([[424.5]]), so circuits are sized at 125%.</li>
 <li>Branch circuits with two or more heater outlets are limited to <b>30 A</b>. In other than dwellings, fixed infrared heating can be on circuits up to <b>50 A</b> ([[424.4]]).</li>
 <li><b>Disconnect</b>: must open all ungrounded conductors to the heater, motor controllers, and supplementary OCPDs at once. It's rated at least <b>125%</b> of the motor and heater load and must be lockable open ([[424.19]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:422-1]]
+[[fig:422-2]]
+[[fig:422-3]]
+[[fig:422-4]]
+[[fig:422-5]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

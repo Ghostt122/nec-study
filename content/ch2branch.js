@@ -13,7 +13,16 @@
 <li><b>Two systems in one place</b> (like 208Y/120 and 480Y/277 in the same raceway or box): each system's neutral must be distinguishable, such as white for one and gray for the other, or white with a colored stripe ([[200.7(D)]]).</li>
 <li><b>White used as a hot</b>: in a cable assembly (like NM or MC), a white conductor can be used as a hot only if it's re-identified (tape or paint, not white, gray, or green) at every termination and wherever visible. In a switch loop, the re-identified white may be the <b>supply to the switch</b>, not the return to the light ([[200.8(C)]]).</li>
 <li><b>Polarity</b>: never connect the neutral so it reverses polarity ([[200.11]]). The neutral goes to the silver screw.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:200-1]]
+[[fig:200-2]]
+[[fig:200-3]]
+[[fig:200-4]]
+[[fig:200-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'mwbc', title: 'Multiwire branch circuits and identification',
@@ -29,7 +38,15 @@
 <div class="warn"><b>Why it matters</b>If the shared neutral is opened while the circuit is live (pulling a device, or a loose wire nut), the loads end up in series across 208 V or 240 V. Things burn up, and you can get shocked from the "neutral." Never break a shared neutral under load.</div>
 <h3>Identifying hots</h3>
 <p>If a building has more than one voltage system (common in commercial: 480Y/277 and 208Y/120), every hot must be identified by <b>phase and system</b> at every termination, connection, and splice, and the color scheme must be <b>posted at each panel</b> or documented ([[210.5(C)]]). The posting can't be handwritten. Feeders have the same rule in [[215.12(C)]].</p>
-<div class="job"><b>On the job</b>Typical scheme: 208Y/120 V = black/red/blue, white neutral. 480Y/277 V = brown/orange/yellow, gray neutral. Your job's spec or the panel label tells you which.</div>`
+<div class="job"><b>On the job</b>Typical scheme: 208Y/120 V = black/red/blue, white neutral. 480Y/277 V = brown/orange/yellow, gray neutral. Your job's spec or the panel label tells you which.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:210-9]]
+[[fig:210-10]]
+[[fig:210-11]]
+[[fig:210-12]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'gfci', title: 'GFCI protection (210.8)',
@@ -57,7 +74,19 @@
 <li>Lighting outlets in crawl spaces, 120 V or less ([[210.8(C)]]).</li>
 <li>The service receptacle for HVAC equipment ([[210.8(E)]], [[210.63]]).</li>
 <li>Dwelling outdoor outlets, not just receptacles (single-phase, 150 V or less to ground, 60 A or less) ([[210.8(F)]]). Lighting outlets are exempt (other than crawl spaces). For listed HVAC equipment, the 2026 book has an exception that <b>expired September 1, 2026</b>, and another that allows a listed <b>Class C SPGFCI</b> instead, with a warning label at the HVAC disconnect. <b>Texas amendment</b> (from the state adoption, 16 TAC §73.100, not printed in your book): Texas does not require GFCI for outdoor HVAC outlets at dwellings under this rule. Cities can add their own amendments, so check yours.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:210-21]]
+[[fig:210-22]]
+[[fig:210-23]]
+[[fig:210-24]]
+[[fig:210-25]]
+[[fig:210-26]]
+[[fig:210-28]]
+[[fig:210-30]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'afci', title: 'AFCI and surge protection',
@@ -70,7 +99,16 @@
 <li><b>Extending or modifying</b> a circuit in those areas: add AFCI protection (a breaker, or an outlet-type AFCI at the first outlet). There's no AFCI needed if the extension is 6 ft or less with no added outlets or devices ([[210.12(E)]]).</li>
 </ul>
 <h3>Surge protection</h3>
-<p>Feeders supplying dwelling units, dormitories, hotel guest rooms, nursing home sleeping rooms, and fire and police station sleeping quarters need a <b>Type 1 or Type 2 SPD</b> in or next to the distribution equipment that holds the branch-circuit breakers for those areas. The SPD must have a nominal discharge current rating (In) of at least <b>10 kA</b>, and replacing that equipment triggers the rule ([[215.18]]). Services to these occupancies have a similar rule ([[230.67]]).</p>`
+<p>Feeders supplying dwelling units, dormitories, hotel guest rooms, nursing home sleeping rooms, and fire and police station sleeping quarters need a <b>Type 1 or Type 2 SPD</b> in or next to the distribution equipment that holds the branch-circuit breakers for those areas. The SPD must have a nominal discharge current rating (In) of at least <b>10 kA</b>, and replacing that equipment triggers the rule ([[215.18]]). Services to these occupancies have a similar rule ([[230.67]]).</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:210-48]]
+[[fig:210-49]]
+[[fig:210-50]]
+[[fig:210-51]]
+[[fig:210-52]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'sizing', title: 'Sizing branch circuits: the 125% rule',
@@ -103,7 +141,19 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 <li><b>30 A</b>: fixed lighting with heavy-duty lampholders (not in dwellings) or utilization equipment in any occupancy. One cord-connected appliance: 80% max.</li>
 <li><b>40 or 50 A</b>: fastened-in-place cooking appliances in any occupancy. In other than dwellings, also fixed lighting with heavy-duty lampholders, infrared heaters, or other utilization equipment.</li>
 <li><b>Over 50 A</b>: nonlighting outlet loads only.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:210-1]]
+[[fig:210-2]]
+[[fig:210-3]]
+[[fig:210-4]]
+[[fig:210-32]]
+[[fig:210-33]]
+[[fig:210-34]]
+[[fig:210-35]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'dwelling', title: 'Required outlets in homes (210.11, 210.52, 210.70)',
@@ -128,7 +178,20 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 </ul>
 <h3>Lighting [[210.70(A)]]</h3>
 <p>Every habitable room, kitchen, laundry area, and bathroom needs a wall-switched lighting outlet (in rooms other than kitchens, laundries, and baths, a switched receptacle can substitute). Also hallways, stairways, garages, accessory buildings with power, and outdoor entrances with grade-level access (a garage vehicle door doesn't count). An interior stairway with <b>6 or more risers</b> needs a switch at each floor level and each landing with a stairway entry. In all occupancies, attics, underfloor spaces, utility rooms, and basements used for storage or with equipment needing service need a light with a point of control at each entry ([[210.70(C)]]).</p>
-<div class="tip"><b>Voltage limit in homes</b>In dwelling units and hotel guest rooms, luminaires and cord-and-plug loads of 1440 VA or less (or under ¼ hp) must be supplied at no more than <b>120 V</b> between conductors ([[210.6(A)]]).</div>`
+<div class="tip"><b>Voltage limit in homes</b>In dwelling units and hotel guest rooms, luminaires and cord-and-plug loads of 1440 VA or less (or under ¼ hp) must be supplied at no more than <b>120 V</b> between conductors ([[210.6(A)]]).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:210-60]]
+[[fig:210-61]]
+[[fig:210-64]]
+[[fig:210-66]]
+[[fig:210-67]]
+[[fig:210-68]]
+[[fig:210-70]]
+[[fig:210-80]]
+[[fig:210-82]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'commercial', title: 'Commercial outlet rules and feeders (215)',
@@ -148,7 +211,15 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 <li>A feeder neutral can't be smaller than the EGC required by 250.122 ([[215.4(B)]]). A feeder supplying branch circuits that need EGCs must include or provide an EGC ([[215.6]]).</li>
 <li>A listed GFCI on the feeder may be used instead of GFCI at each 210.8 receptacle ([[215.9]]).</li>
 </ul>
-<div class="test"><b>Voltage drop</b>The 3% feeder / 5% total (feeder plus branch circuit) voltage drop numbers are in an <b>informational note</b> to [[215.4(A)]] (and one to 210.19). They are recommendations for efficiency, not enforceable rules. Exam questions love this.</div>`
+<div class="test"><b>Voltage drop</b>The 3% feeder / 5% total (feeder plus branch circuit) voltage drop numbers are in an <b>informational note</b> to [[215.4(A)]] (and one to 210.19). They are recommendations for efficiency, not enforceable rules. Exam questions love this.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:215-1]]
+[[fig:215-2]]
+[[fig:215-3]]
+[[fig:215-4]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

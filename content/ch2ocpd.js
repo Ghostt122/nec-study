@@ -35,7 +35,17 @@
 <li><b>Transformer secondaries</b>: secondary conductors are <b>not</b> protected by the primary OCPD, except for a single-phase 2-wire secondary or a 3-phase delta-delta 3-wire secondary, and only if the primary OCPD meets 450.5 and doesn't exceed the secondary conductor ampacity × the secondary-to-primary voltage ratio ([[240.4(F)]]). A 480 V delta to 208Y/120 V transformer's secondary needs its own protection or a tap rule.</li>
 <li><b>Dwelling services and feeders</b> may be protected at the 310.12 ampacity values ([[240.4(H)]]).</li>
 <li>Flexible cords and fixture wire are protected per [[240.5]].</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:240-1]]
+[[fig:240-2]]
+[[fig:240-3]]
+[[fig:240-4]]
+[[fig:240-5]]
+[[fig:240-6]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'ratings', title: 'Standard ratings and how breakers work',
@@ -60,7 +70,15 @@
 <ul>
 <li>Plug fuses only on circuits not over <b>125 V</b> between conductors, or on a grounded-neutral system not over 150 V to ground. Fuses of 15 A and less have a <b>hexagonal</b> window or cap ([[240.50]]).</li>
 <li><b>Edison-base</b> plug fuses: 125 V and 30 A max, and only as <b>replacements</b> in existing installations with no sign of overfusing or tampering ([[240.51]]). <b>Type S</b> fuses come in non-interchangeable 0–15, 16–20, and 21–30 A classes ([[240.53]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:240-15]]
+[[fig:240-16]]
+[[fig:240-17]]
+[[fig:240-18]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'location', title: 'Where breakers and fuses can go (240.24)',
@@ -74,7 +92,16 @@
 <li>Enclosures for breakers and fuses are mounted <b>vertically</b>. A breaker panel can be horizontal only if the breakers still meet the up-is-on rule of 240.81 ([[240.33]]).</li>
 <li>In damp or wet locations, enclosures follow [[312.4]] ([[240.32]]): weatherproof, and surface-mounted with at least ¼ in. of air space from the wall ([[312.4(A)]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Breaker handles that move up and down must be "on" in the up position ([[240.81]]). Turn a standard panel on its side and half the breakers would be on in the down position, which is why you can't do that.</div>`
+<div class="job"><b>On the job</b>Breaker handles that move up and down must be "on" in the up position ([[240.81]]). Turn a standard panel on its side and half the breakers would be on in the down position, which is why you can't do that.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:240-25]]
+[[fig:240-26]]
+[[fig:240-27]]
+[[fig:240-28]]
+[[fig:240-30]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'taps', title: 'Feeder taps: the 10 ft and 25 ft rules (240.21)',
@@ -107,7 +134,16 @@
 <li><b>25 ft</b>: ampacity at least the primary-to-secondary voltage ratio × <b>1/3</b> of the primary OCPD, ending in a single breaker or set of fuses, protected from damage.</li>
 <li>Industrial 25 ft rule for switchgear/switchboards, and outside secondary conductors of unlimited length, also exist.</li>
 </ul>
-<p>You can't apply the next-size-up rule (240.4(B)) to feeder taps or transformer secondary conductors. Conductors supplied under these tap rules can't supply another conductor except through an OCPD meeting 240.4.</p>`
+<p>You can't apply the next-size-up rule (240.4(B)) to feeder taps or transformer secondary conductors. Conductors supplied under these tap rules can't supply another conductor except through an OCPD meeting 240.4.</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:240-10]]
+[[fig:240-11]]
+[[fig:240-12]]
+[[fig:240-13]]
+[[fig:240-14]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

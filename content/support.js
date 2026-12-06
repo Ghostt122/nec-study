@@ -49,7 +49,15 @@
 <tr><td>Over 500 through 750 kcmil</td><td>40 ft</td></tr>
 <tr><td>Over 750 kcmil</td><td>35 ft</td></tr>
 </table></div>
-<div class="warn"><b>Common inspection fail</b>Pipe or MC zip-tied to the sprinkler pipe, ductwork, or ceiling wires. Get your own support: all-thread, a beam clamp, or an independent wire.</div>`
+<div class="warn"><b>Common inspection fail</b>Pipe or MC zip-tied to the sprinkler pipe, ductwork, or ceiling wires. Get your own support: all-thread, a beam clamp, or an independent wire.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-50]]
+[[fig:300-51]]
+[[fig:300-52]]
+[[fig:300-53]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'emt', title: 'EMT, Rigid, and IMC',
@@ -79,7 +87,15 @@
 <li>Horizontal runs through openings in framing members at no more than <b>10 ft</b> count as supported, if fastened within 3 ft of terminations ([[344.30(B)]], [[342.30(B)]]).</li>
 <li>Exception for RMC/IMC/EMT: unbroken lengths (no coupling) can be <b>fished</b> in finished buildings where securing is impracticable.</li>
 </ul>
-<div class="tip"><b>EMT vs. rigid</b>Both are "3 and 10." Only rigid/IMC gets the longer table spacing and the 20 ft riser rule, because threaded joints are stronger. EMT never gets the table.</div>`
+<div class="tip"><b>EMT vs. rigid</b>Both are "3 and 10." Only rigid/IMC gets the longer table spacing and the 20 ft riser rule, because threaded joints are stronger. EMT never gets the table.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:358-5]]
+[[fig:358-6]]
+[[fig:358-7]]
+[[fig:358-8]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'pvc', title: 'PVC and ENT',
@@ -105,7 +121,16 @@
 <li>Fastened at intervals of <b>3 ft</b> or less, and within <b>3 ft</b> of each box or fitting where it terminates.</li>
 <li>Exceptions: up to 6 ft unsecured from a luminaire connection, or within an accessible ceiling from the last support to a luminaire or equipment, and fished in finished buildings.</li>
 </ul>
-<div class="job"><b>On the job</b>PVC underground: glue every joint, and protect where it comes out of the ground. Outdoors above ground: plan expansion fittings and use straps that let the pipe slide.</div>`
+<div class="job"><b>On the job</b>PVC underground: glue every joint, and protect where it comes out of the ground. Outdoors above ground: plan expansion fittings and use straps that let the pipe slide.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:352-1]]
+[[fig:352-2]]
+[[fig:352-3]]
+[[fig:352-5]]
+[[fig:352-6]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'flex', title: 'Flex (FMC), Sealtite (LFMC), and LFNC',
@@ -126,7 +151,16 @@
 </ul>
 <h3>LFNC (liquidtight nonmetallic) [[356.30]]</h3>
 <ul><li>Over 6 ft long: secured at least every <b>3 ft</b> and within <b>12 in.</b> on each side of every box or fitting. Up to 3 ft unsecured at terminals where flexibility is needed, and up to 6 ft to luminaires.</li></ul>
-<div class="job"><b>On the job</b>A <b>fixture whip</b> (pre-made flex or MC to a lay-in light) can be up to 6 ft and doesn't need to be strapped to the grid, which you can't do anyway. Over 6 ft, it needs support.</div>`
+<div class="job"><b>On the job</b>A <b>fixture whip</b> (pre-made flex or MC to a lay-in light) can be up to 6 ft and doesn't need to be strapped to the grid, which you can't do anyway. Over 6 ft, it needs support.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:348-1]]
+[[fig:348-2]]
+[[fig:348-3]]
+[[fig:350-1]]
+[[fig:350-2]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'cable', title: 'MC, AC, NM, and tray cable',
@@ -164,7 +198,17 @@
 <li><b>Cable tray</b>: supported at intervals per the <b>installation instructions</b>. Cables in other than horizontal runs are fastened to the tray's cross members ([[392.30]]).</li>
 <li>In industrial facilities with qualified maintenance, a cable tray system designed for the load may support raceways, cables, boxes, and conduit bodies. A raceway ending at the tray is fastened with a listed tray clamp or adapter ([[392.18]]).</li>
 </ul>
-<div class="test"><b>Easy mix-up</b>MC = 6 ft. AC and NM = 4½ ft. All three: 12 in. from boxes (for MC, only small cables).</div>`
+<div class="test"><b>Easy mix-up</b>MC = 6 ft. AC and NM = 4½ ft. All three: 12 in. from boxes (for MC, only small cables).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:320-1]]
+[[fig:320-2]]
+[[fig:330-1]]
+[[fig:330-2]]
+[[fig:334-1]]
+[[fig:334-2]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'boxes', title: 'Supporting boxes (314.23)',
@@ -181,7 +225,16 @@
 <li><b>Pendant boxes on conduit stems</b>: RMC or IMC stems. Stems longer than <b>18 in.</b> connect to the wiring system with listed swivel hangers ([[314.23(H)]]).</li>
 <li>Boxes embedded in concrete or masonry must be identified as suitably protected from corrosion and securely embedded ([[314.23(G)]]).</li>
 </ul>
-<div class="job"><b>On the job</b>A 4" square box hung in the middle of a pipe run with nothing holding the box is not OK. Support the box itself (a box hanger, strut, or rod) unless it meets 314.23(E) or (F).</div>`
+<div class="job"><b>On the job</b>A 4" square box hung in the middle of a pipe run with nothing holding the box is not OK. Support the box itself (a box hanger, strut, or rod) unless it meets 314.23(E) or (F).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:314-30]]
+[[fig:314-31]]
+[[fig:314-32]]
+[[fig:314-33]]
+[[fig:314-34]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'cheat', title: 'Cheat sheet: all the numbers',

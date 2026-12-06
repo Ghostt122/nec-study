@@ -16,7 +16,17 @@
 <li>A bushing made <b>entirely of plastic</b> can't be used to hold a fitting or raceway in place. You still need a locknut ([[300.6(G)]]).</li>
 <li><b>Structural joints</b>: where a raceway crosses an expansion joint in a building, parking garage, or bridge, use a listed expansion/deflection fitting or other approved means ([[300.6(H)]]).</li>
 </ul>
-<div class="job"><b>On the job</b>EMT, rigid, and IMC don't need nail plates. MC or NM in wood studs near the face gets a plate. Grommets go in metal-stud holes before NM is pulled. Pipe crossing a building expansion joint gets an expansion/deflection fitting.</div>`
+<div class="job"><b>On the job</b>EMT, rigid, and IMC don't need nail plates. MC or NM in wood studs near the face gets a plate. Grommets go in metal-stud holes before NM is pulled. Pipe crossing a building expansion joint gets an expansion/deflection fitting.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-10]]
+[[fig:300-11]]
+[[fig:300-12]]
+[[fig:300-13]]
+[[fig:300-14]]
+[[fig:300-15]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'underground', title: 'Underground (300.7)',
@@ -49,7 +59,16 @@
 <li>No rocks, paving chunks, or sharp stuff in the backfill ([[300.7(F)]]). Seal raceways where moisture could reach live parts, and seal spare raceways too ([[300.7(G)]]). Put a bushing on the end of a raceway that terminates underground where cables come out ([[300.7(H)]]).</li>
 <li>All conductors of a circuit, including the neutral and EGC, go in the same raceway or cable, or close together in the same trench ([[300.7(I)]]).</li>
 <li>Where the ground can settle or heave, arrange the run to prevent damage, for example S-loops or expansion fittings in risers ([[300.7(J)]]). Directional-bored raceways and cables must be approved for the purpose ([[300.7(K)]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-20]]
+[[fig:300-21]]
+[[fig:300-22]]
+[[fig:300-23]]
+[[fig:300-24]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'wet', title: 'Corrosion, wet locations, temperature',
@@ -64,7 +83,15 @@
 <li><b>Sunlight</b>: nonmetallic raceways, boxes, and fittings exposed to the sun must be listed or identified as sunlight resistant ([[300.8(C)]]).</li>
 <li><b>Nothing else in the pipe</b>: a raceway or cable tray with electrical conductors can't contain any pipe or tube for steam, water, air, gas, or drainage ([[300.10]]).</li>
 </ul>
-<div class="job"><b>On the job</b>Outdoor rooftop EMT: compression (raintight) fittings, wet-rated wire, and weep or drain at low points. Pipe coming out of a cooler gets a seal (duct seal or a sealing fitting).</div>`
+<div class="job"><b>On the job</b>Outdoor rooftop EMT: compression (raintight) fittings, wet-rated wire, and weep or drain at low points. Pipe coming out of a cooler gets a seal (duct seal or a sealing fitting).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-30]]
+[[fig:300-31]]
+[[fig:300-32]]
+[[fig:300-33]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'inraceway', title: 'Conductors in raceways and boxes',
@@ -81,7 +108,15 @@
 <li><b>Ducts and plenums</b>: no wiring at all in ducts that carry dust, loose stock, or flammable vapors, or in kitchen hood exhaust ducts ([[300.25(A)]]). In <b>other spaces used for air handling</b> (like the space above a ceiling used as a return-air plenum), the allowed methods include RMC, IMC, EMT, FMC, flexible metallic tubing, AC cable, and MC and MI cable without a nonmetallic outer jacket. Plastic cable ties there must be listed for low smoke and heat release ([[300.25(C)]]).</li>
 <li><b>Above lift-out ceiling tiles</b>: wiring must be arranged and secured so the panels can still be removed ([[300.26]]).</li>
 </ul>
-<div class="test"><b>Fill tip</b>On the exam, if all the wires are the same size and type, go straight to Annex C (Table C.1 for EMT, etc.). It's fast and allowed, and it gives the number of wires directly.</div>`
+<div class="test"><b>Fill tip</b>On the exam, if all the wires are the same size and type, go straight to Annex C (Table C.1 for EMT, etc.). It's fast and allowed, and it gives the number of wires directly.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-40]]
+[[fig:300-41]]
+[[fig:300-42]]
+[[fig:300-43]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'boxfill', title: 'Box fill (314.16)',
@@ -126,7 +161,17 @@
 <ul>
 <li>A conduit body with 6 AWG or smaller conductors must have a cross-section at least <b>twice</b> the largest conduit it attaches to, and can hold as many wires as Chapter 9 Table 1 allows for that conduit.</li>
 <li>Splices, taps, or devices are allowed in a conduit body <b>only</b> if it's marked by the maker with its volume. Then you do a box fill calculation. Short-radius conduit bodies (capped elbows, service-entrance elbows) can never have splices.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:314-10]]
+[[fig:314-11]]
+[[fig:314-12]]
+[[fig:314-13]]
+[[fig:314-14]]
+[[fig:314-15]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'boxinstall', title: 'Installing boxes (314)',
@@ -166,7 +211,17 @@
 <tr><td>500 kcmil</td><td>6 in.</td><td>14 in.</td></tr>
 </table></div>
 <p>Values in Table 312.9(B)(2) for 3/0 and larger carry lettered notes that allow less space for removable or lay-in one-wire lugs. Always read the table for two or more wires per terminal.</p>
-<div class="job"><b>On the job</b>Set your mud rings for the drywall thickness (½" or ⅝" rings) so devices end up flush. Boxes too deep get extension rings.</div>`
+<div class="job"><b>On the job</b>Set your mud rings for the drywall thickness (½" or ⅝" rings) so devices end up flush. Boxes too deep get extension rings.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:314-20]]
+[[fig:314-21]]
+[[fig:314-22]]
+[[fig:314-23]]
+[[fig:314-24]]
+[[fig:314-25]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'wire', title: 'Wire: types, colors, and ampacity basics',
@@ -212,7 +267,17 @@
 <ul>
 <li><b>What counts</b>: spare conductors count. The EGC and bonding conductors <b>never</b> count ([[310.15(F)]]). A neutral that carries only the unbalanced current doesn't count, but it <b>does</b> count on a 2-wire circuit, on a 3-wire circuit made of two hots and the neutral of a 4-wire wye (like 208Y/120), and on a 4-wire wye where most of the load is nonlinear ([[310.15(E)]]).</li>
 <li><b>Rooftops</b>: a raceway or cable in direct sun less than <b>¾ in.</b> above the roof gets <b>33°C (60°F)</b> added to the outdoor temperature before you look up the correction factor ([[310.15(B)]]). Keep rooftop pipe up on supports at least ¾ in. and the adder goes away.</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:310-1]]
+[[fig:310-2]]
+[[fig:310-3]]
+[[fig:310-4]]
+[[fig:310-5]]
+[[fig:310-10]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'methods', title: 'Raceway articles: uses and limits',
@@ -255,7 +320,16 @@
 <li>Single conductors in tray: industrial establishments with qualified maintenance only, <b>1/0 and larger</b>, listed and marked for tray. A single-conductor EGC in tray must be <b>4 AWG or larger</b> ([[392.10(B)]]).</li>
 <li>Where cables leave a tray for another tray, a raceway, or equipment, the gap can't exceed <b>6 ft</b>, and the cables are secured to the tray at the transition and protected from damage ([[392.30]]).</li>
 <li>Metal tray can be the EGC only where qualified people maintain it and the rules of 392.60 are met. Where tray sections are mechanically discontinuous, bond across the gap ([[392.60]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:300-1]]
+[[fig:300-2]]
+[[fig:300-3]]
+[[fig:300-4]]
+[[fig:300-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'pipe', title: 'Running pipe: bends, cuts, threads, fittings',
@@ -300,7 +374,17 @@
 <div class="job"><b>On the job</b>Count your bends before you start a run. If you're past 360°, set a pull box or conduit body. Ream every cut, tighten every set screw, and pull a green in anything plastic or flexible.</div>
 <h3>What it looks like</h3>
 [[photo:cut-jagged]]
-[[photo:reamer]]`
+[[photo:reamer]]
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:344-1]]
+[[fig:344-2]]
+[[fig:344-3]]
+[[fig:358-1]]
+[[fig:358-2]]
+[[fig:358-3]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

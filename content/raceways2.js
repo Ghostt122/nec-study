@@ -11,7 +11,16 @@
 <li>Sizes: <b>½ in. minimum, 2½ in. maximum</b> ([[362.20]]).</li>
 <li>Secure every <b>3 ft</b> and within <b>3 ft</b> of each box, cabinet, or fitting ([[362.30(A)]]).</li>
 </ul>
-<div class="job"><b>On the job</b>You'll see blue ENT in slabs and in block walls. It can't hold up a light, and it can't be buried in dirt.</div>`
+<div class="job"><b>On the job</b>You'll see blue ENT in slabs and in block walls. It can't hold up a light, and it can't be buried in dirt.</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:362-2]]
+[[fig:362-3]]
+[[fig:362-4]]
+[[fig:362-5]]
+[[fig:362-6]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'lfnc', title: 'Liquidtight flexible nonmetallic conduit, LFNC (Article 356)',
@@ -21,7 +30,15 @@
 <li>Not where subject to <b>physical damage</b>, above its listed temperature, or in hazardous locations unless allowed ([[356.12]]).</li>
 <li>Length: <b>not longer than 6 ft</b> except as allowed by 356.10(5) or where a longer length is approved as essential for flexibility ([[356.12]]).</li>
 <li>Sizes: <b>½ in. minimum</b> (⅜ in. only for motor leads or a listed 6 ft luminaire or equipment tap), <b>4 in. maximum</b> ([[356.20]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:356-1]]
+[[fig:356-2]]
+[[fig:356-3]]
+[[fig:356-4]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'gutter', title: 'Auxiliary gutters (Article 366)',
@@ -32,7 +49,15 @@
 <li>Adjustment factors apply only when there are <b>more than 30</b> current-carrying conductors at any cross section ([[366.23(A)]]).</li>
 <li>Splices and taps are allowed where reachable through removable covers, and conductors plus splices can't fill more than <b>75%</b> ([[366.56(A)]]).</li>
 </ul>
-<div class="tip"><b>Same numbers as wireways</b>Metal wireways also use 20% fill, more than 30 conductors before derating, and 75% at splices (see the Chapter 3 lessons).</div>`
+<div class="tip"><b>Same numbers as wireways</b>Metal wireways also use 20% fill, more than 30 conductors before derating, and 75% at splices (see the Chapter 3 lessons).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:376-1]]
+[[fig:376-2]]
+[[fig:376-3]]
+[[fig:376-4]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'surface', title: 'Surface metal raceway ("Wiremold," Article 386)',
@@ -42,7 +67,15 @@
 <li>Not allowed where subject to <b>severe physical damage</b>, at <b>300 V or more between conductors</b> unless the metal is at least 0.040 in. thick, where subject to corrosive vapors, in hoistways, or concealed except as allowed ([[386.12]]).</li>
 <li>Number of conductors: no more than the raceway is designed for ([[386.22]]).</li>
 <li>Support: per the <b>manufacturer's instructions</b> ([[386.30]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:386-1]]
+[[fig:386-2]]
+[[fig:386-3]]
+[[fig:386-4]]
+<!--HOLT_FIGS_END-->`
     }
   ],
   questions: [

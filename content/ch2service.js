@@ -23,7 +23,17 @@
 <li><b>Seal</b> service raceways where they enter the building, including spares ([[230.8]]).</li>
 <li>Must be <b>listed</b>: meter sockets (unless supplied by and under the exclusive control of the utility), meter-mounted transfer switches, power distribution blocks, pressure connectors, splice and tap devices, and permanently mounted absence-of-voltage testers. Other service equipment must be listed or field evaluated ([[230.2]]).</li>
 <li>Service equipment must be marked as suitable for use as service equipment ([[230.66]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:230-1]]
+[[fig:230-2]]
+[[fig:230-3]]
+[[fig:230-4]]
+[[fig:230-5]]
+[[fig:230-6]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'overhead', title: 'Overhead services: clearances and masts',
@@ -50,7 +60,19 @@
 <li>Conductors of different potential come out through separately bushed openings.</li>
 <li><b>Drip loops</b> on individual conductors: connections are made below the level of the service head so water can't run in.</li>
 </ul>
-<p>Service-entrance cable (SE) gets strapped within <b>12 in.</b> of the service head, gooseneck, or enclosure and every <b>30 in.</b> ([[230.51(A)]]). Service raceways exposed to weather must be listed for wet locations and arranged to drain ([[230.53]]).</p>`
+<p>Service-entrance cable (SE) gets strapped within <b>12 in.</b> of the service head, gooseneck, or enclosure and every <b>30 in.</b> ([[230.51(A)]]). Service raceways exposed to weather must be listed for wet locations and arranged to drain ([[230.53]]).</p>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:230-20]]
+[[fig:230-21]]
+[[fig:230-22]]
+[[fig:230-23]]
+[[fig:230-24]]
+[[fig:230-25]]
+[[fig:230-26]]
+[[fig:230-27]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'sizes', title: 'Service conductor sizes',
@@ -67,7 +89,15 @@
 <tr><td>Two 2-wire branch circuits</td><td>30 A</td></tr>
 <tr><td><b>One-family dwelling</b></td><td><b>100 A</b></td></tr>
 <tr><td>All others</td><td>60 A</td></tr>
-</table></div>`
+</table></div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:230-40]]
+[[fig:230-41]]
+[[fig:230-42]]
+[[fig:230-43]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'disconnect', title: 'Service disconnects',
@@ -91,7 +121,18 @@
 <li><b>GFPE</b>: required on each service disconnect rated <b>1000 A or more</b> on solidly grounded wye systems over 150 V to ground, not over 1000 V phase-to-phase (480Y/277 V) ([[230.95(A)]]). It's not required for continuous industrial processes where a nonorderly shutdown would add hazards.</li>
 <li>GFPE settings: maximum <b>1200 A</b>, and maximum time delay of <b>1 second</b> for ground-fault currents of 3000 A or more. The system must be <b>performance tested</b> when first installed, by primary current injection, with a written record for the AHJ ([[230.95]]).</li>
 <li><b>Surge protection</b>: services to dwellings, dorms, hotel guest rooms, nursing home sleeping rooms, and fire station sleeping quarters need a Type 1 or Type 2 SPD in or right next to the service equipment ([[230.67]]).</li>
-</ul>`
+</ul>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:230-45]]
+[[fig:230-46]]
+[[fig:230-47]]
+[[fig:230-48]]
+[[fig:230-50]]
+[[fig:230-52]]
+[[fig:230-55]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'outside', title: 'Feeders to other buildings (225)',
@@ -106,7 +147,16 @@
 <li>Overhead clearances for these conductors are in [[225.18]] and [[225.19]], and track the service clearances.</li>
 <li>Trees can't support overhead conductor spans ([[225.26]]). Raceways entering a building from outside must be sealed, including spare raceways ([[225.27]]).</li>
 </ul>
-<div class="job"><b>On the job</b>A feeder to a detached building needs an equipment grounding conductor run with it, so a 120/240 V feeder is four wires: two hots, neutral, and EGC. The neutral and ground stay separate at the second building, and that building gets its own grounding electrode system (not required if it's fed by only one branch circuit that includes an EGC). That's covered in the Grounding section ([[250.32]]).</div>`
+<div class="job"><b>On the job</b>A feeder to a detached building needs an equipment grounding conductor run with it, so a 120/240 V feeder is four wires: two hots, neutral, and EGC. The neutral and ground stay separate at the second building, and that building gets its own grounding electrode system (not required if it's fed by only one branch circuit that includes an EGC). That's covered in the Grounding section ([[250.32]]).</div>
+<!--HOLT_FIGS_START-->
+<h3>Illustrations (Mike Holt Vol. 1)</h3>
+<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:225-1]]
+[[fig:225-2]]
+[[fig:225-3]]
+[[fig:225-4]]
+[[fig:225-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'more', title: 'Service conductors and equipment: more rules',
