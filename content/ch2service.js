@@ -211,6 +211,12 @@
 [[fig:225-16]]
 [[fig:225-17]]
 [[fig:225-18]]
+[[fig:225-19]]
+[[fig:225-20]]
+[[fig:225-21]]
+[[fig:225-22]]
+[[fig:225-23]]
+[[fig:225-24]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>

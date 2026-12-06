@@ -130,6 +130,8 @@
 [[fig:320-14]]
 [[fig:320-15]]
 [[fig:320-16]]
+[[fig:320-17]]
+[[fig:320-18]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -197,6 +199,10 @@
 [[fig:334-18]]
 [[fig:334-19]]
 [[fig:334-20]]
+[[fig:334-21]]
+[[fig:334-22]]
+[[fig:334-23]]
+[[fig:334-24]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>

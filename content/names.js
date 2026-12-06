@@ -139,6 +139,11 @@ ${fig(D.nm, 'NM ("Romex")', 'Nonmetallic-sheathed. Art 334')}
 [[fig:320-11]]
 [[fig:320-12]]
 [[fig:320-13]]
+[[fig:320-14]]
+[[fig:320-15]]
+[[fig:320-16]]
+[[fig:320-17]]
+[[fig:320-18]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -146,6 +151,8 @@ ${fig(D.nm, 'NM ("Romex")', 'Nonmetallic-sheathed. Art 334')}
 [[page2026:p2026_4939]]
 [[page2026:p2026_4940]]
 [[page2026:p2026_4942]]
+[[page2026:p2026_4936]]
+[[page2026:p2026_4938]]
 <!--HOLT2026_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -210,6 +217,36 @@ ${fig(D.sweep, 'Elbow / sweep', 'Factory 90° bend')}
 [[fig:300-10]]
 [[fig:300-11]]
 [[fig:300-12]]
+[[fig:300-25]]
+[[fig:300-26]]
+[[fig:300-27]]
+[[fig:300-28]]
+[[fig:300-29]]
+[[fig:300-30]]
+[[fig:300-31]]
+[[fig:300-32]]
+[[fig:300-33]]
+[[fig:300-34]]
+[[fig:300-35]]
+[[fig:300-36]]
+[[fig:300-37]]
+[[fig:300-38]]
+[[fig:300-39]]
+[[fig:300-40]]
+[[fig:300-41]]
+[[fig:300-42]]
+[[fig:300-43]]
+[[fig:300-44]]
+[[fig:300-45]]
+[[fig:300-46]]
+[[fig:300-47]]
+[[fig:300-48]]
+[[fig:300-49]]
+[[fig:300-50]]
+[[fig:300-51]]
+[[fig:300-52]]
+[[fig:300-53]]
+[[fig:300-54]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -224,7 +261,11 @@ ${fig(D.sweep, 'Elbow / sweep', 'Factory 90° bend')}
 <li><b>Induced Alternating Currents</b> [[300.20]]: in Ferrous Metal Parts (A) Conductors Grouped Together. To minimize the induction heating of ferrous metal raceways and enclosures, and to maintain an effec­ tive ground-fault current path, all conductors of a circuit (including any neutral and equipment groun</li>
 <li><b>Note</b> [[300.21]]: 16 in.෼ 24 in. 16 in. Top View OKAY I I liioOi Top View • Copyright 2020, www.MikeHolt.com 3 examples (top view of wall) of outlet boxes installed on opposite sides of studs in a fire-rated assembly; a 24-in. minimum horizontal separation is required unless pr</li>
 <li><b>Note 1</b> [[300.22(C)]]: The sp r cavities above a suspend a raised floor used for environmental air are examples of t types of plenum spaces to which this section applies. Copyl'l9ht 2020, www.MikeHolt.com . - ,-------, -- c . r.:J,ci I ► Figure 300-92 Plenum Spaces for Environmental</li></ul>
-<!--MH_RULES_END-->`
+<!--MH_RULES_END-->
+<!--HOLT2026_START-->
+<h3>2026 Edition Reference</h3>
+[[page2026:p2026_4932]]
+<!--HOLT2026_END-->`
     },
     {
       id: 'boxes', title: 'Boxes and conduit bodies', html: `
@@ -273,6 +314,36 @@ ${fig(D.tee, 'T', 'Three openings')}
 [[fig:314-16]]
 [[fig:314-17]]
 [[fig:314-18]]
+[[fig:314-19]]
+[[fig:314-20]]
+[[fig:314-21]]
+[[fig:314-22]]
+[[fig:314-23]]
+[[fig:314-24]]
+[[fig:314-25]]
+[[fig:314-26]]
+[[fig:314-27]]
+[[fig:314-28]]
+[[fig:314-29]]
+[[fig:314-30]]
+[[fig:314-31]]
+[[fig:314-32]]
+[[fig:314-33]]
+[[fig:314-34]]
+[[fig:314-35]]
+[[fig:314-36]]
+[[fig:314-37]]
+[[fig:314-38]]
+[[fig:314-39]]
+[[fig:314-40]]
+[[fig:314-41]]
+[[fig:314-42]]
+[[fig:314-43]]
+[[fig:314-44]]
+[[fig:314-45]]
+[[fig:314-46]]
+[[fig:314-47]]
+[[fig:314-48]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -289,8 +360,7 @@ ${fig(D.tee, 'T', 'Three openings')}
 <!--MH_RULES_END-->`
     },
     {
-      id: 'supports', title: 'Supports and hardware',
-      html: `
+      id: 'supports', title: 'Supports and hardware', html: `
 <div class="fig">
 ${fig(D.onehole, 'One-hole strap', '"1-hole," pipe strap')}
 ${fig(D.twohole, 'Two-hole strap', 'Holds pipe on a flat surface')}
@@ -330,6 +400,36 @@ ${fig(D.anchor, 'Anchor', 'Tapcon, wedge anchor, drop-in')}
 [[fig:300-22]]
 [[fig:300-23]]
 [[fig:300-24]]
+[[fig:300-55]]
+[[fig:300-56]]
+[[fig:300-57]]
+[[fig:300-58]]
+[[fig:300-59]]
+[[fig:300-60]]
+[[fig:300-61]]
+[[fig:300-62]]
+[[fig:300-63]]
+[[fig:300-64]]
+[[fig:300-65]]
+[[fig:300-66]]
+[[fig:300-67]]
+[[fig:300-68]]
+[[fig:300-69]]
+[[fig:300-70]]
+[[fig:300-71]]
+[[fig:300-72]]
+[[fig:300-73]]
+[[fig:300-74]]
+[[fig:300-75]]
+[[fig:300-76]]
+[[fig:300-77]]
+[[fig:300-78]]
+[[fig:300-79]]
+[[fig:300-80]]
+[[fig:300-81]]
+[[fig:300-82]]
+[[fig:300-83]]
+[[fig:300-84]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -384,6 +484,36 @@ ${fig(D.ko, 'Knockout punch', 'Makes holes in boxes')}
 [[fig:110-10]]
 [[fig:110-11]]
 [[fig:110-12]]
+[[fig:110-13]]
+[[fig:110-14]]
+[[fig:110-15]]
+[[fig:110-16]]
+[[fig:110-17]]
+[[fig:110-18]]
+[[fig:110-19]]
+[[fig:110-20]]
+[[fig:110-21]]
+[[fig:110-22]]
+[[fig:110-23]]
+[[fig:110-24]]
+[[fig:110-25]]
+[[fig:110-26]]
+[[fig:110-27]]
+[[fig:110-28]]
+[[fig:110-29]]
+[[fig:110-30]]
+[[fig:110-31]]
+[[fig:110-32]]
+[[fig:110-33]]
+[[fig:110-34]]
+[[fig:110-35]]
+[[fig:110-36]]
+[[fig:110-37]]
+[[fig:110-38]]
+[[fig:110-39]]
+[[fig:110-40]]
+[[fig:110-41]]
+[[fig:110-42]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>

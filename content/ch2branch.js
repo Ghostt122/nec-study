@@ -33,6 +33,10 @@
 [[fig:200-15]]
 [[fig:200-16]]
 [[fig:200-17]]
+[[fig:200-18]]
+[[fig:200-19]]
+[[fig:200-20]]
+[[fig:200-21]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -75,6 +79,35 @@
 [[fig:210-18]]
 [[fig:210-19]]
 [[fig:210-20]]
+[[fig:210-95]]
+[[fig:210-96]]
+[[fig:210-97]]
+[[fig:210-98]]
+[[fig:210-99]]
+[[fig:210-100]]
+[[fig:210-101]]
+[[fig:210-102]]
+[[fig:210-103]]
+[[fig:210-104]]
+[[fig:210-105]]
+[[fig:210-106]]
+[[fig:210-107]]
+[[fig:210-108]]
+[[fig:210-109]]
+[[fig:210-110]]
+[[fig:210-111]]
+[[fig:210-112]]
+[[fig:210-113]]
+[[fig:210-114]]
+[[fig:210-115]]
+[[fig:210-116]]
+[[fig:210-117]]
+[[fig:210-118]]
+[[fig:210-119]]
+[[fig:210-120]]
+[[fig:210-121]]
+[[fig:210-122]]
+[[fig:210-123]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -314,6 +347,11 @@ Flip side: a 20 A circuit can carry only 20 ÷ 1.25 = <b>16 A</b> of continuous 
 [[fig:215-14]]
 [[fig:215-15]]
 [[fig:215-16]]
+[[fig:215-17]]
+[[fig:215-18]]
+[[fig:215-19]]
+[[fig:215-20]]
+[[fig:215-21]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>

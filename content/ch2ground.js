@@ -40,6 +40,36 @@
 [[fig:250-15]]
 [[fig:250-19]]
 [[fig:250-22]]
+[[fig:250-96]]
+[[fig:250-97]]
+[[fig:250-98]]
+[[fig:250-99]]
+[[fig:250-100]]
+[[fig:250-101]]
+[[fig:250-102]]
+[[fig:250-103]]
+[[fig:250-104]]
+[[fig:250-105]]
+[[fig:250-106]]
+[[fig:250-107]]
+[[fig:250-108]]
+[[fig:250-114]]
+[[fig:250-116]]
+[[fig:250-117]]
+[[fig:250-118]]
+[[fig:250-119]]
+[[fig:250-120]]
+[[fig:250-121]]
+[[fig:250-122]]
+[[fig:250-123]]
+[[fig:250-124]]
+[[fig:250-125]]
+[[fig:250-126]]
+[[fig:250-127]]
+[[fig:250-128]]
+[[fig:250-129]]
+[[fig:250-134]]
+[[fig:250-136]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -59,8 +89,7 @@
 <!--MH_RULES_END-->`
     },
     {
-      id: 'service', title: 'At the service: the one place neutral meets ground',
-      html: `
+      id: 'service', title: 'At the service: the one place neutral meets ground', html: `
 <ul>
 <li>A grounded service gets a GEC connected to the neutral at the service, anywhere from the load end of the service drop or lateral to the service disconnect's neutral terminal ([[250.24(A)]]).</li>
 <li>The neutral must be brought to every service disconnect, even if there are no neutral loads, because it's the fault return path to the utility ([[250.24(D)]]). It can't be smaller than [[Table 250.102(C)(1)]] requires.</li>
@@ -99,11 +128,40 @@
 [[fig:250-33]]
 [[fig:250-34]]
 [[fig:250-35]]
+[[fig:250-137]]
+[[fig:250-138]]
+[[fig:250-139]]
+[[fig:250-141]]
+[[fig:250-142]]
+[[fig:250-143]]
+[[fig:250-144]]
+[[fig:250-145]]
+[[fig:250-146]]
+[[fig:250-147]]
+[[fig:250-148]]
+[[fig:250-149]]
+[[fig:250-150]]
+[[fig:250-151]]
+[[fig:250-152]]
+[[fig:250-153]]
+[[fig:250-154]]
+[[fig:250-155]]
+[[fig:250-156]]
+[[fig:250-157]]
+[[fig:250-158]]
+[[fig:250-159]]
+[[fig:250-160]]
+[[fig:250-161]]
+[[fig:250-162]]
+[[fig:250-163]]
+[[fig:250-164]]
+[[fig:250-165]]
+[[fig:250-166]]
+[[fig:250-167]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'electrodes', title: 'Grounding electrodes',
-      html: `
+      id: 'electrodes', title: 'Grounding electrodes', html: `
 <p>Every electrode on this list that's <b>present</b> at a building must be bonded together into the <b>grounding electrode system</b> ([[250.50]]). If none exist, install one or more of the ones you can add.</p>
 <div class="tablewrap"><table>
 <tr><th>Electrode [[250.52(A)]]</th><th>Requirements</th></tr>
@@ -154,11 +212,40 @@
 [[fig:250-45]]
 [[fig:250-46]]
 [[fig:250-47]]
+[[fig:250-168]]
+[[fig:250-169]]
+[[fig:250-170]]
+[[fig:250-171]]
+[[fig:250-172]]
+[[fig:250-173]]
+[[fig:250-174]]
+[[fig:250-175]]
+[[fig:250-176]]
+[[fig:250-177]]
+[[fig:250-178]]
+[[fig:250-179]]
+[[fig:250-180]]
+[[fig:250-181]]
+[[fig:250-182]]
+[[fig:250-183]]
+[[fig:250-184]]
+[[fig:250-185]]
+[[fig:250-186]]
+[[fig:250-187]]
+[[fig:250-188]]
+[[fig:250-189]]
+[[fig:250-190]]
+[[fig:250-191]]
+[[fig:250-192]]
+[[fig:250-193]]
+[[fig:250-194]]
+[[fig:250-195]]
+[[fig:250-196]]
+[[fig:250-197]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'gec', title: 'Grounding electrode conductor (GEC)',
-      html: `
+      id: 'gec', title: 'Grounding electrode conductor (GEC)', html: `
 <h3>Sizing: [[Table 250.66]]</h3>
 <p>Based on the size of the largest service-entrance conductor (or equivalent area for parallel sets):</p>
 <div class="tablewrap"><table>
@@ -203,11 +290,40 @@
 [[fig:250-57]]
 [[fig:250-58]]
 [[fig:250-59]]
+[[fig:250-198]]
+[[fig:250-199]]
+[[fig:250-200]]
+[[fig:250-201]]
+[[fig:250-202]]
+[[fig:250-203]]
+[[fig:250-204]]
+[[fig:250-205]]
+[[fig:250-206]]
+[[fig:250-207]]
+[[fig:250-208]]
+[[fig:250-209]]
+[[fig:250-210]]
+[[fig:250-211]]
+[[fig:250-212]]
+[[fig:250-213]]
+[[fig:250-214]]
+[[fig:250-215]]
+[[fig:250-216]]
+[[fig:250-217]]
+[[fig:250-218]]
+[[fig:250-219]]
+[[fig:250-220]]
+[[fig:250-221]]
+[[fig:250-222]]
+[[fig:250-223]]
+[[fig:250-224]]
+[[fig:250-225]]
+[[fig:250-226]]
+[[fig:250-227]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'bonding', title: 'Bonding at the service and over 250 V',
-      html: `
+      id: 'bonding', title: 'Bonding at the service and over 250 V', html: `
 <ul>
 <li><b>What gets bonded at the service</b>: every raceway, cable tray, auxiliary gutter, and service cable armor that holds service conductors, and every enclosure on them, like meter bases and boxes ([[250.92(A)]]).</li>
 <li><b>At the service</b>, locknuts alone are <b>not</b> enough to bond service raceways. Use threaded entries made up wrenchtight, threadless fittings made up tight, bonding locknuts, or <b>bonding bushings with jumpers</b>. Concentric or eccentric knockouts that aren't fully removed, and reducing washers, need a bonding jumper ([[250.92(B)]]).</li>
@@ -241,11 +357,40 @@
 [[fig:250-69]]
 [[fig:250-70]]
 [[fig:250-76]]
+[[fig:250-228]]
+[[fig:250-229]]
+[[fig:250-230]]
+[[fig:250-231]]
+[[fig:250-232]]
+[[fig:250-233]]
+[[fig:250-234]]
+[[fig:250-235]]
+[[fig:250-236]]
+[[fig:250-237]]
+[[fig:250-238]]
+[[fig:250-239]]
+[[fig:250-240]]
+[[fig:250-241]]
+[[fig:250-242]]
+[[fig:250-243]]
+[[fig:250-244]]
+[[fig:250-245]]
+[[fig:250-246]]
+[[fig:250-247]]
+[[fig:250-248]]
+[[fig:250-249]]
+[[fig:250-250]]
+[[fig:250-251]]
+[[fig:250-252]]
+[[fig:250-253]]
+[[fig:250-254]]
+[[fig:250-255]]
+[[fig:250-256]]
+[[fig:250-257]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'egc', title: 'Equipment grounding conductors (EGC)',
-      html: `
+      id: 'egc', title: 'Equipment grounding conductors (EGC)', html: `
 <h3>What counts as an EGC [[250.118(A)]]</h3>
 <ul>
 <li>A copper, aluminum, or copper-clad aluminum wire (bare, covered, or insulated) or busbar</li>
@@ -312,6 +457,9 @@
 [[fig:250-88]]
 [[fig:250-89]]
 [[fig:250-95]]
+[[fig:250-258]]
+[[fig:250-259]]
+[[fig:250-260]]
 <!--HOLT_FIGS_END-->`
     }
   ],

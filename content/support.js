@@ -33,6 +33,9 @@
 [[fig:330-14]]
 [[fig:330-15]]
 [[fig:330-16]]
+[[fig:330-17]]
+[[fig:330-18]]
+[[fig:330-19]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -97,6 +100,36 @@
 [[fig:300-10]]
 [[fig:300-11]]
 [[fig:300-12]]
+[[fig:300-61]]
+[[fig:300-62]]
+[[fig:300-63]]
+[[fig:300-64]]
+[[fig:300-65]]
+[[fig:300-66]]
+[[fig:300-67]]
+[[fig:300-68]]
+[[fig:300-69]]
+[[fig:300-70]]
+[[fig:300-71]]
+[[fig:300-72]]
+[[fig:300-73]]
+[[fig:300-74]]
+[[fig:300-75]]
+[[fig:300-76]]
+[[fig:300-77]]
+[[fig:300-78]]
+[[fig:300-79]]
+[[fig:300-80]]
+[[fig:300-81]]
+[[fig:300-82]]
+[[fig:300-83]]
+[[fig:300-84]]
+[[fig:300-85]]
+[[fig:300-86]]
+[[fig:300-87]]
+[[fig:300-88]]
+[[fig:300-89]]
+[[fig:300-90]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -308,8 +341,7 @@
 <!--MH_RULES_END-->`
     },
     {
-      id: 'framing', title: 'Through framing & protection from damage (300.6)',
-      html: `
+      id: 'framing', title: 'Through framing & protection from damage (300.6)', html: `
 <p>Whenever you run through wood or steel, the code protects the <b>cable or raceway from screws and drywall nails</b>. These rules are in <b>300.6</b> in the 2026 NEC (they were 300.4 in older editions).</p>
 <h3>Through wood members ([[300.6(A)]])</h3>
 <ul>
@@ -362,6 +394,14 @@
 [[fig:300-30]]
 [[fig:300-31]]
 [[fig:300-32]]
+[[fig:300-91]]
+[[fig:300-92]]
+[[fig:300-93]]
+[[fig:300-94]]
+[[fig:300-95]]
+[[fig:300-96]]
+[[fig:300-97]]
+[[fig:300-98]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -542,6 +582,7 @@
 [[page2026:p2026_4939]]
 [[page2026:p2026_4940]]
 [[page2026:p2026_4941]]
+[[page2026:p2026_4958]]
 <!--HOLT2026_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -588,6 +629,36 @@
 [[fig:314-10]]
 [[fig:314-11]]
 [[fig:314-12]]
+[[fig:314-13]]
+[[fig:314-14]]
+[[fig:314-15]]
+[[fig:314-16]]
+[[fig:314-17]]
+[[fig:314-18]]
+[[fig:314-19]]
+[[fig:314-20]]
+[[fig:314-21]]
+[[fig:314-22]]
+[[fig:314-23]]
+[[fig:314-24]]
+[[fig:314-25]]
+[[fig:314-26]]
+[[fig:314-27]]
+[[fig:314-28]]
+[[fig:314-29]]
+[[fig:314-35]]
+[[fig:314-36]]
+[[fig:314-37]]
+[[fig:314-38]]
+[[fig:314-39]]
+[[fig:314-40]]
+[[fig:314-41]]
+[[fig:314-42]]
+[[fig:314-43]]
+[[fig:314-44]]
+[[fig:314-45]]
+[[fig:314-46]]
+[[fig:314-47]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>

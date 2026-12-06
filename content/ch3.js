@@ -37,6 +37,32 @@
 [[fig:300-26]]
 [[fig:300-27]]
 [[fig:300-28]]
+[[fig:300-73]]
+[[fig:300-74]]
+[[fig:300-75]]
+[[fig:300-76]]
+[[fig:300-77]]
+[[fig:300-78]]
+[[fig:300-79]]
+[[fig:300-80]]
+[[fig:300-81]]
+[[fig:300-82]]
+[[fig:300-83]]
+[[fig:300-84]]
+[[fig:300-85]]
+[[fig:300-86]]
+[[fig:300-87]]
+[[fig:300-88]]
+[[fig:300-89]]
+[[fig:300-90]]
+[[fig:300-91]]
+[[fig:300-92]]
+[[fig:300-93]]
+[[fig:300-94]]
+[[fig:300-95]]
+[[fig:300-96]]
+[[fig:300-97]]
+[[fig:300-98]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -243,6 +269,36 @@
 [[fig:314-16]]
 [[fig:314-17]]
 [[fig:314-18]]
+[[fig:314-37]]
+[[fig:314-38]]
+[[fig:314-39]]
+[[fig:314-40]]
+[[fig:314-41]]
+[[fig:314-42]]
+[[fig:314-43]]
+[[fig:314-44]]
+[[fig:314-45]]
+[[fig:314-46]]
+[[fig:314-47]]
+[[fig:314-48]]
+[[fig:314-49]]
+[[fig:314-50]]
+[[fig:314-51]]
+[[fig:314-52]]
+[[fig:314-53]]
+[[fig:314-54]]
+[[fig:314-55]]
+[[fig:314-56]]
+[[fig:314-57]]
+[[fig:314-58]]
+[[fig:314-59]]
+[[fig:314-60]]
+[[fig:314-61]]
+[[fig:314-62]]
+[[fig:314-63]]
+[[fig:314-64]]
+[[fig:314-65]]
+[[fig:314-66]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -261,8 +317,7 @@
 <!--MH_RULES_END-->`
     },
     {
-      id: 'boxinstall', title: 'Installing boxes (314)',
-      html: `
+      id: 'boxinstall', title: 'Installing boxes (314)', html: `
 <ul>
 <li><b>Flush boxes in noncombustible walls</b> (drywall, tile, concrete): the box or mud ring can be set back no more than <b>¼ in.</b> from the finished surface ([[314.20(A)]]).</li>
 <li><b>In combustible walls</b> (wood paneling): flush with the surface or sticking out, <b>never set back</b> ([[314.20(B)]]).</li>
@@ -320,6 +375,18 @@
 [[fig:314-34]]
 [[fig:314-35]]
 [[fig:314-36]]
+[[fig:314-67]]
+[[fig:314-68]]
+[[fig:314-69]]
+[[fig:314-70]]
+[[fig:314-71]]
+[[fig:314-72]]
+[[fig:314-73]]
+[[fig:314-74]]
+[[fig:314-75]]
+[[fig:314-76]]
+[[fig:314-77]]
+[[fig:314-78]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -392,6 +459,36 @@
 [[fig:310-16]]
 [[fig:310-17]]
 [[fig:310-18]]
+[[fig:310-19]]
+[[fig:310-20]]
+[[fig:310-21]]
+[[fig:310-22]]
+[[fig:310-23]]
+[[fig:310-24]]
+[[fig:310-25]]
+[[fig:310-26]]
+[[fig:310-27]]
+[[fig:310-28]]
+[[fig:310-29]]
+[[fig:310-30]]
+[[fig:310-31]]
+[[fig:310-32]]
+[[fig:310-33]]
+[[fig:310-34]]
+[[fig:310-35]]
+[[fig:310-36]]
+[[fig:310-37]]
+[[fig:310-38]]
+[[fig:310-39]]
+[[fig:310-40]]
+[[fig:310-41]]
+[[fig:310-42]]
+[[fig:310-43]]
+[[fig:310-44]]
+[[fig:310-45]]
+[[fig:310-46]]
+[[fig:310-47]]
+[[fig:310-48]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>
@@ -468,6 +565,11 @@
 [[fig:376-10]]
 [[fig:376-11]]
 [[fig:376-12]]
+[[fig:376-13]]
+[[fig:376-14]]
+[[fig:376-15]]
+[[fig:376-16]]
+[[fig:376-17]]
 <!--HOLT_FIGS_END-->
 <!--HOLT2026_START-->
 <h3>2026 Edition Reference</h3>

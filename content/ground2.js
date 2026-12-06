@@ -36,6 +36,36 @@
 [[fig:250-14]]
 [[fig:250-15]]
 [[fig:250-16]]
+[[fig:250-45]]
+[[fig:250-46]]
+[[fig:250-47]]
+[[fig:250-48]]
+[[fig:250-49]]
+[[fig:250-50]]
+[[fig:250-51]]
+[[fig:250-52]]
+[[fig:250-53]]
+[[fig:250-54]]
+[[fig:250-55]]
+[[fig:250-56]]
+[[fig:250-57]]
+[[fig:250-58]]
+[[fig:250-59]]
+[[fig:250-60]]
+[[fig:250-61]]
+[[fig:250-62]]
+[[fig:250-63]]
+[[fig:250-64]]
+[[fig:250-65]]
+[[fig:250-66]]
+[[fig:250-67]]
+[[fig:250-68]]
+[[fig:250-69]]
+[[fig:250-70]]
+[[fig:250-71]]
+[[fig:250-72]]
+[[fig:250-73]]
+[[fig:250-74]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
@@ -73,8 +103,7 @@
 <!--MH_RULES_END-->`
     },
     {
-      id: 'service', title: 'The neutral and the bond at the service (250.24)',
-      html: `
+      id: 'service', title: 'The neutral and the bond at the service (250.24)', html: `
 <ul>
 <li>The <b>grounding electrode conductor</b> connects to the grounded service conductor at <b>any accessible point</b> from the load end of the service drop or lateral to the neutral terminal or bus at the service disconnect ([[250.24(A)]](1)).</li>
 <li>Transformer <b>outside</b> the building: at least one <b>more</b> grounding connection from the neutral to an electrode, at the transformer or elsewhere outside ([[250.24(A)]](2)).</li>
@@ -105,11 +134,40 @@
 [[fig:250-26]]
 [[fig:250-27]]
 [[fig:250-28]]
+[[fig:250-75]]
+[[fig:250-76]]
+[[fig:250-77]]
+[[fig:250-78]]
+[[fig:250-79]]
+[[fig:250-80]]
+[[fig:250-81]]
+[[fig:250-82]]
+[[fig:250-83]]
+[[fig:250-84]]
+[[fig:250-85]]
+[[fig:250-86]]
+[[fig:250-87]]
+[[fig:250-88]]
+[[fig:250-89]]
+[[fig:250-90]]
+[[fig:250-91]]
+[[fig:250-92]]
+[[fig:250-93]]
+[[fig:250-94]]
+[[fig:250-95]]
+[[fig:250-96]]
+[[fig:250-97]]
+[[fig:250-98]]
+[[fig:250-99]]
+[[fig:250-100]]
+[[fig:250-101]]
+[[fig:250-102]]
+[[fig:250-103]]
+[[fig:250-104]]
 <!--HOLT_FIGS_END-->`
     },
     {
-      id: 'equipment', title: 'What equipment must be grounded',
-      html: `
+      id: 'equipment', title: 'What equipment must be grounded', html: `
 <h3>Fixed equipment [[250.110]]</h3>
 <p>Exposed metal parts of fixed equipment likely to become energized must be connected to an EGC if any of these apply:</p>
 <ul>
@@ -143,6 +201,36 @@
 [[fig:250-42]]
 [[fig:250-43]]
 [[fig:250-44]]
+[[fig:250-105]]
+[[fig:250-106]]
+[[fig:250-107]]
+[[fig:250-108]]
+[[fig:250-109]]
+[[fig:250-110]]
+[[fig:250-111]]
+[[fig:250-112]]
+[[fig:250-113]]
+[[fig:250-114]]
+[[fig:250-115]]
+[[fig:250-116]]
+[[fig:250-117]]
+[[fig:250-118]]
+[[fig:250-119]]
+[[fig:250-120]]
+[[fig:250-121]]
+[[fig:250-122]]
+[[fig:250-123]]
+[[fig:250-124]]
+[[fig:250-125]]
+[[fig:250-126]]
+[[fig:250-127]]
+[[fig:250-128]]
+[[fig:250-129]]
+[[fig:250-130]]
+[[fig:250-131]]
+[[fig:250-132]]
+[[fig:250-133]]
+[[fig:250-134]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -173,6 +261,32 @@
 [[fig:406-10]]
 [[fig:406-11]]
 [[fig:406-12]]
+[[fig:406-13]]
+[[fig:406-14]]
+[[fig:406-15]]
+[[fig:406-16]]
+[[fig:406-17]]
+[[fig:406-18]]
+[[fig:406-19]]
+[[fig:406-20]]
+[[fig:406-21]]
+[[fig:406-22]]
+[[fig:406-23]]
+[[fig:406-24]]
+[[fig:406-25]]
+[[fig:406-26]]
+[[fig:406-27]]
+[[fig:406-28]]
+[[fig:406-29]]
+[[fig:406-30]]
+[[fig:406-31]]
+[[fig:406-32]]
+[[fig:406-33]]
+[[fig:406-34]]
+[[fig:406-35]]
+[[fig:406-36]]
+[[fig:406-37]]
+[[fig:406-38]]
 <!--HOLT_FIGS_END-->
 <!--MH_RULES_START-->
 <h3>More rules from Mike Holt Vol. 1 (2026-verified)</h3>
