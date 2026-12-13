@@ -279,6 +279,7 @@ views.l = ([mid, lid]) => {
 
 /* Flashcard mode — four phases: pretest, teach, match, quiz. Pretest skips cards you already know.
    Each one can be jumped to from the overview. */
+let flashRun = null; // one test run at a time: {key, ids, right, missed}
 views.flash = ([mid, lid, phase, idxStr]) => {
   const m = modById(mid); if (!m) return views.learn();
   // Module-scoped URLs use "-" as the lid placeholder.
@@ -306,14 +307,15 @@ views.flash = ([mid, lid, phase, idxStr]) => {
     const studyLabel = studyDeck.length ? `${studyDeck.length} to study` : 'all known';
     app.innerHTML = `${header}<h1>🃏 Flashcards</h1>
       <p>${pool.length} question${pool.length === 1 ? '' : 's'} in this ${l ? 'lesson' : 'section'}.
-        ${knownCount ? `<b>${knownCount} marked known</b> from pretest, <b>${studyLabel}</b>.` : ''}
+        ${knownCount ? `<b>${knownCount} known</b>, <b>${studyLabel}</b>.` : ''}
       </p>
-      <a class="btn primary" href="${base}/pretest/0"><b>0.</b> Pretest — quick quiz first, skip what you already know</a>
-      <a class="btn primary" href="${base}/teach/0"><b>1.</b> Teach — see every question with its answer and code section${knownCount ? ` <span class="dim small">(${studyDeck.length} cards)</span>` : ''}</a>
-      <a class="btn primary" href="${base}/match/0"><b>2.</b> Match — tap each question to its code section</a>
-      <a class="btn primary" href="${base}/quiz/0"><b>3.</b> Quiz — multiple choice with a score</a>
-      ${knownCount ? `<button class="btn" id="resetKnown">Reset "known" and re-pretest everything</button>` : ''}
-      <p class="dim small">Start with Pretest: cards you get right get skipped so you study only what you don't know yet. ("Pretesting effect" — Agarwal et al.)</p>`;
+      <a class="btn primary" href="${base}/pretest/0"><b>1.</b> Pretest — see what you already know</a>
+      <a class="btn primary" href="${base}/teach/0"><b>2.</b> Relearn what I missed${knownCount ? ` <span class="dim small">(${studyDeck.length})</span>` : ''}</a>
+      <a class="btn primary" href="${base}/retest/0"><b>3.</b> Retest what I missed</a>
+      <a class="btn primary" href="${base}/all/0"><b>4.</b> Test on all ${pool.length} questions</a>
+      <a class="btn" href="${base}/match/0">🧩 Match game (optional)</a>
+      ${knownCount ? `<button class="btn" id="resetKnown">Reset and start over</button>` : ''}
+      <p class="dim small">Pretest → relearn the ones you missed → retest them → test on everything.</p>`;
     const rk = $('#resetKnown');
     if (rk) rk.onclick = () => {
       for (const q of pool) delete prog.known[q.id];
@@ -328,10 +330,10 @@ views.flash = ([mid, lid, phase, idxStr]) => {
   const idx = Math.max(0, Math.min(deck.length - 1, +idxStr || 0));
   const progBar = `<div class="bar"><i style="width:${Math.round((idx + 1) / deck.length * 100)}%"></i></div>`;
   const nextPhaseBtn = () => {
-    const nxt = phase === 'pretest' ? 'teach' : phase === 'teach' ? 'match' : phase === 'match' ? 'quiz' : null;
-    const label = { teach: '1. Teach', match: '2. Match', quiz: '3. Quiz' }[nxt];
+    const nxt = phase === 'pretest' ? 'teach' : (phase === 'teach' || phase === 'match') ? 'retest' : null;
+    const label = { teach: 'Relearn what I missed', retest: 'Retest what I missed' }[nxt];
     return nxt
-      ? `<a class="btn primary" href="${base}/${nxt}/0">Done — on to ${label} →</a>`
+      ? `<a class="btn primary" href="${base}/${nxt}/0">${label} →</a>`
       : `<a class="btn primary" href="${base}">Back to Flashcards</a><a class="btn" href="${back}">Back to ${l ? 'lesson' : 'section'}</a>`;
   };
 
@@ -342,7 +344,7 @@ views.flash = ([mid, lid, phase, idxStr]) => {
     const opts = shuffle(q.c);
     const sec = q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : '';
     const alreadyKnown = isKnown(q);
-    app.innerHTML = `${header}<h1>0. Pretest</h1>${progBar}
+    app.innerHTML = `${header}<h1>1. Pretest</h1>${progBar}
       <div class="dim small" style="margin:6px 0">Card ${idx + 1} of ${deck.length} · right the first time → skipped in study${alreadyKnown ? ' · <b>already marked known</b>' : ''}</div>
       <div class="q">${esc(q.q)}</div>
       ${opts.map(o => `<button class="btn choice" data-o="${esc(o)}">${esc(o)}</button>`).join('')}
@@ -362,7 +364,9 @@ views.flash = ([mid, lid, phase, idxStr]) => {
             const stillStudy = pool.filter(qq => !prog.known[qq.id]).length;
             const summary = `<div class="why"><b>Pretest done.</b>
               <p class="small">${pool.length - stillStudy} marked known, <b>${stillStudy} to study</b>.</p></div>`;
-            return `${summary}${nextPhaseBtn()}<a class="btn" href="${base}">← Overview</a>`;
+            return stillStudy
+              ? `${summary}${nextPhaseBtn()}<a class="btn" href="${base}">← Overview</a>`
+              : `${summary}<a class="btn primary" href="${base}/all/0">You knew them all — test on all ${pool.length} again</a><a class="btn" href="${base}">← Overview</a>`;
           })()
         : `<a class="btn primary" href="${base}/pretest/${idx + 1}">Next →</a>`;
       $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Known — will skip' : '✗ Keep studying this one'}</b>
@@ -377,8 +381,8 @@ views.flash = ([mid, lid, phase, idxStr]) => {
     // Full-answer card. Shows question, correct answer up front, why, and the section button.
     const q = deck[idx];
     const sec = q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : '';
-    app.innerHTML = `${header}<h1>1. Teach</h1>${progBar}
-      <div class="dim small" style="margin:6px 0">Card ${idx + 1} of ${deck.length} — all answers shown</div>
+    app.innerHTML = `${header}<h1>2. Relearn</h1>${progBar}
+      <div class="dim small" style="margin:6px 0">Card ${idx + 1} of ${deck.length} — the ones you missed, answers shown</div>
       <div class="card flash" id="fc">
         <div class="q">${esc(q.q)}</div>
         <div class="why"><b style="color:var(--good)">${esc(q.c[0])}</b>
@@ -423,7 +427,7 @@ views.flash = ([mid, lid, phase, idxStr]) => {
         return `<button class="match-right ${cls}" data-side="R" data-j="${j}" ${used ? 'disabled' : ''}>
           <span class="match-code">${esc(r.text)}</span></button>`;
       }).join('');
-      app.innerHTML = `${header}<h1>2. Match</h1>${progBar}
+      app.innerHTML = `${header}<h1>🧩 Match</h1>${progBar}
         <div class="dim small" style="margin:6px 0">Round ${idx + 1} of ${totalGroups} · tap a question, then tap its code section</div>
         <div class="match-grid">
           <div class="match-col">${leftHtml}</div>
@@ -464,25 +468,56 @@ views.flash = ([mid, lid, phase, idxStr]) => {
     return;
   }
 
-  if (phase === 'quiz') {
-    // Standard multi-choice, grading each answer into spaced repetition.
-    const q = deck[idx];
+  if (phase === 'retest' || phase === 'quiz' || phase === 'all') {
+    // Scored test. retest = the cards you missed; all = every card in this lesson/section.
+    // The card list is frozen at the start so marking cards known mid-test doesn't reshuffle it.
+    const mode = phase === 'all' ? 'all' : 'retest';
+    const key = base + '|' + mode;
+    if (!flashRun || flashRun.key !== key || (idxStr === '0' && !flashRun.fresh)) {
+      const src = mode === 'all' ? pool : (studyDeck.length ? studyDeck : pool);
+      flashRun = { key, ids: shuffle(src).map(q => q.id), right: 0, missed: [], fresh: true };
+    }
+    const run = flashRun, byId = id => pool.find(q => q.id === id);
+    const title = mode === 'all' ? `4. Test on all ${run.ids.length}` : '3. Retest what I missed';
+    if (idxStr === 'end') {
+      const total = run.ids.length, pct = total ? Math.round(run.right / total * 100) : 0, nm = run.missed.length;
+      const allBtn = `<a class="btn ${nm ? '' : 'primary'}" href="${base}/all/0">📝 Test on all ${pool.length} questions</a>`;
+      app.innerHTML = `${header}<h1>${mode === 'all' ? 'Full test' : 'Retest'} done</h1>
+        <div class="why"><b style="font-size:1.4em">${run.right}/${total} · ${pct}%</b>
+          <p class="small">${nm ? `${nm} missed — ${nm === 1 ? "it's" : "they're"} back in your relearn pile.` : 'Every one right. 👏'}</p></div>
+        ${nm ? `<a class="btn primary" href="${base}/teach/0">🔁 Relearn the ${nm} I missed</a>
+                <a class="btn" href="${base}/retest/0">Retest the ${nm} I missed</a>` : ''}
+        ${allBtn}
+        <a class="btn" href="${base}">← Overview</a>
+        ${nm ? `<h2>Missed</h2>${run.missed.map(id => byId(id)).filter(Boolean).map(q => `<div class="why small"><div>${esc(q.q)}</div><b style="color:var(--good)">${esc(q.c[0])}</b>${q.r ? ` <button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : ''}</div>`).join('')}` : ''}`;
+      return;
+    }
+    const i = Math.max(0, Math.min(run.ids.length - 1, +idxStr || 0));
+    const q = byId(run.ids[i]);
+    if (!q) { flashRun = null; location.hash = base.slice(1); return; }
+    run.fresh = false;
     const opts = shuffle(q.c);
     const sec = q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : '';
-    app.innerHTML = `${header}<h1>3. Quiz</h1>${progBar}
-      <div class="dim small" style="margin:6px 0">Question ${idx + 1} of ${deck.length}</div>
+    app.innerHTML = `${header}<h1>${title}</h1>
+      <div class="bar"><i style="width:${Math.round((i + 1) / run.ids.length * 100)}%"></i></div>
+      <div class="dim small" style="margin:6px 0">Question ${i + 1} of ${run.ids.length} · ${run.right} right so far</div>
       <div class="q">${esc(q.q)}</div>
       ${opts.map(o => `<button class="btn choice" data-o="${esc(o)}">${esc(o)}</button>`).join('')}
       <div id="fb"></div>`;
+    let answered = false;
     app.querySelectorAll('.choice').forEach(btn => btn.onclick = () => {
-      if (app.querySelector('.choice.right')) return;
+      if (answered) return;
+      answered = true;
       const ok = btn.dataset.o === q.c[0];
       grade(q, ok);
+      if (ok) { run.right++; prog.known[q.id] = Date.now(); }
+      else { run.missed.push(q.id); delete prog.known[q.id]; }
+      save();
       app.querySelectorAll('.choice').forEach(x => x.classList.add(x.dataset.o === q.c[0] ? 'right' : x === btn ? 'wrong' : 'x'));
-      const nxt = idx + 1 < deck.length
-        ? `<a class="btn primary" href="${base}/quiz/${idx + 1}">Next →</a>`
-        : nextPhaseBtn();
-      $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Right' : '✗ Not quite'}</b><p class="small">${refs(esc(q.w || ''))}</p>${sec ? `<div class="small">Code: ${sec}</div>` : ''}</div>${nxt}`;
+      const nxt = i + 1 < run.ids.length
+        ? `<a class="btn primary" href="${base}/${phase}/${i + 1}">Next →</a>`
+        : `<a class="btn primary" href="${base}/${phase}/end">See my score →</a>`;
+      $('#fb').innerHTML = `<div class="why"><b>${ok ? '✓ Right' : '✗ Not quite'}</b><p class="small">Correct: <b>${esc(q.c[0])}</b>. ${refs(esc(q.w || ''))}</p>${sec ? `<div class="small">Code: ${sec}</div>` : ''}</div>${nxt}`;
       $('#fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
     return;
