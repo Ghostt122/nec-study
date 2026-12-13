@@ -241,17 +241,22 @@ views.learn = () => {
 views.m = ([mid]) => {
   const m = modById(mid); if (!m) return views.learn();
   const s = moduleStats(m);
-  // One section page. Lessons listed. ONE primary action (Study), ONE secondary (Quiz).
-  // Flashcards/Pretest live INSIDE each lesson — no need to surface them here too.
+  // One section page. Lessons listed. Study, then section flashcards + re-study, then Quiz.
+  const sq = QUESTIONS.filter(q => q.m === m.id && q.t !== 'find');
+  const sDue = sq.filter(q => prog.q[q.id] && (prog.q[q.id].due <= Date.now() || prog.q[q.id].b === 0)).length;
   app.innerHTML = `<a href="#/learn" class="dim">← Learn</a>
     <h1>${m.icon} ${esc(m.title)}</h1>
-    <p class="dim">${esc(m.blurb)}</p>
-    <div class="dim small" style="margin-bottom:8px">${s.done}/${s.total} lessons done</div>
+    <div class="dim small" style="margin-bottom:8px">${s.done}/${s.total} lessons done · ${sq.length} cards</div>
+    <div class="grid2">
+      <a class="btn primary" href="#/flash/${m.id}/-">🃏 Flashcards</a>
+      <a class="btn primary" href="#/cards/section/${m.id}">🔁 Re-study${sDue ? ` (${sDue})` : ''}</a>
+      <a class="btn" href="#/study/${m.id}">🎯 Study</a>
+      <a class="btn" href="#/quiz/module/${m.id}">📝 Quiz</a>
+    </div>
+    <h2>Lessons</h2>
     <div class="list">${m.lessons.map((l, i) => `
       <a class="item" href="#/l/${m.id}/${l.id}"><div class="ico">${prog.done[m.id + '/' + l.id] ? '<span class="check">✓</span>' : i + 1}</div>
-      <div class="grow"><div class="t">${esc(l.title)}</div><div class="s">${lessonQs(m.id, l.id).length} questions</div></div></a>`).join('')}</div>
-    <a class="btn primary" href="#/study/${m.id}">🎯 Study this section</a>
-    <a class="btn" href="#/quiz/module/${m.id}">Quiz the whole section</a>`;
+      <div class="grow"><div class="t">${esc(l.title)}</div><div class="s">${lessonQs(m.id, l.id).length} questions</div></div></a>`).join('')}</div>`;
 };
 
 views.l = ([mid, lid]) => {
@@ -327,7 +332,7 @@ views.flash = ([mid, lid, phase, idxStr]) => {
     const label = { teach: '1. Teach', match: '2. Match', quiz: '3. Quiz' }[nxt];
     return nxt
       ? `<a class="btn primary" href="${base}/${nxt}/0">Done — on to ${label} →</a>`
-      : `<a class="btn primary" href="${base}">Back to Flashcards</a><a class="btn" href="${back}">Back to lesson</a>`;
+      : `<a class="btn primary" href="${base}">Back to Flashcards</a><a class="btn" href="${back}">Back to ${l ? 'lesson' : 'section'}</a>`;
   };
 
   if (phase === 'pretest') {
@@ -494,6 +499,7 @@ views.practice = () => {
 
     <h2>Quick — 5 to 10 min</h2>
     <a class="btn primary" href="#/cards/review">Review due flashcards (${due})</a>
+    <a class="btn" href="#/learn">🃏 Flashcards by section</a>
     <a class="btn" href="#/quiz/mixed">10 mixed questions</a>
     <a class="btn" href="#/quiz/missed">Redo ones I've missed</a>
 
@@ -511,19 +517,37 @@ views.practice = () => {
 };
 
 /* flashcards: self-graded, feeds spaced repetition */
-views.cards = () => {
-  let list = shuffle(dueQs()).slice(0, 10);
-  if (list.length < 10) list = list.concat(shuffle(newQs()).slice(0, 10 - list.length));
-  if (!list.length) list = shuffle(QUESTIONS).slice(0, 10);
+views.cards = ([kind, mid]) => {
+  // "#/cards/section/<mid>" = re-study one section: missed + due cards first, then ones not seen yet, then the rest.
+  const m = kind === 'section' ? modById(mid) : null;
+  let list;
+  if (m) {
+    const sq = QUESTIONS.filter(q => q.m === m.id && q.t !== 'find');
+    const missed = sq.filter(q => prog.q[q.id] && prog.q[q.id].b === 0);
+    const due = sq.filter(q => prog.q[q.id] && prog.q[q.id].b > 0 && prog.q[q.id].due <= Date.now());
+    const unseen = sq.filter(q => !prog.q[q.id]);
+    const rest = sq.filter(q => prog.q[q.id] && prog.q[q.id].b > 0 && prog.q[q.id].due > Date.now());
+    list = [...shuffle(missed), ...shuffle(due), ...shuffle(unseen), ...shuffle(rest)].slice(0, 10);
+  } else {
+    list = shuffle(dueQs()).slice(0, 10);
+    if (list.length < 10) list = list.concat(shuffle(newQs()).slice(0, 10 - list.length));
+    if (!list.length) list = shuffle(QUESTIONS).slice(0, 10);
+  }
+  const backHref = m ? `#/m/${m.id}` : '#/practice', backLabel = m ? esc(m.title) : 'Practice';
+  const againHref = m ? `#/cards/section/${m.id}` : '#/cards/review';
+  if (!list.length) {
+    app.innerHTML = `<a href="${backHref}" class="dim">← ${backLabel}</a><h1>Re-study</h1><p>No flashcards in this section yet.</p>`;
+    return;
+  }
   let i = 0, got = 0;
   const show = (flip) => {
     if (i >= list.length) {
       app.innerHTML = `<h1>Done ✓</h1><p>${got}/${list.length} known. Missed cards come back sooner; known ones space out.</p>
-        <a class="btn primary" href="#/cards/review" onclick="setTimeout(route)">Another 10</a><a class="btn" href="#/">Home</a>`;
+        <a class="btn primary" href="${againHref}" onclick="setTimeout(route)">Another 10</a><a class="btn" href="${backHref}">← ${backLabel}</a>`;
       return;
     }
     const q = list[i];
-    app.innerHTML = `<div class="row"><a href="#/practice" class="dim grow">← Practice</a><span class="dim">${i + 1}/${list.length}</span></div>
+    app.innerHTML = `<div class="row"><a href="${backHref}" class="dim grow">← ${backLabel}</a><span class="dim">${i + 1}/${list.length}</span></div>
       <div class="card flash"><div class="q">${esc(q.q)}</div>
       ${flip ? `<div class="why"><b style="color:var(--good)">${esc(q.c[0])}</b><p>${refs(esc(q.w || ''))}</p>
         ${q.r ? `<button class="ref" data-ref="${esc(q.r)}">${esc(refLabel(q.r))}</button>` : ''}</div>` : ''}</div>
