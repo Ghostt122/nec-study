@@ -13,7 +13,29 @@
 <li><b>New products</b>: if the code requires a product that isn't available yet, the AHJ may allow products that comply with the most recent previous edition the jurisdiction adopted ([[90.4(D)]]).</li>
 <li><b>Listed equipment</b>: factory-installed internal wiring of listed equipment doesn't have to be inspected at installation, except to detect alterations or damage ([[90.7]]).</li>
 </ul>
-<div class="test"><b>For the test</b>"Who decides?" questions are almost always the AHJ. "Is this enforceable?" questions about informational notes or annexes are "no" ([[90.5(C)]]).</div>
+<h3>How the book is laid out ([[90.3]])</h3>
+<ul>
+<li><b>Chapters 1–4</b> apply <b>generally</b> to all electrical installations.</li>
+<li><b>Chapters 5, 6, and 7</b> cover special occupancies, special equipment, and special conditions. They <b>supplement or modify</b> Chapters 1–4.</li>
+<li><b>Chapter 8</b> (communications systems) is independent: Chapters 1–7 apply only where specifically referenced.</li>
+<li><b>Chapter 9</b> is tables (conductor properties, conduit fill) applicable as referenced.</li>
+<li><b>Informative Annexes A–L</b> are not part of the requirements; they're for information only.</li>
+</ul>
+<h3>Formal interpretations ([[90.6]])</h3>
+<p>To promote uniform interpretation, formal interpretation procedures are found in the <i>Regulations Governing the Development of NFPA Standards</i>. In the field the AHJ interprets, but a formal NFPA interpretation can settle a dispute.</p>
+<h3>Wiring planning ([[90.8]])</h3>
+<ul>
+<li><b>Future expansion ([[90.8(A)]])</b>: plans with ample space in raceways, spare raceways, and distribution centers in readily accessible locations give room for future load growth.</li>
+<li><b>Number of circuits in one enclosure ([[90.8(B)]])</b>: elsewhere the code limits how many circuits can share a single enclosure. Keeping the count down limits the damage from one short or ground fault.</li>
+</ul>
+<h3>Units of measurement ([[90.9]])</h3>
+<ul>
+<li>SI (metric) units are the preference. SI appears first, inch-pound units in parentheses.</li>
+<li>For trade sizes (½ in., ¾ in. conduit), trade-size designators are used rather than actual dimensions.</li>
+<li>Where industry practice is inch-pound (wire gauge, box dimensions), SI units are not required.</li>
+<li>Where a conversion would hurt safety, soft conversion is used.</li>
+</ul>
+<div class="test"><b>For the test</b>"Who decides?" questions are almost always the AHJ. "Is this enforceable?" questions about informational notes or annexes are "no." Chapters 5, 6, and 7 can <b>supplement or modify</b> Chapters 1–4 ([[90.3]]).</div>
 <!--HOLT_FIGS_START-->
 <h3>Illustrations (Mike Holt Vol. 1)</h3>
 <p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
@@ -48,8 +70,15 @@
 <li><b>Only recognized wiring methods</b> can be used ([[110.8]]).</li>
 <li><b>Neat and workmanlike</b>: installed in a professional and skillful manner ([[110.12]]). Unused openings get closed ([[110.12(A)]]). Don't let paint, plaster, or cleaners contaminate busbars and terminals ([[110.12(B)]]).</li>
 <li><b>Mounting and cooling</b>: equipment must be firmly secured. <b>Wooden plugs</b> driven into holes in masonry, concrete, or plaster can't be used for mounting ([[110.13(A)]]). Ventilation openings and airflow can't be blocked ([[110.13(B)]]).</li>
+<li><b>Voltages ([[110.4]])</b>: the voltage considered is the one the circuit operates at. Equipment voltage rating can't be less than the nominal voltage of the circuit.</li>
+<li><b>Deteriorating agents ([[110.11]])</b>: don't install conductors or equipment in damp or wet locations, or where exposed to gases, fumes, vapors, liquids, or chemicals, unless they're identified for that environment. Equipment not identified for outdoor use must be protected during construction.</li>
+<li><b>Arcing parts ([[110.18]])</b>: parts that produce arcs, sparks, flames, or molten metal in ordinary operation must be enclosed or isolated from combustible material.</li>
+<li><b>Light and power from railway conductors ([[110.19]])</b>: light and power circuits must not be connected to any trolley-wire system that uses the ground as return. Exception: car houses, power houses, and railway stations.</li>
+<li><b>Reconditioned equipment ([[110.20]])</b>: allowed unless prohibited elsewhere. Reconditioning uses identified replacement parts from the original manufacturer or designed by a qualified engineer. Listed equipment must be relisted or field-labeled as reconditioned.</li>
+<li><b>Current transformers ([[110.23]])</b>: unused CTs tied to potentially energized circuits must be <b>short-circuited</b>. (Leaving them open puts dangerous voltage on the secondary.)</li>
+<li><b>Servicing ([[110.17]])</b>: service work on equipment must be done by qualified persons, following the manufacturer's instructions, using identified replacement parts (from the OEM, designed by a qualified engineer, or approved by the AHJ).</li>
 </ul>
-<div class="job"><b>On the job</b>Keep panel covers on during drywall and paint. Overspray on a bus or breaker is a code violation, and it's yours to clean or replace.</div>
+<div class="job"><b>On the job</b>Keep panel covers on during drywall and paint. Overspray on a bus or breaker is a code violation, and it's yours to clean or replace. Never leave a CT secondary open — if you pull a meter, short across the CT terminals first.</div>
 <!--HOLT_FIGS_START-->
 <h3>Illustrations (Mike Holt Vol. 1)</h3>
 <p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
@@ -261,6 +290,54 @@
 [[fig:110-52]]
 [[fig:110-53]]
 <!--HOLT_FIGS_END-->`
+    },
+    {
+      id: 'highvolt', title: 'Over 1000 V: Part III (110.30–110.41)',
+      html: `
+<p>Part III covers installations over <b>1000 V AC or 1500 V DC</b>, nominal. All of Part I still applies, plus these supplemental rules. It stops at the service point (utility side is outside the NEC).</p>
+<h3>General and enclosures</h3>
+<ul>
+<li><b>General ([[110.30]])</b>: conductors and equipment over 1000 V must meet Part I plus 110.30–110.41.</li>
+<li><b>Enclosure for electrical installations ([[110.31]])</b>: vaults, rooms, closets, or areas surrounded by walls, screens, or fences with locked access count as accessible to qualified persons only. Fences at least <b>7 ft high</b>, or 6 ft high with a 1 ft extension of three strands of barbed wire. Only indoor rooms meeting the construction requirements are considered indoor installations.</li>
+</ul>
+<h3>Working space</h3>
+<ul>
+<li><b>Work space about equipment ([[110.32]])</b>: at least <b>6½ ft high</b>, and the width of the equipment or <b>3 ft</b>, whichever is greater. Depth comes from [[Table 110.34(A)]]. Doors must open at least <b>90°</b>. The space can't be used for storage.</li>
+<li><b>Entrance and access ([[110.33]])</b>: at least one entrance <b>24 in. wide and 6½ ft high</b>. Switchgear and control panels over <b>6 ft wide</b> need an entrance at <b>each end</b>, unless there's unobstructed egress or the working space depth is <b>twice the Table 110.34(A)</b> minimum.</li>
+<li><b>Work space and guarding ([[110.34]])</b>: depth from [[Table 110.34(A)]] — the over-1000 V equivalent of 110.26's table. It goes up to 75,000 V and higher. If low-voltage switches are in the same room with exposed high-voltage parts, they're accessible to qualified persons only.</li>
+</ul>
+<h3>Circuit conductors and in-sight</h3>
+<ul>
+<li><b>Circuit conductors ([[110.36]])</b>: permitted in raceways, cable trays, Type MC cable (MV), bare wire/cable/busbars, or Type MV cables per Article 305. Bare live conductors comply with Article 495.</li>
+<li><b>In sight ([[110.39]])</b>: same 50 ft rule as 110.29, but restated for Part III.</li>
+<li><b>Connections over 1000 V to 2000 V ([[110.40]])</b>: equipment connected with non-MV conductors in this range follows 110.14.</li>
+<li><b>Inspections and tests ([[110.41]])</b>: completed systems must be tested per manufacturer's or industry standards before being energized.</li>
+</ul>
+<div class="test"><b>For the test</b>Over 1000 V comes up as a reference question: "where is the work-space depth table for over 1000 V?" → [[Table 110.34(A)]]. Fence height: <b>7 ft</b>, or 6 ft with a 1 ft barbed extension ([[110.31(A)]]).</div>`
+    },
+    {
+      id: 'tunnels', title: 'Tunnels and manholes: Parts IV & V (110.51–110.73)',
+      html: `
+<p>Parts IV and V come up on the exam as reference questions and for industrial, mining, and utility-adjacent work.</p>
+<h3>Part IV — Tunnel installations over 1000 V</h3>
+<ul>
+<li><b>Covered ([[110.51(A)]])</b>: portable and mobile high-voltage power equipment in tunnels — substations, mobile shovels, draglines, hoists, drills, compressors, conveyors, excavators.</li>
+<li><b>Protection from damage ([[110.51(B)]])</b>: conductors and cables in tunnels must be <b>above the floor</b> and placed or guarded to protect from damage.</li>
+<li><b>Conductors ([[110.53]])</b>: in metal raceway, Type MC cable, or other approved multiconductor cable. Multiconductor portable cable is OK to supply mobile equipment.</li>
+<li><b>Bonding and grounding ([[110.54]])</b>: all non–current-carrying metal parts, raceways, and cable sheaths must be solidly grounded and bonded to metal pipes and rails at the portal and at intervals <b>not over 1000 ft</b> throughout the tunnel.</li>
+<li><b>Transformers, switches, equipment ([[110.55]])</b>: equipment belowground must be protected from physical damage by location or guarding.</li>
+<li><b>Ventilation controls ([[110.57]])</b>: electrical controls for the ventilation system must be able to <b>reverse airflow</b>.</li>
+<li><b>Disconnecting means ([[110.58]])</b>: a switch or breaker that simultaneously opens all ungrounded conductors must be installed within sight of each transformer or motor.</li>
+<li><b>Enclosures ([[110.59]])</b>: enclosures for use in tunnels must be drip-proof, weatherproof, or submersible as required.</li>
+</ul>
+<h3>Part V — Manholes and other electrical enclosures intended for personnel entry</h3>
+<ul>
+<li><b>General ([[110.70]])</b>: enclosures built for people to enter must be big enough for safe work space around live equipment.</li>
+<li><b>Strength ([[110.71]])</b>: designed under qualified engineering supervision; must withstand all expected loads.</li>
+<li><b>Cabling work space ([[110.72]])</b>: clear work space at least <b>3 ft wide</b> where cables are on both sides, or <b>2½ ft</b> where on one side. Vertical headroom at least <b>6 ft</b> (unless the opening is within 1 ft of the side wall).</li>
+<li><b>Equipment work space ([[110.73]])</b>: live equipment that may require service while energized needs work space per 110.26 or 110.34 as applicable.</li>
+</ul>
+<div class="job"><b>Reality check</b>Most Texas journeyman work never sees tunnel or manhole rules in person. The exam still asks about them — commit the headline numbers: <b>1000 ft bonding intervals</b> ([[110.54]]), <b>3 ft / 2½ ft</b> cabling work space ([[110.72]]), <b>reverse airflow</b> ventilation controls ([[110.57]]).</div>`
     }
   ],
   questions: [
@@ -330,5 +407,39 @@
   
     { t: 'find', l: 'basics', q: 'Find the 2026 NEC rule on Scope: "This article covers general requirements for the examination and approval, installation…"', c: ['110.1', '110.71', '110.14', '110.76'], w: 'Auto-generated from Mike Holt Vol. 1 (110.1).', r: '110.1' },
     { t: 'find', l: 'basics', q: 'Find the 2026 NEC rule on Deteriorating Agents: "Unless identified for use in the operating environment, no conductors or equipment shall…"', c: ['110.11', '110.40', '110.2', '110.22'], w: 'Auto-generated from Mike Holt Vol. 1 (110.11).', r: '110.11' },
+
+    // Article 90 additions (2026 verification)
+    { l: 'art90', q: 'Chapters 5, 6, and 7 of the NEC:', c: ['Supplement or modify the general rules in Chapters 1–4', 'Replace Chapters 1–4', 'Apply only to dwellings', 'Are informational only'], w: '90.3 Code Arrangement.', r: '90.3' },
+    { l: 'art90', q: 'Chapter 8 (communications systems) relates to Chapters 1–7 how?', c: ['It is independent; Chapters 1–7 apply only where specifically referenced', 'It replaces them', 'It always applies', 'It applies only in dwellings'], w: '90.3.', r: '90.3' },
+    { l: 'art90', q: 'Informative Annexes A through L are:', c: ['Not part of the requirements; for information only', 'Enforceable rules', 'Part of Chapter 9', 'Optional in Texas only'], w: '90.3.', r: '90.3' },
+    { l: 'art90', q: 'Formal interpretations of the NEC are made:', c: ['Per the NFPA Regulations Governing the Development of NFPA Standards', 'By the manufacturer', 'By the installer', 'By a union'], w: '90.6 Formal Interpretations.', r: '90.6' },
+    { l: 'art90', q: 'Plans with spare raceways and distribution centers in readily accessible locations are an example of:', c: ['Planning for future expansion and convenience', 'Overbuilding', 'A violation of 90.2(C)', 'Section 90.9'], w: '90.8(A).', r: '90.8(A)' },
+    { l: 'art90', q: 'In the NEC, measurements are expressed with:', c: ['SI units first, with inch-pound units in parentheses', 'Inch-pound units only', 'SI units only', 'Fractions only'], w: '90.9(B) Dual System of Units.', r: '90.9' },
+    { t: 'find', l: 'art90', q: 'Find the rule on Code Arrangement — which chapters apply generally and which supplement.', c: ['90.3', '90.1', '90.4', '110.1'], w: '90.3.', r: '90.3' },
+
+    // Article 110 Part I additions
+    { l: 'basics', q: 'Unused current transformers associated with potentially energized circuits must be:', c: ['Short-circuited', 'Left open', 'Insulated', 'Grounded only'], w: '110.23: an open CT secondary develops dangerous voltage.', r: '110.23' },
+    { l: 'basics', q: 'Reconditioned equipment is permitted except where prohibited elsewhere. Listed equipment that is reconditioned must be:', c: ['Listed or field-labeled as reconditioned', 'Replaced only', 'Field tested by the AHJ', 'Marked "used"'], w: '110.20(A).', r: '110.20' },
+    { l: 'basics', q: 'Parts that in ordinary operation produce arcs, sparks, flames, or molten metal must be:', c: ['Enclosed or isolated from all combustible material', 'Painted red', 'Marked with voltage', 'Protected by GFCI'], w: '110.18 Arcing Parts.', r: '110.18' },
+    { l: 'basics', q: 'Light and power circuits may not be connected to:', c: ['Any system containing trolley wires with a ground return', 'A wye service', 'A corner-grounded delta', 'A 480 V feeder'], w: '110.19. Exception for car houses, power houses, and railway stations.', r: '110.19' },
+    { l: 'basics', q: 'Equipment voltage rating:', c: ['Must not be less than the nominal voltage of the circuit to which it is connected', 'Must be exactly the operating voltage', 'Must be at least 125% of the operating voltage', 'Is not important for listed equipment'], w: '110.4 Voltages.', r: '110.4' },
+    { l: 'basics', q: 'Servicing of electrical equipment must be done by qualified persons and must use:', c: ['Identified replacement parts verified under applicable product standards', 'Any part that physically fits', 'Only OEM parts, never equivalents', 'Any part approved by the owner'], w: '110.17: OEM-provided, engineer-designed, or AHJ-approved.', r: '110.17' },
+
+    // Part III — Over 1000 V
+    { l: 'highvolt', q: 'Over 1000 V installations in Article 110 Part III:', c: ['Supplement or modify Part I and apply above 1000 V AC or 1500 V DC', 'Replace Part I', 'Apply only to utility service', 'Apply only indoors'], w: '110.30.', r: '110.30' },
+    { l: 'highvolt', q: 'A fence enclosing an outdoor high-voltage installation must be at least:', c: ['7 ft high, or 6 ft high with a 1 ft extension of three strands of barbed wire', '5 ft high', '8 ft high', '4 ft high'], w: '110.31(A).', r: '110.31' },
+    { l: 'highvolt', q: 'Where is the working-space depth table for equipment over 1000 V?', c: ['Table 110.34(A)', 'Table 110.26(A)(1)', 'Table 110.28', 'Table 110.31'], w: 'Table 110.34(A).', r: 'Table 110.34(A)' },
+    { l: 'highvolt', q: 'Switchgear or control panels over 1000 V and wider than 6 ft need:', c: ['An entrance at each end, unless an exception is met', 'A single center entrance', 'A back entrance', 'No entrance requirement'], w: '110.33(A)(1).', r: '110.33' },
+    { l: 'highvolt', q: 'Minimum working space height for Part III equipment is:', c: ['6½ ft', '6 ft', '7 ft', '8 ft'], w: '110.32.', r: '110.32' },
+    { t: 'find', l: 'highvolt', q: 'Find the rule on circuit conductors permitted for over 1000 V installations.', c: ['110.36', '110.30', '110.14', '305.12'], w: '110.36.', r: '110.36' },
+
+    // Part IV & V — Tunnels and manholes
+    { l: 'tunnels', q: 'In tunnels, bonding and grounding of metal raceways, cable sheaths, and equipment must occur at the portal and at intervals not over:', c: ['1000 ft', '500 ft', '300 ft', '2000 ft'], w: '110.54.', r: '110.54' },
+    { l: 'tunnels', q: 'Electrical controls for tunnel ventilation systems must be arranged so that:', c: ['Airflow can be reversed', 'They lock when de-energized', 'They have GFCI protection', 'They tie into the fire alarm'], w: '110.57.', r: '110.57' },
+    { l: 'tunnels', q: 'Minimum horizontal clear work space in a manhole where cables are on both sides is:', c: ['3 ft', '2 ft', '2½ ft', '4 ft'], w: '110.72.', r: '110.72' },
+    { l: 'tunnels', q: 'Minimum horizontal clear work space in a manhole where cables are on one side is:', c: ['2½ ft', '3 ft', '2 ft', '1½ ft'], w: '110.72.', r: '110.72' },
+    { l: 'tunnels', q: 'In a tunnel, high-voltage conductors must be installed in:', c: ['Metal raceway, Type MC cable, or other approved multiconductor cable', 'Only Type MC cable', 'Only rigid metal conduit', 'Only direct burial cable'], w: '110.53.', r: '110.53' },
+    { t: 'find', l: 'tunnels', q: 'Find the rule for disconnecting means within sight of tunnel transformers and motors.', c: ['110.58', '110.26', '430.102', '450.14'], w: '110.58.', r: '110.58' },
+    { t: 'find', l: 'tunnels', q: 'Find the rule on strength of manholes and vaults — "designed under qualified engineering supervision."', c: ['110.71', '110.26', '314.72', '110.34'], w: '110.71.', r: '110.71' },
   ]
 });
