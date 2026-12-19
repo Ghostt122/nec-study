@@ -158,6 +158,36 @@ Total 28,675 VA ÷ 240 = <b>119 A</b>.</div>
 [[fig:220-41]]
 [[fig:220-42]]
 <!--HOLT_FIGS_END-->`
+    },
+    {
+      id: 'art120', title: 'Article 120 — Branch, Feeder & Service Load Calculations (2026)',
+      html: `
+<p>In the 2026 NEC, Article 220 was renumbered to <b>Article 120</b>. It covers how to calculate loads for branch circuits, feeders, and services.</p>
+<h3>General</h3>
+<ul>
+<li><b>Calculations ([[120.5]])</b>: unless other voltages specified, use nominal voltages (120, 120/240, 208Y/120, 240, 277, 480Y/277, 480). Fractions of an ampere less than 0.5 are dropped; 0.5 or greater rounds up.</li>
+<li><b>Minimum load ([[120.14]])</b>: for other loads — all occupancies — use the volt-amperes in Table 120.14.</li>
+<li><b>Additions to existing installations ([[120.16]])</b>: calculate the existing demand from actual maximum demand over one year of use (if available), or by 120.14 methods.</li>
+</ul>
+<h3>Dwelling branch-circuit loads</h3>
+<ul>
+<li><b>Small-appliance and laundry loads ([[120.52]])</b>: each dwelling unit — minimum two 20 A small-appliance circuits calculated at 1500 VA each, one 20 A laundry circuit at 1500 VA, one 20 A bathroom circuit (no feeder/service load calc required).</li>
+<li><b>Lighting general ([[120.42]])</b>: for non-dwelling occupancies, use Table 120.42(A) for VA per sq ft, apply demand factors from Table 120.42(B) where listed.</li>
+</ul>
+<h3>Non-dwelling receptacle loads</h3>
+<ul>
+<li><b>Office buildings ([[120.43]])</b>: the larger of (1) 1 VA per sq ft (part of general lighting), or (2) receptacle load calculated at 180 VA per outlet plus demand per Table 120.44.</li>
+<li><b>Hotels/motels ([[120.44]])</b>: Table 120.44 demand factors for receptacle outlet loads.</li>
+</ul>
+<h3>Commercial kitchen & water heaters</h3>
+<ul>
+<li><b>Instantaneous water heaters & kitchen equipment ([[120.56]])</b>: use Table 120.56 demand factors for 3 or more instantaneous water heaters or commercial electric cooking equipment.</li>
+</ul>
+<h3>Multifamily dwelling</h3>
+<ul>
+<li><b>Multifamily ([[120.84]])</b>: a feeder or service that supplies 3 or more dwelling units may use Table 120.84 demand factors instead of the standard 120.82 calculation.</li>
+</ul>
+<div class="test"><b>For the test</b>2026 renumber: Art 220 now Art 120. Small appliance 2×1500 VA, laundry 1×1500 VA ([[120.52]]).</div>`
     }
   ],
   questions: [
@@ -223,6 +253,12 @@ Total 28,675 VA ÷ 240 = <b>119 A</b>.</div>
     { v: 1, t: 'find', l: 'commercial', q: 'In the 2026 NEC, load calculations are in Article:', c: ['120', '220', '210', '230'], w: 'Moved from Article 220 to Article 120.', r: 'Art 120' },
     { v: 1, t: 'find', l: 'commercial', q: 'Where are the conductor areas for THHN?', c: ['Chapter 9, Table 5', 'Chapter 9, Table 4', 'Chapter 9, Table 8', 'Table 310.16'], w: 'Table 5 = wire areas, Table 4 = conduit areas, Table 8 = conductor properties.', r: 'Ch9 Table 5' },
     { v: 1, t: 'find', l: 'commercial', q: 'Where are the household range demand factors?', c: ['Table 120.55', 'Table 120.54', 'Table 120.45', 'Table 220.55'], w: '2026 NEC: Table 120.55.', r: 'Table 120.55' },
-    { v: 1, t: 'find', l: 'commercial', q: 'Where are temperature correction factors (30°C based)?', c: ['Table 310.15(B)(1)(1)', 'Table 310.15(C)(1)', 'Table 310.16', 'Table 310.15(B)(1)(2)'], w: '(B)(1)(1) is based on 30°C; (B)(1)(2) on 40°C.', r: 'Table 310.15(B)(1)(1)' }
+    { v: 1, t: 'find', l: 'commercial', q: 'Where are temperature correction factors (30°C based)?', c: ['Table 310.15(B)(1)(1)', 'Table 310.15(C)(1)', 'Table 310.16', 'Table 310.15(B)(1)(2)'], w: '(B)(1)(1) is based on 30°C; (B)(1)(2) on 40°C.', r: 'Table 310.15(B)(1)(1)' },
+    { l: 'art120', q: 'In the 2026 NEC, load calculations formerly in Art 220 are now in:', c: ['Article 120', 'Article 210', 'Article 230', 'Article 310'], w: 'Article 220 was renumbered to 120.', r: 'Art 120' },
+    { l: 'art120', q: 'Minimum load VA for a dwelling small-appliance 20 A circuit (each):', c: ['1500 VA', '1200 VA', '2000 VA', '3000 VA'], w: '120.52(A).', r: '120.52' },
+    { l: 'art120', q: 'Dwelling must have a minimum of how many small-appliance circuits?', c: ['Two 20 A', 'One 20 A', 'Three 20 A', 'Two 15 A'], w: '210.11(C)(1) and 120.52.', r: '120.52' },
+    { l: 'art120', q: 'A multifamily feeder supplying 3 or more dwelling units may use the demand factors from:', c: ['Table 120.84', 'Table 120.42', 'Table 220.84', 'Table 120.14'], w: '120.84.', r: '120.84' },
+    { l: 'art120', q: 'Fractions of an ampere less than 0.5 in a calculation:', c: ['Are dropped', 'Round up', 'Count as 1', 'Are added to next load'], w: '120.5(B).', r: '120.5' },
+    { l: 'art120', q: 'Office building receptacle load calculation uses the LARGER of:', c: ['1 VA/sq ft (general lighting), OR 180 VA per outlet plus Table 120.44 demand', 'Only 180 VA per outlet', 'Only 1 VA per sq ft', '125% of connected'], w: '120.43.', r: '120.43' },
   ]
 });

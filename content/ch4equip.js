@@ -356,6 +356,72 @@
 <p class="dim small">Every rule below is the actual 2026 NEC text (verified against the book file). The code section button opens that page of your 2026 NEC.</p>
 <ul><li><b>Scope</b> [[422.1]]: Scope. This article covers electrical appliances used in any occupancy.</li><li><b>GFCI Protection</b> [[422.5]]: GFCI Protection. (A) General. Appliances identified in 422.5(A)(1) through (A)(7) 150 volts or less to ground and 60 amperes or less, single- or 3-phase, shall be provided with Class A protection for personnel. Multiple Class A protective devices shall be permit- ted but shall…</li><li><b>Central Heating Equipment</b> [[422.12]]: Central Heating Equipment. Central heating equip- ment other than fixed electric space-heating equipment shall be supplied by an individual branch circuit. Exception No. 1: Auxiliary equipment, such as pumps, valves, humidi- fiers, electrostatic air cleaners, and similar…</li><li><b>Support of Ceiling­</b> [[422.18]]: Ceiling-Suspended (Paddle) Fans. (A) Support. Ceiling-suspended (paddle) fans shall be suppor- ted independently of an outlet box or by one of the following: (1) A listed outlet box or listed outlet box system identified for fan support installed in accordance with 314.27(B) (2)…</li><li><b>Space for Conductors</b> [[422.19]]: Space for Conductors. The combined volume of the canopy of ceiling-suspended (paddle) fans and outlet box shall provide sufficient space so that conductors and their connect- ing devices are capable of being installed in accordance with 314.16.</li><li><b>Disconnection-General</b> [[422.30]]: General. A means shall be provided to simultaneously disconnect each appliance from all ungrounded conductors in accordance with the following sections of Part II. If an appli- ance is supplied by more than one branch circuit or feeder, these disconnecting means shall be grouped…</li><li>[[424.1]]: Scope. This article covers fixed electric equipment used for space heating. For the purpose of this article, heating equipment includes heating cables, unit heaters, boilers, central heating systems, or other fixed electric space-heating equipment. This article does not apply to…</li><li>[[424.44]]: Installation of Cables in Concrete or Poured Masonry Floors. (A) Adjacent Runs. Adjacent runs of heating cable shall be installed in accordance with the manufacturer's instructions. (B) Secured in Place. Cables shall be secured in place by nonmetallic frames or spreaders or…</li><li>[[424.65]]: Location of Disconnecting Means. Duct heater control- ler equipment shall be accessible with the disconnecting means installed within sight from the controller or as permitted by 424.19.</li></ul>
 <!--MH_RULES_END-->`
+    },
+    {
+      id: 'more4', title: 'More Art 400/404/406/408/422 — expanded rules',
+      html: `
+<h3>Flexible cords (Art 400)</h3>
+<ul>
+<li><b>Types ([[400.4]])</b>: flexible cords conform to Table 400.4. SJ (hard service), SO (hard service, oil-resistant jacket), SOW (outdoor), and others.</li>
+<li><b>Markings ([[400.6]])</b>: type designation, size, voltage, manufacturer, and listing agency on tag or by surface marking.</li>
+<li><b>Suitability ([[400.7]])</b>: suitable for conditions of use, voltage, temperature, flexing, and moisture.</li>
+<li><b>Uses permitted ([[400.10]])</b>: pendants, luminaire wiring, connection of utilization equipment to facilitate frequent interchange, prevention of transmission of noise/vibration, appliances identified for flexible-cord connection, data processing cables listed as part of IT equipment.</li>
+<li><b>Pull at joints ([[400.14]])</b>: cords connected so no tension on joints/terminals; strain reliefs used.</li>
+<li><b>Overcurrent ([[400.16]])</b>: flexible cords 18 AWG and larger protected by OCPDs no greater than cord ampacity from Table 400.5.</li>
+</ul>
+<h3>Switches (Art 404)</h3>
+<ul>
+<li><b>Listing ([[404.2]])</b>: switches must be listed.</li>
+<li><b>Reconditioned ([[404.3]])</b>: certain reconditioned switches permitted; snap switches NOT permitted.</li>
+<li><b>Damp/wet ([[404.6]])</b>: surface-mounted switches in weatherproof enclosures; flush-mounted in weatherproof covers.</li>
+<li><b>Adjustable ([[404.7]])</b>: adjustable switches/breakers of enclosed type or located where accessible to qualified persons only.</li>
+<li><b>Position/connection ([[404.8]])</b>: single-throw knife switches with gravity tending to open; on/off marks; voltage/current.</li>
+<li><b>Indicating ([[404.9]])</b>: general-use and motor-circuit switches clearly indicate on/off position.</li>
+<li><b>Accessibility ([[404.10]])</b>: switches and breakers used for general-use must be readily accessible with the center no more than 6 ft 7 in. above floor or working platform.</li>
+<li><b>Wet locations ([[404.14]])</b>: snap switches in wet locations marked suitable for use in wet locations (WP cover).</li>
+</ul>
+<h3>Receptacles (Art 406)</h3>
+<ul>
+<li><b>Reconditioned ([[406.3]])</b>: reconditioned wiring devices NOT permitted.</li>
+<li><b>Replacements ([[406.4(D)]])</b>: replacements in locations requiring GFCI, AFCI, tamper-resistant must include that protection. Without EGC: OK to install GFCI without ground marked "No Equipment Ground."</li>
+<li><b>Grounding-type ([[406.4]])</b>: all 15 and 20 A receptacles are grounding-type with EGC connection.</li>
+<li><b>Wet/damp ([[406.9]])</b>: outdoor receptacles — 15/20 A 125/250 V — require weather-resistant (WR) and listed in-use cover.</li>
+<li><b>Rating/type ([[406.11]])</b>: marked with manufacturer name/ID, voltage, current, number of poles, slot configuration per NEMA.</li>
+<li><b>Mounting ([[406.14]])</b>: in identified boxes/assemblies, secured in position. Face plate screw accessible from the front.</li>
+</ul>
+<h3>Panelboards (Art 408)</h3>
+<ul>
+<li><b>Descriptions ([[408.4]])</b>: every circuit and modification legibly identified as to clear, evident, and specific purpose/use.</li>
+<li><b>Clearance ([[408.5]])</b>: minimum spaces for conductors entering bus enclosures per Table 408.5.</li>
+<li><b>Unused openings ([[408.7]])</b>: closed using identified closures providing protection substantially equivalent to the enclosure wall.</li>
+<li><b>Equipment ratings ([[408.14]])</b>: switchgear, switchboards, panelboards have current rating not less than minimum feeder capacity.</li>
+<li><b>Panelboard OCPD ([[408.36]])</b>: each panelboard protected by an OCPD having a rating not greater than that of the panelboard. Snap switch OCPD cannot exceed 200% of panelboard rating.</li>
+<li><b>Grounding ([[408.40]])</b>: panelboard cabinets and frames in metal contact; EGC terminal bar bonded to the cabinet.</li>
+<li><b>Orientation ([[408.43]])</b>: panelboards shall not be installed in the face-up position.</li>
+</ul>
+<h3>Appliances (Art 422)</h3>
+<ul>
+<li><b>Reconditioned ([[422.3]])</b>: reconditioned appliances permitted only when restored by the OEM and marked.</li>
+<li><b>GFCI ([[422.5]])</b>: appliances in 422.5(A)(1)-(7) rated 150 V or less to ground and 60 A or less (single- or 3-phase) require GFCI: automotive vacuum, drinking fountains, dishwashers, electric ranges, wall ovens, cooktops, microwave ovens, built-in dishwashers.</li>
+<li><b>Flexible cords ([[422.16]])</b>: permitted for kitchen waste disposers, built-in dishwashers, trash compactors, range hoods, wall-mounted ovens, counter-mounted cooking units — with specific cord length and plug location requirements.</li>
+<li><b>Protection of combustibles ([[422.17]])</b>: electrically heated appliances adjacent to combustible material are installed per manufacturer listing with required clearances.</li>
+<li><b>Outlet boxes ([[422.20]])</b>: covered unless covered by appliance.</li>
+<li><b>Disconnect — permanent ([[422.31]])</b>: for permanently connected appliances rated over 300 VA, the branch-circuit OCPD may serve as disconnect if within sight or lockable.</li>
+<li><b>Disconnect — cord/plug ([[422.33]])</b>: separable connector or attachment plug/receptacle serves as disconnect; receptacle accessible.</li>
+<li><b>Polarity ([[422.40]])</b>: line-connected single-pole switch has polarity preserved.</li>
+<li><b>Nameplate ([[422.60]])</b>: each electrical appliance has a nameplate with name, rating, and voltage.</li>
+</ul>
+<h3>A/C (Art 440)</h3>
+<ul>
+<li><b>Marking ([[440.4]])</b>: hermetic refrigerant motor-compressors marked with nameplate data per 440.4(A) & (B).</li>
+<li><b>Ampacity ([[440.6]])</b>: conductors sized from Table 310.16 using the rated-load current (RLC) or branch-circuit selection current (BCSC), whichever is larger.</li>
+<li><b>Disconnect ([[440.12]], [[440.14]])</b>: within sight and readily accessible from A/C unit; sized ≥115% of nameplate RLC or BCSC.</li>
+<li><b>Branch-circuit short-circuit/ground-fault ([[440.21]], [[440.22]])</b>: OCPD sized ≤175% of RLC/BCSC (up to 225% if needed to start).</li>
+<li><b>Conductors ([[440.32]], [[440.33]])</b>: single compressor: 125% of RLC/BCSC. Multiple on one circuit: 125% of largest + sum of others.</li>
+<li><b>Motor-compressor overload ([[440.52]])</b>: overload trip at 140% of RLC where separate overload is used.</li>
+<li><b>Room A/C ([[440.63]])</b>: attachment plug may serve as disconnect for room A/C where accessible.</li>
+</ul>
+<div class="test"><b>For the test</b>Panelboard NOT face-up ([[408.43]]). A/C disconnect in sight ([[440.14]]). GFCI for dishwasher ([[422.5]]).</div>`
     }
   ],
   questions: [
@@ -451,5 +517,15 @@
     { t: 'find', l: 'appliances', q: 'Find the 2026 NEC rule on Ceiling-Suspended (Paddle) Fans: "Ceiling-suspended (paddle) fans shall be suppor- ted independently of an outlet box or by…"', c: ['422.18', '422.1', '422.21', '422.17'], w: 'Auto-generated from Mike Holt Vol. 1 (422.18).', r: '422.18' },
     { t: 'find', l: 'appliances', q: 'Find the 2026 NEC rule on Space for Conductors: "The combined volume of the canopy of ceiling-suspended (paddle) fans and outlet box shall…"', c: ['422.19', '422.61', '422.60', '422.1'], w: 'Auto-generated from Mike Holt Vol. 1 (422.19).', r: '422.19' },
     { t: 'find', l: 'appliances', q: 'Find the 2026 NEC rule on General: "A means shall be provided to simultaneously disconnect each appliance from all ungrounded…"', c: ['422.30', '422.18', '422.60', '422.11'], w: 'Auto-generated from Mike Holt Vol. 1 (422.30).', r: '422.30' },
+
+    { l: 'more4', q: 'A panelboard shall NOT be installed:', c: ['Face up (horizontal)', 'Face down', 'In a wet location with proper cover', 'Above 6 ft 7 in.'], w: '408.43.', r: '408.43' },
+    { l: 'more4', q: 'Replacement receptacle at an ungrounded outlet where no EGC exists may be:', c: ['GFCI marked "No Equipment Ground"', 'A grounding-type with no ground', 'Any 3-prong receptacle', 'Not replaced'], w: '406.4(D)(2).', r: '406.4(D)' },
+    { l: 'more4', q: 'An A/C disconnect must be located:', c: ['Within sight from and readily accessible from the A/C unit', 'At the service panel only', 'In the mechanical room', 'Within 25 ft'], w: '440.14.', r: '440.14' },
+    { l: 'more4', q: 'A dishwasher requires:', c: ['GFCI protection', 'AFCI protection', 'SPGFCI only', 'Nothing special'], w: '422.5(A).', r: '422.5' },
+    { l: 'more4', q: 'Center of a general-use switch should not be more than ___ above floor or working platform.', c: ['6 ft 7 in.', '4 ft', '5 ft', '6 ft'], w: '404.10(B).', r: '404.10' },
+    { l: 'more4', q: 'Reconditioned snap switches are:', c: ['Not permitted', 'Permitted if listed', 'Permitted in dwellings', 'Permitted with marking'], w: '404.3(B).', r: '404.3' },
+    { l: 'more4', q: 'Reconditioned wiring devices (receptacles) are:', c: ['Not permitted', 'Permitted if listed', 'Permitted in commercial only', 'Permitted with retest'], w: '406.3.', r: '406.3' },
+    { l: 'more4', q: 'Panelboard OCPD rating must not be greater than:', c: ['The panelboard rating', '125% of panel rating', '80% of main breaker', 'The feeder OCPD'], w: '408.36.', r: '408.36' },
+    { l: 'more4', q: 'A/C branch-circuit conductors for a single compressor must be:', c: ['At least 125% of RLC or BCSC, whichever is greater', '100% of RLC', '150% of nameplate FLA', '175% of RLC'], w: '440.32.', r: '440.32' },
   ]
 });

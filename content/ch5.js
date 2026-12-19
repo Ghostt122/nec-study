@@ -103,8 +103,20 @@
 <li><b>Patient bed receptacles</b>: Category 2 (general care) bed locations need at least <b>8</b> receptacles ([[517.18(B)]]). Category 1 (critical care) bed locations need at least <b>14</b> ([[517.19(B)]]). Operating rooms need at least <b>36</b>. They must be listed and identified <b>"hospital grade"</b> (in operating rooms, the nonlocking ones).</li>
 <li><b>GFCI</b>: receptacles in patient bathrooms and toilet rooms in Category 2 spaces need GFCI ([[517.21]]).</li>
 <li>Hospitals have an <b>essential electrical system</b> with life safety, critical, and equipment branches fed from generators. It's a specialty area. You'll learn it on those jobs.</li>
+<li><b>Isolated ground receptacles ([[517.16]])</b>: IG receptacles are allowed inside a patient care vicinity only if supplied through an isolated-ground branch circuit that keeps the redundant grounding intact. They are not a workaround for 517.13.</li>
+<li><b>Ground-fault protection of equipment ([[517.17]])</b>: additional GFPE is required at the next level downstream of the service GFPE where Category 1 spaces or life-support equipment are fed. The downstream GFPE is set lower and coordinated so it opens first.</li>
+<li><b>Wet procedure locations ([[517.20]])</b>: get special protection by one of: (1) GFCI protection or (2) an <b>isolated power system</b> with a line isolation monitor. Operating rooms that are not wet procedure locations don’t need the isolated system.</li>
+<li><b>Essential Electrical System (EES) — Type 1 ([[517.30]], [[517.31]])</b>: for hospitals with Category 1 spaces. Three branches fed from the EES: <b>Life Safety</b>, <b>Critical</b>, and <b>Equipment</b>. Life-safety and critical branches transfer to the alternate source (generator) within <b>10 seconds</b>. Life-safety branch is <b>kept entirely separate</b> from all other wiring in its own raceway, box, and cabinets.</li>
+<li><b>Life Safety Branch ([[517.33]])</b>: egress illumination, exit signs, alarm and alerting systems, emergency comms, generator-room task lighting, elevator cab lighting/control/receptacles, automatic doors in a required means of egress. No other loads.</li>
+<li><b>Critical Branch ([[517.34]])</b>: task lighting, fixed equipment, select receptacles, and power circuits in Category 1 patient care spaces, specialty rooms (OR, ICU, ER), nurses stations, pharmacy, etc. Separated raceways from life-safety branch.</li>
+<li><b>Type 2 EES ([[517.40]], [[517.42]], [[517.43]])</b>: nursing homes and limited care. Two branches: Life Safety and Equipment. Life safety transfers within 10 seconds. Scope is lighter than Type 1.</li>
+<li><b>Signs ([[517.28]])</b>: a sign at service equipment shows the type and location of each on-site power source.</li>
+<li><b>Anesthetizing locations ([[517.60]], [[517.61]], [[517.63]])</b>: classified as hazardous only where flammable anesthetics are used (rare today). In any anesthetizing area, metal raceways, metal-sheathed cables, and non-current-carrying conductive parts of fixed equipment are all bonded to an EGC.</li>
+<li><b>X-ray / diagnostic imaging ([[517.71]] through [[517.76]])</b>: branch-circuit supply conductors sized at least <b>50% of momentary rating or 100% of long-time rating, whichever is greater</b>; feeder supply at <b>50% of momentary + 25% of other long-time</b>. Disconnect rated at least 50% of momentary or 100% of long-time. Control circuit conductors can be 18 or 16 AWG.</li>
+<li><b>Communications in patient care areas ([[517.80]])</b>: fire alarm, nurse call, data, and signaling circuits have equivalent insulation and isolation to the electrical distribution in patient care areas.</li>
 </ul>
 <div class="job"><b>On the job</b>On hospital work, the color coding, separate raceways for emergency branches, and the double ground are inspected closely. Follow the drawings exactly.</div>
+<div class="test"><b>Exam hooks</b>• Category 1 patient bed: at least <b>14 recept</b>. Category 2 bed: at least <b>8 recept</b>. OR: at least <b>36 recept</b>.<br>• EES transfer time: <b>10 seconds</b> ([[517.33]], [[517.43]]).<br>• Life-safety branch is kept in its own raceway, separate from the critical and equipment branches.<br>• Wet procedure locations: GFCI <b>or</b> isolated power system ([[517.20]]).</div>
 <!--NEC26_RULES_START-->
 <h3>More 2026 NEC rules (verified from the book)</h3>
 <p class="dim small">Pulled from the 2026 NEC book file. Section numbers resolve to the real pages.</p>
@@ -137,6 +149,68 @@
 <li><b>Splices</b> go in a box with a cover, with exceptions for splicing cord or cable assemblies on construction sites ([[590.6(F)]]).</li>
 <li><b>GFCI for personnel</b>: all 125 V, single-phase, 15, 20, and 30 A receptacle outlets used by workers, whether temporary or permanent wiring used for temp power, need GFCI protection. A listed portable GFCI cord set is OK for permanent receptacles ([[590.7(A)]]).</li>
 </ul>`
+    },
+    {
+      id: 'morehaz', title: 'Hazardous locations expanded (500-517 details)',
+      html: `
+<h3>Article 500 — classifications and documentation</h3>
+<ul>
+<li><b>Listing ([[500.2]])</b>: gas detection equipment listed for Class I, Div 1 and for the detection of the specific gas.</li>
+<li><b>Documentation ([[500.4]])</b>: hazardous (classified) areas and areas determined to be unclassified must be documented, with class, division, group, and temperature marking shown on plans.</li>
+<li><b>Classifications ([[500.5]])</b>: Class I — flammable gases/vapors; Class II — combustible dust; Class III — ignitible fibers/flyings. Division 1 — explosive atmosphere exists in normal operations; Division 2 — exists only under abnormal conditions.</li>
+<li><b>Materials/groups ([[500.6]])</b>: Class I Groups A-D (A = acetylene, B = hydrogen, C = ethylene, D = propane, gasoline, methane); Class II Groups E (metal dust), F (carbonaceous), G (grain).</li>
+<li><b>Protection techniques ([[500.7]])</b>: explosionproof, dust-ignitionproof, intrinsically safe, nonincendive, purged/pressurized, oil-immersion, hermetically sealed, encapsulation, combustible gas detection.</li>
+<li><b>Equipment ([[500.8]])</b>: equipment marked with the class, group, operating temperature or temperature class (T1-T6). Operating temperature may not exceed the ignition temperature of the atmosphere.</li>
+</ul>
+<h3>Article 501 — Class I wiring</h3>
+<ul>
+<li><b>Zone equipment ([[501.5]])</b>: equipment listed for Zone 0, 1, or 2 permitted in Division 1 or 2 per the zone equivalence.</li>
+<li><b>Wiring methods ([[501.10]])</b>: Division 1 — threaded RMC or Type MI, with threaded joints wrench-tight 5 full threads; Division 2 — threaded RMC, IMC, EMT with listed fittings, PLTC/ITC in cable tray, LFMC or LFNC for flex.</li>
+<li><b>Seals ([[501.15]])</b>: conduit seal within <b>18 in.</b> of each enclosure containing arcing/sparking/heating devices in Division 1 and 2; horizontal boundary seals at each boundary between the classified area and an unclassified area (any conduit 2 in. trade size or smaller: <b>no splice/tap in seal</b>; seal fill ≤25%).</li>
+<li><b>Process sealing ([[501.17]])</b>: process-connected equipment (canned pumps, submersible pumps) with internal process seals must be installed with an additional secondary seal where required.</li>
+<li><b>Meters, instruments, relays ([[501.105]])</b>: Division 1 — in explosionproof enclosures; Division 2 — in general-purpose enclosures with certain limitations.</li>
+</ul>
+<h3>Article 502 — Class II wiring</h3>
+<ul>
+<li><b>Explosionproof ([[502.5]])</b>: not required and not acceptable in Class II; dust-ignitionproof instead.</li>
+<li><b>Wiring methods ([[502.10]])</b>: Division 1 — threaded RMC, IMC, Type MI, Type MC with gas/vapor-tight continuous sheath; Division 2 — above plus EMT (with listed dust-tight fittings), PVC in boundary conditions.</li>
+<li><b>Sealing ([[502.15]])</b>: dust seals at each enclosure to prevent dust entry, and horizontal seal boundaries between classified and non-classified areas.</li>
+</ul>
+<h3>Article 503 — Class III wiring</h3>
+<ul>
+<li><b>Wiring methods ([[503.10]])</b>: Division 1 — RMC, IMC, EMT, PVC Sch 80, dust-tight wireways, Type MC/MI; Division 2 — all of the above plus LFMC/LFNC-B.</li>
+</ul>
+<h3>Article 504 — Intrinsically Safe Systems</h3>
+<ul>
+<li><b>Control drawing ([[504.10]])</b>: intrinsically safe apparatus and associated apparatus must be installed per the control drawing.</li>
+<li><b>Wiring methods ([[504.20]])</b>: any wiring method of Chapter 3 is acceptable for intrinsically safe wiring.</li>
+<li><b>Separation ([[504.30]])</b>: intrinsically safe conductors separated from non-IS conductors by at least 2 in., in a separate cable, or by a grounded metal partition at least 0.01 in. thick.</li>
+</ul>
+<h3>Articles 505 & 506 — Zone systems</h3>
+<ul>
+<li><b>Zone 0/1/2 ([[505.5]])</b>: gas/vapor atmosphere continuously present (Zone 0), likely to occur normally (Zone 1), not likely to occur normally (Zone 2).</li>
+<li><b>Material groups ([[505.6]])</b>: IIC (acetylene/hydrogen), IIB (ethylene), IIA (propane).</li>
+<li><b>Dust zones ([[506.5]])</b>: Zone 20/21/22 for combustible dust using the zone system.</li>
+</ul>
+<h3>Commercial garages, aircraft, fuel dispensing (511, 513, 514)</h3>
+<ul>
+<li><b>Commercial garage ([[511.3]])</b>: classified as Class I, Division 2 up to 18 in. above floor in major repair garages. Ventilation and ventilation rates per 511.3(B).</li>
+<li><b>Above the hazardous area ([[511.7]])</b>: metal raceway or nonmetallic cables (TC, MC, MI, SNM) approved for wet locations. Receptacles above 18 in. don't need special classification.</li>
+<li><b>Battery chargers ([[511.10]])</b>: battery chargers and their control equipment installed per Chapter 3 wiring methods above the classified area, or be classified for the location.</li>
+<li><b>Aircraft hangars ([[513.3]])</b>: Class I, Division 2 up to 18 in. above hangar floor; within 5 ft horizontally of aircraft power plants and surfaces of aircraft containing fuel. Pits and depressions below floor are Class I, Division 1.</li>
+<li><b>Fuel dispensing ([[514.3]])</b>: dispenser inside Class I, Division 1 within dispenser enclosure; Division 2 within 18 ft horizontally x 18 in. vertically. <b>Underground wiring ([[514.8]])</b>: PVC with threaded galvanized metal elbows for stub-ups, buried at least 24 in. deep, with conduit seal at all boundaries.</li>
+<li><b>Emergency disconnect ([[514.11]])</b>: for fuel dispensing systems — an emergency electrical disconnect marked EMERGENCY DISCONNECT, installed in an accessible location between 20 and 100 ft from the dispenser.</li>
+</ul>
+<h3>Bulk storage & spray (515, 516)</h3>
+<ul>
+<li><b>Bulk storage ([[515.3]])</b>: Class I, Division 1 inside a tank; Division 2 within 10 ft horizontally and up from vents, 3 ft spherical around fill connections.</li>
+<li><b>Grounding spraying ([[516.16]])</b>: all metal raceways, armors, sheaths, and metal parts bonded; conductive metal surfaces near application equipment bonded to prevent static.</li>
+</ul>
+<h3>Health care (Art 517)</h3>
+<ul>
+<li><b>Grounding of patient care spaces ([[517.13]])</b>: branch circuits serving patient care rooms installed in metallic raceway/MC/AC with outer armor qualifying as EGC, AND an insulated copper EGC. Both grounding paths required.</li>
+</ul>
+<div class="test"><b>For the test</b>Class I = gas. Div 1 = normally present. Group D = gasoline. Seals ≤18 in. Div 1 = threaded RMC.</div>`
     }
   ],
   questions: [
@@ -223,5 +297,29 @@
     { t: 'find', l: 'health', q: 'Find the 2026 NEC rule on Scope: "This article applies to electrical construction and installation criteria in health care…"', c: ['517.1', '517.72', '517.20', '517.160'], w: 'Auto-generated from the 2026 NEC (517.1).', r: '517.1' },
     { t: 'find', l: 'health', q: 'Find the 2026 NEC rule on Reconditioned Equipment: "The installation of the following reconditioned equipment shall be permitted: (1) Patient…"', c: ['517.3', '517.43', '517.76', '517.33'], w: 'Auto-generated from the 2026 NEC (517.3).', r: '517.3' },
     { t: 'find', l: 'health', q: 'Find the 2026 NEC rule on Applicability: "Part II shall apply to patient care space of all health care facilities. (B) Not Covered.…"', c: ['517.10', '517.21', '517.160', '517.44'], w: 'Auto-generated from the 2026 NEC (517.10).', r: '517.10' },
+
+    // Health care additions
+    { l: 'health', q: 'An isolated ground receptacle inside a patient care vicinity is permitted only if:', c: ['It does not defeat the redundant grounding required by 517.13', 'It is marked yellow', 'It is GFCI protected', 'It is HG rated'], w: '517.16.', r: '517.16' },
+    { l: 'health', q: 'Wet procedure locations in healthcare need either GFCI or:', c: ['An isolated power system with a line isolation monitor', 'Double insulation', 'An arc-flash label', 'Category 3 patient space designation'], w: '517.20.', r: '517.20' },
+    { l: 'health', q: 'In a Type 1 EES (hospital), the life-safety branch transfers to the alternate source within:', c: ['10 seconds', '30 seconds', '1 minute', '15 seconds'], w: '517.33.', r: '517.33' },
+    { l: 'health', q: 'Which branches make up a hospital Type 1 Essential Electrical System?', c: ['Life Safety, Critical, and Equipment', 'Emergency and Standby', 'A, B, and C', 'Life Safety and Legally Required'], w: '517.31.', r: '517.31' },
+    { l: 'health', q: 'The life-safety branch of a Type 1 EES must be:', c: ['Kept entirely separate from other wiring (own raceways, boxes, cabinets)', 'Combined with the critical branch', 'In a conduit painted white', 'Fed from the normal source'], w: '517.31(C).', r: '517.31' },
+    { l: 'health', q: 'A Type 2 EES (nursing home) has how many branches?', c: ['Two: Life Safety and Equipment', 'Three: LS, Critical, Equipment', 'One: Critical only', 'Four'], w: '517.42.', r: '517.42' },
+    { l: 'health', q: 'A sign at hospital service equipment must show:', c: ['Type and location of each on-site power source', 'The number of generators only', 'Total kVA', 'The emergency phone list'], w: '517.28.', r: '517.28' },
+    { l: 'health', q: 'Branch-circuit conductors for fixed x-ray equipment are sized at least:', c: ['50% of momentary rating or 100% of long-time rating, whichever is greater', '125% of long-time', '100% of momentary', '80% of long-time'], w: '517.73(A).', r: '517.73' },
+    { l: 'health', q: 'An operating room patient bed location must have at least ___ receptacles.', c: ['36', '14', '8', '20'], w: '517.19(B).', r: '517.19' },
+    { l: 'health', q: 'A Category 2 patient bed location must have at least ___ receptacles.', c: ['8', '14', '4', '20'], w: '517.18(B).', r: '517.18' },
+    { t: 'find', l: 'health', q: 'Find the rule on ground-fault protection of equipment coordination in Category 1 spaces.', c: ['517.17', '517.13', '517.20', '517.80'], w: '517.17.', r: '517.17' },
+
+    { l: 'morehaz', q: 'Group D (Class I) includes which fuel?', c: ['Gasoline, propane, methane', 'Acetylene', 'Hydrogen', 'Metal dust'], w: '500.6(A).', r: '500.6' },
+    { l: 'morehaz', q: 'Class I, Division 1 wiring methods include:', c: ['Threaded RMC or Type MI', 'PVC Sch 40', 'NM cable', 'AC cable'], w: '501.10(A).', r: '501.10' },
+    { l: 'morehaz', q: 'A seal must be installed in a Class I, Division 1 conduit within ___ of each arcing enclosure.', c: ['18 in.', '12 in.', '36 in.', '24 in.'], w: '501.15(A)(1).', r: '501.15' },
+    { l: 'morehaz', q: 'In a commercial garage, the classified area extends:', c: ['18 in. above the floor, Class I Division 2', '6 ft above the floor', 'Everywhere, Division 1', 'Not classified'], w: '511.3.', r: '511.3' },
+    { l: 'morehaz', q: 'Fuel dispensing emergency disconnect must be installed:', c: ['Between 20 and 100 ft from the dispenser, marked EMERGENCY DISCONNECT', 'Within 10 ft', 'At the service main only', 'In the fuel pump controller'], w: '514.11.', r: '514.11' },
+    { l: 'morehaz', q: 'Underground wiring at a fuel dispenser uses:', c: ['PVC with metal elbows for stub-ups, 24 in. deep, with conduit seals at boundaries', 'NM cable buried 18 in.', 'EMT with push-in fittings', 'RMC only, exposed'], w: '514.8.', r: '514.8' },
+    { l: 'morehaz', q: 'Intrinsically safe conductors must be separated from non-IS conductors by:', c: ['At least 2 in., a separate cable, or a grounded metal partition', '6 in.', '12 in.', 'Different rooms'], w: '504.30(A).', r: '504.30' },
+    { l: 'morehaz', q: 'Explosionproof equipment is:', c: ['Not required and not acceptable in Class II (use dust-ignitionproof)', 'Required in Class II', 'Required everywhere', 'Optional in Division 2'], w: '502.5.', r: '502.5' },
+    { l: 'morehaz', q: 'In an aircraft hangar, the area within 5 ft horizontally of aircraft fuel surfaces is:', c: ['Class I, Division 2', 'Unclassified', 'Class II, Division 1', 'Class III'], w: '513.3.', r: '513.3' },
+    { l: 'morehaz', q: 'Patient care spaces require:', c: ['Metallic raceway/MC/AC (as EGC) AND an insulated copper EGC — redundant grounding', 'Only copper EGC', 'Only conduit grounding', 'Isolated ground rod'], w: '517.13.', r: '517.13' },
   ]
 });

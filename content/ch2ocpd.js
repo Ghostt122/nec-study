@@ -183,6 +183,36 @@
 [[fig:240-13]]
 [[fig:240-14]]
 <!--HOLT_FIGS_END-->`
+    },
+    {
+      id: 'spd', title: 'Surge Protection (Art 242) and Overvoltage (Art 245)',
+      html: `
+<p>Article 242 covers overvoltage protection using SPDs and surge arresters, applied to systems 1000 V and less (Part II SPDs) and over 1000 V (Part III surge arresters). Article 245 covers overvoltage protection on systems operating at more than 1000 V.</p>
+<h3>SPD basics (Art 242 Part II)</h3>
+<ul>
+<li><b>Types ([[Art 100]])</b>: Type 1 — permitted on line side of service disconnect (and load side); Type 2 — only on load side of service; Type 3 — point-of-utilization, on load side of branch-circuit OCPD within 30 ft of the equipment served; Type 4 — component assemblies.</li>
+<li><b>Uses not permitted ([[242.12]])</b>: SPDs cannot be installed in: (1) circuits over 1000 V AC / 1500 V DC; (2) ungrounded systems, impedance-grounded systems, or corner-grounded delta unless listed; (3) where the max continuous phase-to-ground voltage exceeds the SPD voltage rating.</li>
+<li><b>Type 2 SPDs ([[242.14]])</b>: installed anywhere on the load side of the service disconnect.</li>
+<li><b>Type 3 SPDs ([[242.16]])</b>: installed on the load side of branch-circuit OCPD up to the equipment served. If included in manufacturer's instructions, the SPD is permitted at least 30 ft of conductor from the panelboard.</li>
+<li><b>Location ([[242.22]])</b>: SPDs may be in any location where protected from physical damage.</li>
+<li><b>Routing of conductors ([[242.24]])</b>: SPD leads kept as short as practicable, without unnecessary bends.</li>
+<li><b>Conductor size ([[242.28]])</b>: SPD line conductors and conductors to ground not smaller than <b>14 AWG copper or 12 AWG aluminum</b>.</li>
+<li><b>Connection ([[242.30]])</b>: an SPD may be connected between any two conductors — ungrounded(s), grounded, EGC, or grounding electrode conductor.</li>
+</ul>
+<h3>Surge arresters (Art 242 Part III) — over 1000 V</h3>
+<ul>
+<li><b>Uses not permitted ([[242.40]])</b>: a surge arrester cannot be installed where its rating is less than the max continuous phase-to-ground voltage.</li>
+<li><b>Rating ([[242.42]])</b>: duty-cycle rating not less than 125% of max continuous operating voltage.</li>
+<li><b>Number required ([[242.44]])</b>: at each point on a circuit, one arrester on each ungrounded conductor.</li>
+</ul>
+<h3>Art 245 — Overcurrent protection over 1000 V</h3>
+<ul>
+<li><b>Scope ([[245.1]])</b>: overcurrent protection for systems operating at more than 1000 V AC / 1500 V DC nominal.</li>
+<li><b>Feeders and branch circuits ([[245.4]])</b>: each ungrounded conductor must have OCPD sensing the current in that conductor.</li>
+<li><b>Short-circuit current ratings ([[245.5]])</b>: equipment must have SCCR equal to or greater than the available fault current.</li>
+<li><b>Current-limiting ([[245.10]])</b>: current-limiting OCPDs required where available short-circuit current exceeds the interrupting rating of a downstream device.</li>
+</ul>
+<div class="test"><b>For the test</b>SPD basics: <b>14 AWG min lead</b> ([[242.28]]), NOT over 1000 V ([[242.12]]), Type 1 is the only one permitted on the line side of service, Type 2 load side of service, Type 3 within 30 ft of equipment.</div>`
     }
   ],
   questions: [
@@ -250,5 +280,12 @@
     { t: 'find', l: 'protect', q: 'Find the 2026 NEC rule on Disconnecting Means for Fuses: "Cartridge fuses in circuits of any voltage, and all fuses in circuits over 150 volts to…"', c: ['240.40', '240.82', '240.83', '240.15'], w: 'Auto-generated from Mike Holt Vol. 1 (240.40).', r: '240.40' },
     { t: 'find', l: 'protect', q: 'Find the 2026 NEC rule on General: "(A) Maximum Voltage — 300-Volt Type. Cartridge fuses and fuseholders of the 300-volt type…"', c: ['240.60', '240.87', '240.92', '240.22'], w: 'Auto-generated from Mike Holt Vol. 1 (240.60).', r: '240.60' },
     { t: 'find', l: 'protect', q: 'Find the 2026 NEC rule on Series Ratings: "Where a circuit breaker is used on a circuit having an available fault current higher…"', c: ['240.86', '240.7', '240.8', '240.89'], w: 'Auto-generated from Mike Holt Vol. 1 (240.86).', r: '240.86' },
+
+    { l: 'spd', q: 'SPD line conductors must not be smaller than:', c: ['14 AWG copper or 12 AWG aluminum', '12 AWG copper', '10 AWG copper', '18 AWG copper'], w: '242.28.', r: '242.28' },
+    { l: 'spd', q: 'An SPD cannot be installed in:', c: ['Circuits over 1000 V AC / 1500 V DC', 'Residential panels', 'Commercial feeders', 'Any grounded system'], w: '242.12(1).', r: '242.12' },
+    { l: 'spd', q: 'A Type 3 SPD must be installed:', c: ['On the load side of branch-circuit OCPD within 30 ft of the equipment served', 'Line side of service only', 'Only indoors', 'Only in dwellings'], w: '242.16.', r: '242.16' },
+    { l: 'spd', q: 'A surge arrester duty-cycle rating must be at least:', c: ['125% of max continuous operating voltage', '100% of nominal', '150% of peak', '80% of system voltage'], w: '242.42.', r: '242.42' },
+    { l: 'spd', q: 'Over 1000 V systems: equipment short-circuit current ratings must be:', c: ['At least equal to the available fault current', 'Equal to breaker rating only', 'Not required to be rated', 'Set by the AHJ only'], w: '245.5.', r: '245.5' },
+    { l: 'spd', q: 'SPD leads should be routed:', c: ['As short as practicable without unnecessary bends', 'With a 90° bend to ground', 'With multiple splices', 'In their own raceway only'], w: '242.24.', r: '242.24' },
   ]
 });

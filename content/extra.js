@@ -77,6 +77,57 @@ Supply conductor ampacity ≥ (10 × 1.25) + (20 × 1.25) + 8 + 6 = 12.5 + 25 + 
 <p class="dim small">Pulled from the 2026 NEC book file. Section numbers resolve to the real pages.</p>
 <ul><li>[[368.1]]: Scope. This article covers service-entrance, feeder, and branch-circuit busways and associated fittings.</li><li>[[368.3]]: Reconditioned Equipment. (A) Permitted to be Installed. (Reserved) (B) Not Permitted to be Installed. The installation of the following reconditioned equipment shall not be permitted: (1) Mylarwrapped busways (2) Powder-coated busways Part II. Installation.</li><li>[[368.56]]: Branches from Busways. Branches from busways shall be permitted to be made in accordance with 368.56(A), 368.56(B), and 368.56(C). (A) General. Branches from busways shall be permitted to use any of the following wiring methods: (1) Type AC armored cable (2) Type MC metal-clad…</li><li>[[368.58]]: Dead Ends. A dead end of a busway shall be closed.</li><li>[[368.60]]: Grounding. Busway shall be connected to an equip- ment grounding conductor(s), to an equipment bonding jumper, or to the grounded conductor where permitted or required by 250.92(B) (1) or 250.142. Part III. Construction.</li><li>[[368.120]]: Marking. Busways shall be marked with the voltage and current rating for which they are designed, and with the manufacturer's name or trademark in such a manner as to be visible after installation. Part IV. Requirements for Over 1000 Volts ac, 1500 Volts de, Nominal.</li><li>[[368.214]]: Adjacent and Supporting Structures. Metal-enclosed busways shall be installed so that temperature rise from induced circulating currents in adjacent ferrous metal parts will not be hazardous to personnel or constitute a fire hazard.</li><li>[[368.234]]: Barriers and Seals. (A) Vapor Seals. Busway runs that have sections located both inside and outside of buildings shall have a vapor seal at the building wall to prevent interchange of air between indoor and outdoor sections. Exception: Vapor seals shall not be required in…</li><li>[[368.236]]: Drain Facilities. Drain plugs, filter drains, or similar methods shall be provided to remove condensed moisture from low points in busway run.</li><li>[[368.237]]: Ventilated Bus Enclosures. Ventilated busway enclo- sures shall be installed in accordance with Article 110 Part IIT and 495.24. 368.238. Terminations and Connections. Where bus enclosures terminate at machines cooled by flammable gas, seal-off bush- ings, baffles, or other…</li><li>[[368.239]]: Switches. Switching devices or disconnecting links provided in the busway run shall have the same momentary rating as the busway. Disconnecting links shall be plainly marked to be removable only when bus is de-energized. Switch- ing devices that are not load-break shall be…</li><li>[[368.240]]: Wiring 1000 Volts ac, 1500 Volts dc, Nominal, or Less. Secondary control devices and wiring that are provided as part of metal-enclosed bus runs shall be insulated by fire-retardant barriers from all primary circuit elements with the exception of short lengths of wire, such as…</li><li>[[368.244]]: Expansion Fittings. Flexible or expansion connec- tions shall be provided in long, straight runs of bus to allow for temperature expansion or contraction, or where the busway run crosses building vibration insulation joints.</li><li>[[368.258]]: Neutral Conductor. Neutral bus, where required, shall be sized to carry all neutral load current, including harmonic currents, and shall have adequate momentary and short-circuit current rating consistent with system require- ments.</li><li>[[368.260]]: Grounding. Metal-enclosed busway shall be groun- ded.</li><li>[[368.320]]: Marking. Each busway run shall be provided with a permanent nameplate on which the following information shall be provided: Rated voltage. qd) Rated continuous current; if bus is forced-cooled, both (2) the normal forced-cooled rating and the self-cooled (not forced-cooled)…</li></ul>
 <!--NEC26_RULES_END-->`
+    },
+    {
+      id: 'raceways_misc', title: 'Wireway, auxiliary gutters, cable tray (376, 366, 392)',
+      html: `
+<h3>Metal wireways (Article 376)</h3>
+<ul>
+<li><b>Uses permitted ([[376.10]])</b>: exposed work, concealed where access through removable panels, in hazardous (classified) locations if listed, and for outdoor work when of raintight construction.</li>
+<li><b>Size of conductors ([[376.21]])</b>: no conductor larger than that for which the wireway is designed.</li>
+<li><b>Number of conductors ([[376.22]])</b>: sum of cross-sectional areas of all conductors at any cross section not more than <b>20%</b> of interior cross-sectional area of the wireway. Where >30 current-carrying conductors are installed, ampacity adjustment per 310.15(C)(1) applies.</li>
+<li><b>Insulated conductors ([[376.23]])</b>: deflected insulated conductors require a distance not less than [[Table 312.6(A)]]. A wireway used as a pull box must have the same dimensions as 314.28.</li>
+<li><b>Securing and supporting ([[376.30]])</b>: horizontal — supported at each end and at intervals not exceeding 5 ft (or 10 ft if listed for the longer interval); vertical — at intervals not to exceed 15 ft and at each end.</li>
+<li><b>Splices and taps ([[376.56]])</b>: permitted within a wireway if accessible, and provided total contained conductors + splices + taps don't fill more than 75% of the wireway cross-section at that point.</li>
+<li><b>Construction ([[376.100]])</b>: electrical and mechanical continuity throughout.</li>
+<li><b>Marking ([[376.120]])</b>: manufacturer's name/trademark visible after installation.</li>
+</ul>
+<h3>Auxiliary gutters (Article 366)</h3>
+<ul>
+<li><b>Uses permitted ([[366.10]])</b>: sheet-metal auxiliary gutters indoor or outdoor; nonmetallic indoor dry locations unless listed for wet/outdoor.</li>
+<li><b>Uses not permitted ([[366.12]])</b>: NOT used to enclose switches, OCPDs, appliances, or similar equipment.</li>
+<li><b>Number of conductors ([[366.22]])</b>: sum of cross-sectional areas of all conductors ≤ <b>20%</b> of interior cross-section. Where >30 current-carrying conductors, ampacity adjustment per 310.15(C)(1).</li>
+<li><b>Securing ([[366.30]])</b>: sheet-metal auxiliary gutters supported at intervals not exceeding 5 ft.</li>
+<li><b>Splices and taps ([[366.56]])</b>: permitted within the gutter; tap conductors with OCPD at the tap or protected by the feeder OCPD per 240.21(B).</li>
+</ul>
+<h3>Cable tray (Article 392)</h3>
+<ul>
+<li><b>Uses permitted ([[392.10]])</b>: support system for service conductors, feeders, branch circuits, communications, control, signaling. Also for Class 1/2/3, Type MI, MC, AC, IGS, PLTC, ITC, TC, communications, PV, power-limited tray cable.</li>
+<li><b>Installation ([[392.18]])</b>: as a complete system; sections, fittings, splices accessible after installation.</li>
+<li><b>Cable installation ([[392.20]])</b>: cables rated 2000 V or less and >2000 V not installed in same tray unless separated by fixed barrier.</li>
+<li><b>Number of cables ([[392.22]])</b>: specified by cable type and tray dimensions. Use Table 392.22 for multiconductor cables.</li>
+<li><b>Securing ([[392.30]])</b>: cable trays supported at intervals per installation instructions. Cables secured in vertical trays at intervals not exceeding 5 ft.</li>
+<li><b>Splices ([[392.56]])</b>: cable splices made and insulated by approved methods permitted in cable tray, if accessible.</li>
+<li><b>Grounding and bonding ([[392.60]])</b>: metal cable tray may serve as EGC where continuous maintained, cross-sectional area per Table 392.60(A), and the tray is identified for the purpose.</li>
+<li><b>Ampacity ([[392.80]])</b>: multiconductor cables ≤2000 V in cable tray per Table 310.16 or 310.17 as applicable, with adjustment per 392.80(A).</li>
+</ul>`
+    },
+    {
+      id: 'hv1000', title: 'Over 1000 V equipment (Art 495)',
+      html: `
+<h3>General (Part I)</h3>
+<ul>
+<li><b>Scope ([[495.1]])</b>: covers general requirements for equipment operating at more than 1000 V AC / 1500 V DC nominal.</li>
+<li><b>Isolating means ([[495.22]])</b>: a means to completely isolate equipment required for maintenance, separate from any disconnecting means.</li>
+<li><b>Voltage regulators ([[495.23]])</b>: proper switching sequence ensured by mechanical interlocks, series arrangement, or key interlocks.</li>
+<li><b>Minimum space separation ([[495.24]])</b>: minimum air separation between bare live conductors and between conductors and grounded parts per Table 495.24.</li>
+<li><b>Guarding over 1000 V ([[495.33]])</b>: energized bare parts mounted on doors must be guarded against inadvertent contact.</li>
+</ul>
+<h3>Electrode-type boilers (Part V)</h3>
+<ul>
+<li><b>General ([[495.70]])</b>: Part V covers boilers in which heat is generated by passage of current between electrodes immersed in liquid.</li>
+</ul>
+<div class="test"><b>For the test</b>HV rule focuses: isolating means separate from disconnect ([[495.22]]), Table 495.24 spacings, and that <b>reconditioned</b> HV cutouts/switches/fuses get special attention (see Art 110 Part III too).</div>`
     }
   ],
   questions: [
@@ -115,5 +166,16 @@ Supply conductor ampacity ≥ (10 × 1.25) + (20 × 1.25) + 8 + 6 = 12.5 + 25 + 
     { t: 'find', l: 'busway', q: 'Find the 2026 NEC rule on Branches from Busways: "Branches from busways shall be permitted to be made in accordance with 368.56(A),…"', c: ['368.56', '368.58', '368.234', '368.1'], w: 'Auto-generated from the 2026 NEC (368.56).', r: '368.56' },
     { t: 'find', l: 'busway', q: 'Find the 2026 NEC rule on Dead Ends: "A dead end of a busway shall be closed"', c: ['368.58', '368.260', '368.30', '368.17'], w: 'Auto-generated from the 2026 NEC (368.58).', r: '368.58' },
     { t: 'find', l: 'busway', q: 'Find the 2026 NEC rule on Grounding: "Busway shall be connected to an equip- ment grounding conductor(s), to an equipment…"', c: ['368.60', '368.30', '368.239', '368.258'], w: 'Auto-generated from the 2026 NEC (368.60).', r: '368.60' },
+
+    { l: 'raceways_misc', q: 'A metal wireway may be filled to no more than ___ of its cross-sectional area.', c: ['20%', '40%', '53%', '60%'], w: '376.22(A).', r: '376.22' },
+    { l: 'raceways_misc', q: 'A horizontal metal wireway must be supported at least every:', c: ['5 ft (10 ft if listed)', '3 ft', '10 ft always', '15 ft'], w: '376.30(A).', r: '376.30' },
+    { l: 'raceways_misc', q: 'Auxiliary gutters may NOT enclose:', c: ['Switches, OCPDs, appliances, or similar equipment', 'Conductors', 'Taps', 'Splices'], w: '366.12.', r: '366.12' },
+    { l: 'raceways_misc', q: 'Cable tray splices must be:', c: ['Accessible after installation', 'Inside junction boxes only', 'Soldered', 'Taped with vinyl tape'], w: '392.56.', r: '392.56' },
+    { l: 'raceways_misc', q: 'A metal cable tray may serve as the EGC when:', c: ['It is continuous, cross-section per Table 392.60(A), identified for the purpose', 'Always', 'Only in DC systems', 'Never'], w: '392.60(A).', r: '392.60' },
+    { l: 'raceways_misc', q: 'Sheet-metal auxiliary gutters must be supported at least every:', c: ['5 ft', '3 ft', '10 ft', '12 ft'], w: '366.30(A).', r: '366.30' },
+    { l: 'hv1000', q: 'Article 495 covers equipment operating at more than:', c: ['1000 V AC / 1500 V DC nominal', '600 V', '480 V', '2300 V only'], w: '495.1.', r: '495.1' },
+    { l: 'hv1000', q: 'HV equipment requires an isolating means that is:', c: ['Separate from and in addition to any disconnecting means', 'The same as the disconnect', 'Not required', 'Required only for motors'], w: '495.22.', r: '495.22' },
+    { l: 'hv1000', q: 'Minimum air separation between bare live HV conductors and ground is given by:', c: ['Table 495.24', 'Table 310.16', 'Table 250.66', 'Table 430.52'], w: '495.24.', r: '495.24' },
+    { l: 'hv1000', q: 'Part V of Article 495 covers:', c: ['Electrode-type boilers', 'Transformers only', 'Switchgear only', 'Capacitors'], w: '495.70.', r: '495.70' },
   ]
 });

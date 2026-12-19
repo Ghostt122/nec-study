@@ -30,6 +30,24 @@
 <li>Exception: qualified-person temporary connections where the normal supply is locked out or physically disconnected.</li>
 <li>Transfer switches installed between the utility meter and the meter socket must be listed <b>meter-mounted</b> transfer switches. In other than dwellings, the transfer equipment's short-circuit current rating is field marked on it ([[702.5]]).</li>
 </ul>
+<h3>Legally required standby (Article 701) specifics</h3>
+<ul>
+<li><b>Reconditioned ([[701.3]])</b>: reconditioned transfer switches <b>not allowed</b>.</li>
+<li><b>Commissioning ([[701.4]])</b>: AHJ conducts or witnesses commissioning; written records kept.</li>
+<li><b>Capacity and rating ([[701.5]])</b>: equipment suitable for available fault current at terminals.</li>
+<li><b>Transfer equipment ([[701.6]])</b>: automatic, listed, marked for emergency or legally required standby.</li>
+<li><b>Wiring ([[701.10]])</b>: legally required standby wiring may share raceways, cables, boxes, and cabinets with other general wiring.</li>
+<li><b>60-second transfer ([[701.12]])</b>: power restored within 60 seconds after normal supply fails.</li>
+<li><b>Accessibility ([[701.30]])</b>: OCPDs accessible to authorized persons only.</li>
+</ul>
+<h3>Optional standby (Article 702) specifics</h3>
+<ul>
+<li><b>Capacity ([[702.4]])</b>: manual systems may supply selected loads; automatic systems have capacity for all loads to be served at one time, or use an automatic load-management system.</li>
+<li><b>Signs ([[702.7]])</b>: permanent placards at service and transfer disconnects identify the generator location. For 1- and 2-family dwellings with permanently installed generators, a sign at the service disconnect shows the generator location and type.</li>
+<li><b>Wiring ([[702.10]])</b>: optional standby wiring may share raceways/cables with other wiring.</li>
+<li><b>Portable generator grounding ([[702.11]])</b>: as a separately derived system, bonded per 250.30. As non-SDS (transfer switch doesn't switch neutral), no new N-G bond at the generator.</li>
+<li><b>Outdoor generator sets ([[702.12]])</b>: outdoor housed generators larger than 15 kW follow listing and spacing on manufacturer instructions.</li>
+</ul>
 <!--NEC26_RULES_START-->
 <h3>More 2026 NEC rules (verified from the book)</h3>
 <p class="dim small">Pulled from the 2026 NEC book file. Section numbers resolve to the real pages.</p>
@@ -79,6 +97,51 @@
 <li><b>Fire alarm branch circuit</b> (feeding the panel): supplies no other loads, is <b>not</b> on GFCI or AFCI, the breaker location is identified at the fire alarm control unit, and the breaker has <b>red</b> identification, is accessible only to qualified persons, and is marked <b>"FIRE ALARM CIRCUIT."</b> It may be locked in the on position ([[760.41]], [[760.121]]).</li>
 <li><b>NPLFA</b> (non-power-limited) fire alarm conductors: 18 AWG protected at no more than <b>7 A</b>, 16 AWG at no more than <b>10 A</b> ([[760.43]]). A PLFA power source is protected at no more than <b>20 A</b> ([[760.127]]).</li>
 <li>Abandoned fire alarm cable: remove the accessible portion ([[760.25]]).</li>
+<li><b>Access through panels ([[760.21]])</b>: fire alarm equipment access not blocked by cable accumulation above suspended ceilings.</li>
+<li><b>Outdoors ([[760.32]])</b>: fire alarm circuits that extend beyond one building and run outdoors comply with Article 800 clearances and surge protection.</li>
+<li><b>NPLFA power ([[760.41]])</b>: non-power-limited fire alarm circuits from an OCPD rated no more than 20 A for 15/20 A circuits.</li>
+<li><b>NPLFA wiring ([[760.46]])</b>: per Chapter 3 rules (300.9 wet, 300.13 securing, 300.17 fill, 300.19 vertical, 300.21 spread of fire).</li>
+<li><b>Conductors in raceway ([[760.51]])</b>: 310.15 adjustment factors apply when NPLFA share raceways.</li>
+<li><b>PLFA marking ([[760.124]])</b>: equipment supplying PLFA circuits must be durably marked where visible.</li>
+<li><b>PLFA separation ([[760.136]])</b>: PLFA cables not in the same raceway or box with power/light/NPLFA unless separated by barrier or where power is only to control fire alarm equipment.</li>
+<li><b>Art 722 scope ([[722.3]])</b>: covers wire and cable for Class 2, 3, 4, PLFA, communications.</li>
+<li><b>Access ([[722.21]])</b>: cable bundles must not deny access to equipment above ceilings.</li>
+<li><b>Mechanical execution ([[722.24]])</b>: supported by building structure, neatly bundled, protected from damage.</li>
+<li><b>Abandoned ([[722.25]])</b>: accessible portion of abandoned cables removed.</li>
+</ul>`
+    },
+    {
+      id: 'ess', title: 'Energy Storage Systems (Art 706) — NEW',
+      html: `
+<p>Article 706 covers stationary installations of energy storage systems (ESS) larger than 1 kWh.</p>
+<h3>General (Part I)</h3>
+<ul>
+<li><b>Scope ([[706.1]])</b>: covers permanently installed ESS over 1 kWh.</li>
+<li><b>Reconditioned ([[706.3]])</b>: reconditioned ESS are <b>not permitted</b>.</li>
+<li><b>Marking ([[706.4]])</b>: nameplate shows ratings, chemistry, install date, max charge/discharge.</li>
+<li><b>Qualified persons ([[706.5]])</b>: install and service by qualified persons only.</li>
+<li><b>Commissioning ([[706.7]])</b>: ESS commissioned per manufacturer instructions.</li>
+<li><b>Disconnect ([[706.15]])</b>: means to disconnect ESS from all wiring systems within sight or lockable open.</li>
+</ul>
+<h3>Installation (Part II)</h3>
+<ul>
+<li><b>Circuit sizing ([[706.30]])</b>: max current based on sum of continuous output ratings; conductors at 125%.</li>
+<li><b>Overcurrent protection ([[706.31]])</b>: OCPDs for ESS circuits per 706.31(B)-(E).</li>
+</ul>
+<h3>Flow batteries (Part IV)</h3>
+<ul>
+<li><b>General ([[706.40]])</b>: flow batteries meet Parts I, II, and III. See NFPA 855.</li>
+</ul>
+<h3>Article 480 — Stationary Standby Batteries</h3>
+<ul>
+<li><b>Terminations ([[480.4]])</b>: battery connections use an approved corrosion inhibitor where acidic or caustic electrolyte. Terminations between cells use rigid connectors or approved flexible cables.</li>
+<li><b>Wiring and equipment ([[480.5]])</b>: wiring and equipment supplied from batteries subject to all code provisions applying to equipment at the same voltage, unless modified by Art 480.</li>
+<li><b>OCPD for prime movers ([[480.6]])</b>: overcurrent protection NOT required for conductors from a battery of 60 V DC or less used for starting, ignition, or control.</li>
+<li><b>DC disconnect ([[480.7]])</b>: disconnecting means required for all ungrounded conductors derived from a stationary battery over <b>60 V DC</b>. Disconnect readily accessible and located within sight of the battery, or lockable open.</li>
+<li><b>Support systems ([[480.9]])</b>: for corrosive chemistries, support structure must be electrolyte-resistant. Metallic structures bonded.</li>
+<li><b>Battery locations ([[480.10]])</b>: adequate ventilation for the battery chemistry; adequate working space; guarding of live parts; ingress/egress for personnel; illumination of the working space; and signage.</li>
+<li><b>Interconnections ([[480.12]])</b>: flexible cables used for battery interconnections must be listed and identified for the use.</li>
+<li><b>Overcharge control ([[480.14]])</b>: provisions to prevent batteries from becoming overcharged.</li>
 </ul>`
     },
     {
@@ -149,5 +212,20 @@
     { t: 'find', l: 'interconnect', q: 'Find the 2026 NEC rule on Parallel Operation: "Power production sources operat- ing in parallel with a primary source of electricity or…"', c: ['705.5', '705.2', '705.30', '705.50'], w: 'Auto-generated from the 2026 NEC (705.5).', r: '705.5' },
     { t: 'find', l: 'interconnect', q: 'Find the 2026 NEC rule on System Installation: "Installation of one or more electri- cal power production sources operating in parallel…"', c: ['705.8', '705.30', '705.12', '705.40'], w: 'Auto-generated from the 2026 NEC (705.8).', r: '705.8' },
     { t: 'find', l: 'interconnect', q: 'Find the 2026 NEC rule on Source Connections to a Service: "An electric power production source shall be permitted to be connected to a service at a…"', c: ['705.11', '705.50', '705.70', '705.45'], w: 'Auto-generated from the 2026 NEC (705.11).', r: '705.11' },
+
+    // ESS questions
+    { l: 'ess', q: 'Reconditioned ESS are:', c: ['Not permitted to be installed', 'Permitted if marked', 'Permitted only for residential', 'Required to be labeled'], w: '706.3.', r: '706.3' },
+    { l: 'ess', q: 'ESS disconnect means must:', c: ['Disconnect from all wiring systems, within sight or lockable open', 'Be rated 200 A minimum', 'Be sealed', 'Be remotely operated only'], w: '706.15.', r: '706.15' },
+    { l: 'ess', q: 'ESS commissioning must be done per:', c: ['Manufacturer instructions', 'The utility only', 'The AHJ alone', 'No specific requirement'], w: '706.7.', r: '706.7' },
+    { l: 'ess', q: 'ESS installation and service is restricted to:', c: ['Qualified persons', 'Licensed journeymen only', 'Manufacturer only', 'Utility workers'], w: '706.5.', r: '706.5' },
+    { l: 'ess', q: 'ESS circuit conductors are sized at ___ of max continuous current.', c: ['125%', '100%', '80%', '150%'], w: '706.30.', r: '706.30' },
+    // 701/702 added
+    { l: 'emergency', q: 'Reconditioned transfer switches for legally required standby are:', c: ['Not permitted', 'Permitted if listed', 'Required to be re-labeled', 'Permitted in dwellings only'], w: '701.3.', r: '701.3' },
+    { l: 'emergency', q: 'Legally required standby wiring compared to emergency wiring:', c: ['May share raceways and cables with other general wiring', 'Must be in separate raceways', 'Must be red', 'Must be in RMC only'], w: '701.10.', r: '701.10' },
+    { l: 'emergency', q: 'For a 1- or 2-family dwelling with a permanently installed generator, the sign at the service disconnect must indicate:', c: ['The location and type of the generator', 'The brand only', 'The rated wattage only', 'Nothing specific'], w: '702.7.', r: '702.7' },
+    { l: 'emergency', q: 'A portable generator used as a separately derived system must:', c: ['Be bonded per 250.30 with a system bonding jumper', 'Not be grounded', 'Have no EGC', 'Be isolated from building ground'], w: '702.11.', r: '702.11' },
+    // 760 additions
+    { l: 'lowvolt', q: 'PLFA cables and power/light/NPLFA cables in the same raceway or box:', c: ['Not permitted unless separated by a barrier or where power is only to control the FA equipment', 'Always permitted', 'Only in dwellings', 'Only if color coded'], w: '760.136.', r: '760.136' },
+    { l: 'lowvolt', q: 'Access to fire alarm equipment above a suspended ceiling must not be:', c: ['Denied by accumulation of cable', 'Visible from floor', 'Within 6 ft of the panel', 'Painted red'], w: '760.21.', r: '760.21' },
   ]
 });

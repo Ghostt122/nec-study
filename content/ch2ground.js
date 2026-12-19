@@ -450,6 +450,85 @@
 [[fig:250-259]]
 [[fig:250-260]]
 <!--HOLT_FIGS_END-->`
+    },
+    {
+      id: 'more250', title: 'More Art 250 — objectionable current, bonding, cord-plug, 2026 details',
+      html: `
+<h3>Objectionable current ([[250.6]])</h3>
+<ul>
+<li>Arrange so flow of current through earth, grounding conductors, or grounded parts in normal operation is prevented.</li>
+<li>Temporary arrangements to correct problems are permitted while the source of objectionable current is eliminated.</li>
+<li>Objectionable current does NOT include ground-fault current, lightning, or current from unwanted paths that cannot be eliminated.</li>
+</ul>
+<h3>Connection of grounding/bonding equipment ([[250.8]])</h3>
+<p>EGCs, grounding electrode conductors, bonding jumpers must be connected by: listed pressure connectors, terminal bars, pressure-type connectors listed as grounding and bonding equipment, exothermic welding, machine-screw-type fasteners that engage at least two threads or are secured with a nut, thread-forming machine screws that engage at least two threads, listed connections to connecting bus bars, or other listed means. <b>Not permitted</b>: sheet-metal screws alone.</p>
+
+<h3>AC systems to be grounded ([[250.20]], [[250.21]])</h3>
+<ul>
+<li><b>Required ([[250.20(B)]])</b>: AC systems supplying premises wiring are grounded when voltage to ground does not exceed 150 V; when a conductor could be a neutral and voltage between any two conductors > 150 V to ground; wye systems where neutral is a circuit conductor.</li>
+<li><b>Not permitted to be grounded ([[250.22]])</b>: circuits for cranes operating over readily combustible fiber in Class III locations; isolated-ground circuits for health care per 517.61; secondary circuits of lighting systems per 411.</li>
+</ul>
+
+<h3>Grounded conductor selection ([[250.26]])</h3>
+<p>The neutral conductor is grounded in 3-phase 4-wire wye, 1-phase 3-wire, and 3-phase 4-wire delta. In 2-wire systems, one of the two conductors is grounded. In 3-wire DC, the neutral.</p>
+
+<h3>Main and system bonding jumpers ([[250.28]])</h3>
+<ul>
+<li>Must be copper or other corrosion-resistant material. Where of wire, sized per Table 250.102(C)(1) based on largest ungrounded service conductor.</li>
+<li>Located at the service — only one main bonding jumper per service.</li>
+<li>For a separately derived system, the system bonding jumper is installed at the source OR at the first disconnect — not both.</li>
+</ul>
+
+<h3>Separately derived systems ([[250.30]])</h3>
+<ul>
+<li>SDS (generator, isolation transformer, UPS with separate source): a system bonding jumper connects the grounded conductor to the EGC at either the source or the first disconnect — not both.</li>
+<li>Grounding electrode: use nearest effectively grounded building steel, nearest effectively grounded metal water pipe within 5 ft of entry, or any other electrode from 250.52(A).</li>
+<li>Equipment bonding jumper sized per Table 250.102(C)(1) based on derived phase conductors.</li>
+</ul>
+
+<h3>Buildings supplied by feeder ([[250.32]])</h3>
+<ul>
+<li>Building supplied by a feeder must have a grounding electrode system per 250.50 (or install a new one). NO separate grounding electrode is required if only one branch circuit supplies the building and the circuit includes an EGC.</li>
+<li>The neutral and EGC are kept separate at the second building — no neutral-to-ground bond there.</li>
+</ul>
+
+<h3>Grounding electrodes ([[250.52]], [[250.53]])</h3>
+<ul>
+<li>Electrodes permitted: metal underground water pipe in direct contact with earth for 10 ft or more; metal in-ground support structure (building steel, 10 ft min in earth or encased); concrete-encased electrode (Ufer) 20 ft of bare 4 AWG Cu or 1/2 in. rebar in 2 in. of concrete; ground ring of 20 ft of bare 2 AWG Cu; rod/pipe ≥8 ft; plate electrode ≥2 sq ft surface area.</li>
+<li>Rod spacing: where multiple rods, pipes, or plates are used, they must be at least 6 ft apart.</li>
+<li>Where the resistance of a single rod exceeds 25 ohms, a second electrode must be installed, at least 6 ft away.</li>
+</ul>
+
+<h3>GEC installation ([[250.64]])</h3>
+<ul>
+<li>Continuous (no splices except irreversible compression-type, exothermic, or listed splice bars).</li>
+<li>Protected from physical damage; where subject to damage, in RMC, IMC, RTRC-XW, EMT, PVC Sch 80, or cable armor.</li>
+<li>Fastened and supported at intervals not exceeding specified; metal enclosures bonded at both ends to prevent choke-coil effect.</li>
+<li>Aluminum GEC not permitted within 18 in. of earth; not permitted outdoors; not permitted in direct contact with masonry or where subject to corrosive conditions.</li>
+</ul>
+
+<h3>Bonding other enclosures ([[250.96]], [[250.97]])</h3>
+<ul>
+<li><b>Bonding ([[250.96]])</b>: metal raceways, cable trays, cable armor, enclosures must be bonded together and to the service equipment EGC. Nonconductive coatings (paint, lacquer, enamel) at threads/contact points of threaded connections must be removed or connections rendered conductive.</li>
+<li><b>Over 250 V to ground ([[250.97]])</b>: for circuits over 250 V to ground, metal raceway continuity ensured by bonding bushings, wedge connectors, or other means — not just standard locknuts, where ringing out of KO.</li>
+</ul>
+
+<h3>Equipment EGC for fixed vs. cord-plug ([[250.112]], [[250.114]], [[250.134]])</h3>
+<ul>
+<li><b>Fixed ([[250.112]])</b>: exposed non-current-carrying metal parts of fastened-in-place equipment are grounded (switchboards, generators, motor frames, lighting fixtures, etc.).</li>
+<li><b>Cord-and-plug ([[250.114]])</b>: in residential — refrigerators, freezers, A/C, clothes washers, dryers, dishwashers, kitchen waste disposer, information technology equipment, aquarium equipment, hand-held motor-operated tools, portable hand lamps. All in damp/wet locations.</li>
+</ul>
+
+<h3>EGC types ([[250.118]]) and identification ([[250.119]])</h3>
+<ul>
+<li><b>Types ([[250.118]])</b>: copper, aluminum, copper-clad aluminum; bus; RMC; IMC; EMT; LFMC (under 100 A and 6 ft total); FMC (under 20 A and 6 ft); AC; MC; mineral-insulated; electrically continuous metallic raceways; cable trays.</li>
+<li><b>Color ([[250.119]])</b>: wire-type EGC is bare, or if insulated, green or green with yellow stripes. For sizes larger than 6 AWG, may be re-identified at terminations with green marking tape.</li>
+</ul>
+
+<h3>Continuity in boxes ([[250.148]])</h3>
+<p>Where circuit conductors are spliced in a box or terminated on equipment within a box, all EGCs associated with the circuits are connected together within or to the box with devices suitable for the use. The EGC connects to a metal box with a machine screw not used for any other purpose or an approved listed grounding device. Device yokes with a direct metal-to-metal contact (per [[250.146]]) may provide this ground.</p>
+
+<div class="test"><b>For the test</b>Big ones: 250.6, 250.28, 250.52, 250.53 6 ft & 25 ohm, 250.64, 250.97, 250.118, 250.119.</div>`
     }
   ],
   questions: [
@@ -544,5 +623,17 @@
     { t: 'find', l: 'why', q: 'Find the 2026 NEC rule that states: "250.21 (C) Marking. Ungrounded systems shall be legibly marked “Caution: Ungrounded…"', c: ['250.21(C)', '250.54', '250.4', '250.66'], w: 'Auto-generated from Mike Holt Vol. 1 (250.21(C)).', r: '250.21(C)' },
     { t: 'find', l: 'why', q: 'Find the 2026 NEC rule that states: "Portable, Vehicle-Mounted, and _ Trailer-Mounted Generators. (A) Portable Generators. The…"', c: ['250.34', '250.176', '250.134', '250.92'], w: 'Auto-generated from Mike Holt Vol. 1 (250.34).', r: '250.34' },
     { t: 'find', l: 'why', q: 'Find the 2026 NEC rule that states: "Impedance Grounded Systems — 480 Volts to 1000 Volts. Impedance grounded systems in which…"', c: ['250.36', '250.166', '250.12', '250.20'], w: 'Auto-generated from Mike Holt Vol. 1 (250.36).', r: '250.36' },
+
+    { l: 'more250', q: 'The main bonding jumper for a grounded system is installed:', c: ['Only at the service', 'At every disconnect', 'At each electrode', 'Only at the main panel in dwellings'], w: '250.28.', r: '250.28' },
+    { l: 'more250', q: 'For a separately derived system, the system bonding jumper is installed:', c: ['At the source OR at the first disconnect — not both', 'Only at the source', 'Only at the first disconnect', 'At both source and disconnect'], w: '250.30(A).', r: '250.30' },
+    { l: 'more250', q: 'Where a single ground rod exceeds 25 ohms of resistance:', c: ['A second electrode must be installed at least 6 ft away', 'No action is required', 'Ten more rods must be added', 'The service must be relocated'], w: '250.53(A).', r: '250.53' },
+    { l: 'more250', q: 'Aluminum GEC is NOT permitted:', c: ['Within 18 in. of earth, outdoors, or in contact with masonry', 'In any location', 'In dry locations', 'Above 100 A services'], w: '250.64(A).', r: '250.64' },
+    { l: 'more250', q: 'For circuits over 250 V to ground, continuity of metal raceways where concentric or eccentric KOs are present requires:', c: ['Bonding bushings, wedge connectors, or other means', 'Only two locknuts', 'A bonding jumper of 6 AWG', 'No special action'], w: '250.97.', r: '250.97' },
+    { l: 'more250', q: 'Insulated wire-type EGCs sized 6 AWG and smaller must be:', c: ['Green or green with yellow stripes', 'White', 'Red', 'Gray'], w: '250.119.', r: '250.119' },
+    { l: 'more250', q: 'EGCs over 6 AWG may be re-identified at terminations with:', c: ['Green marking tape or paint', 'Brown tape', 'Red tape', 'Nothing — must be green insulated'], w: '250.119.', r: '250.119' },
+    { l: 'more250', q: 'Connection of EGCs by sheet-metal screws alone is:', c: ['Not permitted', 'Permitted', 'Permitted in dwellings', 'Permitted for 15/20 A'], w: '250.8(B).', r: '250.8' },
+    { l: 'more250', q: 'A ground clamp exposed to physical damage must be:', c: ['Enclosed in metal, wood, or equivalent protective covering', 'Always buried', 'Always in a concrete vault', 'Of brass only'], w: '250.10.', r: '250.10' },
+    { l: 'more250', q: 'A concrete-encased electrode (Ufer) uses at least:', c: ['20 ft of bare 4 AWG Cu or 1/2 in. rebar in 2 in. of concrete', '10 ft of 6 AWG', '8 ft rod', '6 AWG stranded'], w: '250.52(A)(3).', r: '250.52' },
+    { l: 'more250', q: 'Where a building is supplied by a single feeder with an EGC and only one branch circuit, a grounding electrode system at the second building is:', c: ['Not required', 'Always required', 'Required if dwelling only', 'Required if more than 60 A'], w: '250.32(A) Exception.', r: '250.32' },
   ]
 });

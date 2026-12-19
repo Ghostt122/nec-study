@@ -264,6 +264,37 @@
 <p class="dim small">Every rule below is the actual 2026 NEC text (verified against the book file). The code section button opens that page of your 2026 NEC.</p>
 <ul><li><b>Scope</b> [[406.1]]: Scope. This article covers the rating, type, and installa- tion of wiring devices.</li><li><b>Definition</b> [[406.2]]: Listing Requirements. Wiring devices shall be listed.</li></ul>
 <!--MH_RULES_END-->`
+    },
+    {
+      id: 'more2', title: 'More Art 250 — bonding piping, hazardous, over 250V, HC',
+      html: `
+<h3>Bonding piping & structural metal ([[250.104]])</h3>
+<ul>
+<li><b>Metal water piping system</b>: bonded to service equipment enclosure, grounded conductor at the service, grounding electrode conductor, or the one or more grounding electrodes. Bonding jumper sized per Table 250.102(C)(1) based on the largest ungrounded service conductor.</li>
+<li><b>Other metal piping (gas, etc.)</b>: bonded where likely to become energized. Bonding jumper sized per [[Table 250.122]] based on the circuit that might energize the piping.</li>
+<li><b>Exposed structural metal</b>: metal building framing that is interconnected, exposed, and likely to become energized shall be bonded.</li>
+</ul>
+<h3>Bonding at hazardous locations ([[250.100]])</h3>
+<p>Regardless of voltage, electrical continuity of normally non-current-carrying metal parts of equipment, raceways, and other enclosures in <b>any hazardous (classified) location</b> is ensured by bonding methods of 250.92(B) — <b>not just locknuts</b>.</p>
+
+<h3>Over 250 V to ground ([[250.97]])</h3>
+<p>For circuits >250 V to ground, electrical continuity of metal raceways and cables with metal sheaths that contain any conductor other than service conductors: assured by one or more of: bonding jumpers around standard locknut connections; bonding bushings; wedge connectors; or other listed devices. (A standard locknut by itself at a KO is not adequate.)</p>
+
+<h3>Grounded replacement of 2-wire receptacle ([[250.130(C)]])</h3>
+<p>Where replacing a receptacle at an existing ungrounded-outlet location where no EGC exists:</p>
+<ul>
+<li>Option 1: replace with non-grounding-type (2-wire).</li>
+<li>Option 2: replace with a GFCI and mark "No Equipment Ground."</li>
+<li>Option 3: replace with grounding-type (3-wire) but connect its EGC terminal to an EGC run to any accessible point on the grounding electrode system per 250.50, the equipment grounding terminal bar in the enclosure where the branch circuit originates, or the grounded service conductor within the service equipment.</li>
+</ul>
+
+<h3>Equipment bonded if cord-and-plug ([[250.114]])</h3>
+<p>Cord-and-plug connected equipment must have an EGC in the cord for: refrigerators, freezers, A/C; clothes washers, dryers, dishwashers; kitchen waste disposer; information technology equipment; aquarium equipment; hand-held motor-operated tools; portable hand lamps; equipment in wet/damp locations.</p>
+
+<h3>Health care bonding ([[517.13]] cross-ref)</h3>
+<p>In patient care spaces, branch circuits serving patient care rooms are installed in a metallic raceway or Type MC/AC cable with an outer metallic armor identified as an acceptable EGC. An insulated copper EGC is also run. Both provide redundant grounding paths.</p>
+
+<div class="test"><b>For the test</b>Metal water pipe Table 250.102(C)(1) ([[250.104(A)]]). Other piping Table 250.122 ([[250.104(B)]]). Haz loc per 250.92(B) ([[250.100]]).</div>`
     }
   ],
   questions: [
@@ -294,5 +325,11 @@
     { t: 'find', l: 'systems', q: 'Find the 2026 NEC rule that states: "250.21 (C) Marking. Ungrounded systems shall be legibly marked “Caution: Ungrounded…"', c: ['250.21(C)', '250.54', '250.4', '250.66'], w: 'Auto-generated from Mike Holt Vol. 1 (250.21(C)).', r: '250.21(C)' },
     { t: 'find', l: 'replace', q: 'Find the 2026 NEC rule on Scope: "This article covers the rating, type, and installa- tion of wiring devices"', c: ['406.1', '406.3', '406.12', '406.11'], w: 'Auto-generated from Mike Holt Vol. 1 (406.1).', r: '406.1' },
     { t: 'find', l: 'replace', q: 'Find the 2026 NEC rule on Listing Requirements: "Wiring devices shall be listed"', c: ['406.2', '406.1', '406.16', '406.40'], w: 'Auto-generated from Mike Holt Vol. 1 (406.2).', r: '406.2' },
+
+    { l: 'more2', q: 'A metal water piping system is bonded with a jumper sized per:', c: ['Table 250.102(C)(1), based on largest ungrounded service conductor', 'Table 250.122, based on OCPD', 'Table 310.16', 'Always 6 AWG'], w: '250.104(A).', r: '250.104' },
+    { l: 'more2', q: 'Other metal piping (e.g., gas) that might become energized is bonded with a jumper sized per:', c: ['Table 250.122, based on the circuit that might energize it', 'Table 250.102(C)(1)', 'Always 6 AWG', 'Table 310.16'], w: '250.104(B).', r: '250.104' },
+    { l: 'more2', q: 'In hazardous (classified) locations, bonding of metal parts must be assured by:', c: ['Methods of 250.92(B) — not relying on locknuts', 'Standard locknuts and bushings', 'Paint-type coatings', 'Nothing special'], w: '250.100.', r: '250.100' },
+    { l: 'more2', q: 'Replacing a 2-wire receptacle where no EGC exists may use a GFCI if:', c: ['Marked "No Equipment Ground"', 'It is labeled "GFCI"', 'It is red', 'It is a USB combo'], w: '250.130(C) via 406.4(D).', r: '250.130' },
+    { l: 'more2', q: 'A cord-connected refrigerator in a dwelling must have:', c: ['An equipment grounding conductor in the cord', 'A GFCI only', 'A double-insulated housing only', 'No grounding required'], w: '250.114(3).', r: '250.114' },
   ]
 });

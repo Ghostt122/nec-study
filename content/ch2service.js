@@ -197,6 +197,14 @@
 <li><b>Emergency disconnect for dwellings</b>: one- and two-family dwellings fed this way need an outdoor, readily accessible emergency disconnect on or within sight of the house, unless the service disconnect or the 225.31 disconnect already meets that. It's marked <b>EMERGENCY DISCONNECT</b>, white letters on red, at least ½ in. high ([[225.41]]).</li>
 <li>Overhead clearances for these conductors are in [[225.18]] and [[225.19]], and track the service clearances.</li>
 <li>Trees can't support overhead conductor spans ([[225.26]]). Raceways entering a building from outside must be sealed, including spare raceways ([[225.27]]).</li>
+<li><b>Open conductor spacings ([[225.14]])</b>: open conductors comply with Table 230.51(C) spacings. Open conductors of different circuits are kept separated.</li>
+<li><b>Supports over buildings ([[225.15]])</b>: outside branch-circuit and feeder conductors passing over a building must be securely supported.</li>
+<li><b>Masts ([[225.17]])</b>: only feeder or branch-circuit conductors specified in this section may attach to the mast; masts are installed per 230.28 construction rules.</li>
+<li><b>Overhead clearances ([[225.18]])</b>: 10 ft at the drip loop (≤150 V to ground), 12 ft over residential driveways (≤300 V), 15 ft over commercial drives/parking (>300 V), 18 ft over public streets/alleys/parking subject to truck traffic, 24.5 ft over railroad tracks.</li>
+<li><b>Clearances from buildings ([[225.19]])</b>: 3 ft from windows that open, doors, porches, and fire escapes; 8 ft above roofs (general), 3 ft from the sides of roofs over which conductors do not pass.</li>
+<li><b>Physical damage ([[225.20]])</b>: conductors within 8 ft of grade or exposed to damage are protected by RMC, IMC, Sch 80 PVC, EMT, RTRC-XW, or other approved means.</li>
+<li><b>Raceways on exteriors ([[225.22]])</b>: arranged to drain and listed for wet locations.</li>
+<li><b>Identification ([[225.37]])</b>: where a building has combinations of feeders, branch circuits, or services passing through or supplying it, a permanent plaque or directory at each disconnect location identifies all other sources and areas served.</li>
 </ul>
 <div class="job"><b>On the job</b>A feeder to a detached building needs an equipment grounding conductor run with it, so a 120/240 V feeder is four wires: two hots, neutral, and EGC. The neutral and ground stay separate at the second building, and that building gets its own grounding electrode system (not required if it's fed by only one branch circuit that includes an EGC). That's covered in the Grounding section ([[250.32]]).</div>
 <!--HOLT_FIGS_START-->
@@ -249,6 +257,26 @@
 <ul>
 <li>Energized parts enclosed or guarded ([[230.62]]). <b>Barriers</b> must keep you from touching uninsulated ungrounded service busbars or terminals while working on load terminations with the service disconnect open ([[230.62]](C)).</li>
 <li>The service OCPD is part of the service disconnect or <b>immediately adjacent</b> to it. With fuses, the disconnect goes <b>ahead</b> of the fuses ([[230.91]]).</li>
+</ul>
+<h3>Additional 230 rules</h3>
+<ul>
+<li><b>Conductors considered outside ([[230.6]])</b>: service conductors are considered outside a building when encased in at least 2 in. of concrete beneath the building, in conduit at least 18 in. under grade beneath the building, in a Type 2 vault, in RMC or IMC under at least 2 in. of concrete inside the building, or in a transformer/switchgear/switchboard vault.</li>
+<li><b>Other conductors ([[230.7]])</b>: non-service circuit conductors may not share a raceway or box with service conductors (exceptions for GECs and supply-side bonding jumpers).</li>
+<li><b>Clearances on buildings ([[230.9]])</b>: 3 ft from windows designed to open, doors, porches, fire escapes; vertical clearance above a window is OK.</li>
+<li><b>Attachment point ([[230.26]])</b>: never less than 10 ft above finished grade.</li>
+<li><b>Service masts ([[230.28]])</b>: only power service-drop or overhead service conductors may be attached to a service mast.</li>
+<li><b>Splices ([[230.33]])</b>: service conductors may be spliced using listed splicing devices or by clamped/bolted connections.</li>
+<li><b>Number of sets ([[230.40]])</b>: each service drop or service lateral supplies one set of service-entrance conductors (five exceptions, including multi-occupancy and separate buildings).</li>
+<li><b>SE sizing ([[230.42]])</b>: service-entrance conductors sized for continuous load + 125% continuous. 100% listed assemblies allowed.</li>
+<li><b>Mounting supports ([[230.51]])</b>: SE cable supported within 12 in. of service head and at intervals ≤30 in.</li>
+<li><b>Individual conductors entering ([[230.52]])</b>: enter through roof bushings or through the wall in a listed service head.</li>
+<li><b>Service heads ([[230.54]])</b>: at the point of connection to service-drop; above the attachment point when practicable, or within 24 in. if not.</li>
+<li><b>Marking ([[230.66]])</b>: service equipment marked suitable for use as service equipment, or suitable for use only as service equipment.</li>
+<li><b>Grouping ([[230.72]])</b>: 2-6 disconnects grouped; each marked with load served.</li>
+<li><b>Manually operable ([[230.76]])</b>: service disconnect either a manually operable switch/breaker, or power-operable with manual means.</li>
+<li><b>Rating ([[230.79]])</b>: minimum one 15 A for one 2-wire circuit; 30 A for two 2-wire circuits; 100 A 3-wire for one-family dwellings; 60 A for all others.</li>
+<li><b>Overload protection ([[230.90]])</b>: each ungrounded service conductor has overload protection.</li>
+<li><b>GFPE ([[230.95]])</b>: required for solidly grounded wye services >150 V to ground but ≤1000 V, with disconnect rated 1000 A or more. Max trip 1200 A; max time delay 1 second for ≥3000 A ground-fault current.</li>
 </ul>
 <h3>What can connect ahead of the service disconnect [[230.82]]</h3>
 <p>Only the listed items, such as cable limiters, <b>meters and meter sockets</b>, meter disconnects marked "METER DISCONNECT NOT SERVICE EQUIPMENT", meter-mounted transfer switches, instrument transformers, load management devices, splice devices per 230.46, surge arresters, <b>Type 1 SPDs</b>, and others in the list (including supply-side connections for power production sources).</p>`

@@ -43,6 +43,32 @@
 <li>Bonded: the conductive pool shell (concrete rebar tied together, or an 8 AWG copper grid on 12 in. × 12 in. spacing), perimeter surfaces, metal fittings, pump motors, underwater lights, metal fences and railings nearby, and other metal parts.</li>
 <li><b>Perimeter surface</b> (deck): bonded for <b>3 ft</b> beyond the inside wall, attached to the pool steel or grid at least at four points evenly spaced.</li>
 <li><b>Pool water</b>: if nothing bonded touches the water, install a corrosion-resistant conductive surface of at least <b>9 in²</b> in contact with the water ([[680.26(C)]]).</li>
+</ul>
+<h3>Other pool rules</h3>
+<ul>
+<li><b>Overhead conductor clearances ([[680.9]])</b>: see [[Table 680.9(A)]] — open service drops at least <b>22.5 ft</b> above the max water level if run over the pool. Supply conductors to the pool equipment cannot be run directly over a pool.</li>
+<li><b>Grounding and bonding ([[680.7]])</b>: in a corrosive environment or wet location, feeders and branch circuits for pool equipment are run with an insulated EGC. Metallic fittings and parts in contact with water are listed and identified for the use.</li>
+<li><b>Cord-and-plug equipment ([[680.8]])</b>: fixed or stationary equipment for a permanently installed pool (other than underwater luminaires) may be cord-and-plug connected if the cord is no longer than 3 ft, has an EGC, and ends in a grounding-type attachment plug.</li>
+<li><b>Pool pump motors ([[680.21]])</b>: wiring is RMC, IMC, PVC, or jacketed MC listed for pool use; flexible connections allowed within the last 6 ft to the motor. All 125 V and 250 V single-phase pool pump motors need GFCI, or higher-voltage pool motors use SPGFCI.</li>
+<li><b>Underwater luminaires ([[680.23]])</b>: supplied through a GFCI, max 15 V across to ground without a GFCI. Transformers for underwater luminaires must be listed specifically for pool use.</li>
+<li><b>Junction boxes ([[680.24]])</b>: deck boxes for underwater luminaires are listed for the use, mounted at least 4 in. above ground, 8 in. above water level, and 4 ft horizontally from the inside wall. Threaded entries for rigid conduit.</li>
+<li><b>Corrosive environments ([[680.14]])</b>: indoor pool rooms, pump rooms with pool chemicals — use RMC, PVC, RTRC, or jacketed MC listed for the environment.</li>
+<li><b>Pool heaters ([[680.10]])</b>: electric resistance heaters must be subdivided so no circuit draws more than 48 A and protected at not more than 60 A.</li>
+</ul>
+<h3>Spas, hot tubs, and hydromassage bathtubs (Parts IV & VII)</h3>
+<ul>
+<li><b>Spas/hot tubs outdoors ([[680.42]])</b>: comply with Parts I and II (pool rules) with exceptions. Bonding per 680.26 still applies.</li>
+<li><b>Spas/hot tubs indoors ([[680.43]])</b>: comply with Parts I and II with modifications: at least one receptacle on a general-purpose branch circuit 6–10 ft from the spa; GFCI required for all 125 V receptacles within 20 ft.</li>
+<li><b>GFCI for spas ([[680.44]])</b>: outlets supplying self-contained or packaged spas and hot tubs need GFCI except where the equipment includes an integral GFCI and is marked as such.</li>
+<li><b>Hydromassage bathtubs ([[680.70]], [[680.71]], [[680.72]])</b>: branch circuit serves no other load and has GFCI protection. All 125 V single-phase receptacles within 6 ft need GFCI. Metal piping systems and all grounded metal parts in contact with the water get bonded with a solid 8 AWG copper bonding conductor.</li>
+</ul>
+<h3>Storable pools and fountains (Parts III & V)</h3>
+<ul>
+<li><b>Storable pools ([[680.30]])</b>: generally portable pools ≤ 42 in. deep, or inflatable pools ≤ 42 in. deep.</li>
+<li><b>Storable pool pump ([[680.31]])</b>: cord-connected filter pumps have double insulation or equivalent, with an EGC inside the cord to ground non-current-carrying parts.</li>
+<li><b>Storable pool GFCI ([[680.32]])</b>: all electrical equipment (including power supply cord) used with storable pools needs GFCI.</li>
+<li><b>Storable pool receptacles ([[680.34]])</b>: receptacles cannot be less than <b>6 ft</b> from the inside wall of a storable pool.</li>
+<li><b>Fountains ([[680.50]], [[680.51]], [[680.52]])</b>: comply with Parts I and V. Fountain luminaires, submersible pumps, and submersible equipment are GFCI-protected. Junction boxes use the same deck-box rules as for underwater luminaires.</li>
 </ul>`
     },
     {
@@ -59,7 +85,21 @@
 <li>PV equipment and disconnects can't be installed in <b>bathrooms</b> ([[690.4(D)]]).</li>
 <li>Readily accessible PV DC circuits over <b>30 V</b> that aren't guarded go in MC cable, multiconductor jacketed cable, or raceway ([[690.31]]).</li>
 </ul>
-<div class="tip"><b>Example</b>Three strings in parallel, module Isc 10 A: max current = 3 × 10 × 1.25 = 37.5 A. Conductor ampacity ≥ 37.5 × 1.25 = 46.9 A.</div>`
+<div class="tip"><b>Example</b>Three strings in parallel, module Isc 10 A: max current = 3 × 10 × 1.25 = 37.5 A. Conductor ampacity ≥ 37.5 × 1.25 = 46.9 A.</div>
+<h3>PV overcurrent, grounding, and wiring</h3>
+<ul>
+<li><b>Overcurrent protection ([[690.9]])</b>: PV source and output circuits need OCPDs sized at 125% of max current. OCPDs rated for PV use are listed for DC.</li>
+<li><b>DC arc-fault ([[690.11]])</b>: PV systems with DC circuits operating at <b>80 V DC or more</b> between any two conductors need listed PV arc-fault protection.</li>
+<li><b>Isolation disconnects ([[690.15]])</b>: equipment-isolating disconnects for PV modules, inverters, and charge controllers must be installed so each piece of equipment can be isolated.</li>
+<li><b>Grounding configurations ([[690.41]])</b>: PV DC circuits may be ungrounded, functionally grounded (through the inverter), solidly grounded, or reference grounded. Each needs ground-fault protection.</li>
+<li><b>Equipment grounding ([[690.43]])</b>: all exposed non-current-carrying metal parts of modules, racking, and equipment are bonded to an EGC.</li>
+<li><b>EGC size ([[690.45]])</b>: sized per 250.122 based on the OCPD. For PV source circuits with no OCPD, size per 250.122 based on the short-circuit current multiplied by 125% (rounded to standard size).</li>
+<li><b>Grounding electrode system ([[690.47]])</b>: buildings or structures supporting PV systems use the premises’ existing grounding electrode system. Additional electrodes aren’t required for listed PV equipment.</li>
+<li><b>Wiring methods ([[690.31]])</b>: PV circuits must use wiring methods listed for the location and voltage. PV circuits inside a building, where not in metallic raceway or MC cable, must be in a metal enclosure from the point of penetration to the first readily accessible disconnect.</li>
+<li><b>Component interconnections ([[690.32]])</b>: fittings intended to be concealed at assembly and listed PV mating connectors are the two acceptable methods for junctions inside arrays.</li>
+<li><b>Mating connectors ([[690.33]])</b>: PV mating connectors must be polarized, no touchable live parts, listed as a set. You can’t mix one brand’s male with another’s female.</li>
+<li><b>Power source identification ([[690.56]])</b>: a permanent plaque at the service equipment identifies all PV sources and their disconnect locations.</li>
+</ul>`
     },
     {
       id: 'other', title: 'EV chargers, signs, welders, fire pumps',
@@ -71,6 +111,12 @@
 <li>Permanently connected EVSE needs a disconnect in a readily accessible location, lockable open; if remote, post a plaque on the charger showing where ([[625.43]]).</li>
 <li><b>Emergency shutoff</b> (other than one- and two-family dwellings): permanently connected EVSE needs a clearly identified emergency disconnect, readily accessible, at least <b>20 ft</b> and no more than <b>100 ft</b> from the equipment and in sight of it, marked "EVSE EMERGENCY DISCONNECT," manual reset ([[625.43(D)]]).</li>
 <li>All receptacles installed for EV charging need <b>GFCI</b> ([[625.54]]).</li>
+<li><b>Rating ([[625.42]])</b>: service, feeder, and branch-circuit supplying EVSE must be sized to supply the load. EVSE is a continuous load — size at 125%.</li>
+<li><b>Equipment connection ([[625.44]])</b>: fastened-in-place EVSE over 40 A or over 150 V to ground must be hardwired. Lower-rated EVSE may be cord-and-plug connected to a receptacle.</li>
+<li><b>Loss of primary source ([[625.46]])</b>: EVSE must stop charging if primary voltage is lost. Prevents back-feeding the utility during an outage.</li>
+<li><b>Indoor ventilation ([[625.52]])</b>: if EVs must be charged in enclosed indoor spaces and the EVSE is marked "Ventilation Required," a mechanical ventilation system is required sized per [[Table 625.52(B)]]. Most modern EVSE is marked ventilation NOT required.</li>
+<li><b>Cord sets ([[625.17]])</b>: EV cords are listed for EV use, with the correct voltage/current rating; max 25 ft overall unless listed for longer.</li>
+<li><b>Energized vehicle protection ([[625.60]])</b>: AC receptacles installed in EVs for wireless power or vehicle-to-X use are listed for the application.</li>
 </ul>
 <h3>Signs [[Art 600]]</h3>
 <ul>
@@ -89,6 +135,18 @@
 <li><b>No GFPE</b> (ground-fault protection of equipment) on any fire pump power circuit ([[695.7(G)]]).</li>
 <li>Wiring from the controller to the pump motor: RMC, IMC, EMT, LFMC, LFNC-B, listed MC with an impervious covering, or MI, with fittings listed for wet locations. No twist-on or insulation-piercing connectors at the motor ([[695.7(D)]]).</li>
 <li>A listed <b>SPD</b> goes in or on the fire pump controller (not required for diesel fire pumps) ([[695.15]]). Reconditioned fire pump controllers and transfer switches aren't allowed ([[695.3]]).</li>
+<li><b>No phase converters ([[695.5(C)]])</b>: phase converters shall not be used to supply power to a fire pump.</li>
+<li><b>Transformers ([[695.6]])</b>: where service voltage differs from the fire pump utilization voltage, dedicated fire pump transformers are required. Primary OCPD sized to carry locked-rotor current indefinitely.</li>
+<li><b>Equipment location ([[695.12]])</b>: fire pump controllers and transfer switches located as close as practicable to the fire pump motors. Protected from damage by splashing, flood, elevated as needed.</li>
+<li><b>Control wiring ([[695.14]])</b>: external control circuits (outside the fire pump room) arranged so failure (open, short, or ground fault) will not prevent the pump from running. Pressure-sensing lines use dual sensing lines or supervised circuits.</li>
+<li><b>Grounding and bonding ([[695.6(G)]])</b>: fire pump controller and motor equipment grounding conductor sized per 250.122 or per NFPA 20.</li>
+</ul>
+<h3>More Art 625 EV</h3>
+<ul>
+<li><b>Rating ([[625.42]])</b>: EVSE is a continuous load; branch circuit sized at 125%.</li>
+<li><b>Equipment connection ([[625.44]])</b>: EVSE >40 A or >150 V to ground must be hardwired.</li>
+<li><b>Loss of primary ([[625.46]])</b>: EVSE must stop charging if primary source voltage is lost.</li>
+<li><b>Ventilation ([[625.52]])</b>: if EVSE marked "Ventilation Required," mechanical ventilation per Table 625.52(B).</li>
 </ul>`
     },
     {
@@ -216,5 +274,34 @@
     { t: 'find', l: 'crane', q: 'Find the 2026 NEC rule on Collectors: "Collectors shall be designed so as to reduce to a minimum sparking between them and the…"', c: ['610.22', '610.31', '610.42', '610.43'], w: 'Auto-generated from the 2026 NEC (610.22).', r: '610.22' },
     { t: 'find', l: 'crane', q: 'Find the 2026 NEC rule on Feeders, Runway Conductors: "The runway supply conductors and main contact conductors of a crane or monorail shall be…"', c: ['610.41', '610.57', '610.32', '610.51'], w: 'Auto-generated from the 2026 NEC (610.41).', r: '610.41' },
     { t: 'find', l: 'crane', q: 'Find the 2026 NEC rule on Branch-Circuit Short-Circuit and Ground-Fault Protec- tion: "Branch circuits shall be protected in accordance with 610.42(A). Branch-circuit taps,…"', c: ['610.42', '610.51', '610.61', '610.33'], w: 'Auto-generated from the 2026 NEC (610.42).', r: '610.42' },
+
+    // Pools additions
+    { l: 'pools2', q: 'Overhead service drops over a pool must have a minimum clearance above the max water level of at least:', c: ['22.5 ft', '15 ft', '10 ft', '25 ft'], w: 'Table 680.9(A).', r: '680.9' },
+    { l: 'pools2', q: 'Pool pump motors must be wired with:', c: ['RMC, IMC, PVC, or jacketed MC listed for pool use (with 6 ft flex at the motor OK)', 'NM cable only', 'LFMC only', 'Any raceway'], w: '680.21.', r: '680.21' },
+    { l: 'pools2', q: 'A deck box (junction box) for an underwater pool luminaire must be at least:', c: ['4 ft horizontally from the inside wall, 4 in. above ground, 8 in. above water', 'At grade', '8 ft away', '2 ft from the wall'], w: '680.24.', r: '680.24' },
+    { l: 'pools2', q: 'In a hydromassage bathtub, the branch circuit must:', c: ['Serve no other load and have GFCI protection', 'Be 15 A minimum', 'Be shared with lighting', 'Have no overcurrent protection'], w: '680.71.', r: '680.71' },
+    { l: 'pools2', q: 'Receptacles cannot be located less than ___ from the inside wall of a storable pool.', c: ['6 ft', '10 ft', '3 ft', '20 ft'], w: '680.34.', r: '680.34' },
+    { l: 'pools2', q: 'A storable pool\'s cord-connected filter pump must have:', c: ['An approved system of double insulation or equivalent', 'An external GFCI only', 'A cord no longer than 3 ft', 'A grounding electrode'], w: '680.31.', r: '680.31' },
+    { l: 'pools2', q: 'Fountain submersible luminaires and pumps must be:', c: ['GFCI protected', 'SPGFCI protected only', 'Hardwired only', 'Fused only'], w: '680.51.', r: '680.51' },
+    { l: 'pools2', q: 'Fixed cord-and-plug equipment for a permanently installed pool (other than underwater lights) may use a cord no longer than:', c: ['3 ft', '6 ft', '10 ft', '25 ft'], w: '680.8.', r: '680.8' },
+
+    // PV additions
+    { l: 'pv', q: 'PV DC circuits operating at ___ or more between any two conductors need listed PV arc-fault protection.', c: ['80 V DC', '150 V DC', '120 V DC', '600 V DC'], w: '690.11.', r: '690.11' },
+    { l: 'pv', q: 'PV source and output circuits need OCPDs sized at:', c: ['125% of maximum current', '100% of nominal current', '156% of Isc', '80% of Imp'], w: '690.9.', r: '690.9' },
+    { l: 'pv', q: 'PV equipment grounding conductors are sized based on:', c: ['250.122 and the OCPD rating; for source circuits without OCPD, based on Isc × 125%', 'Always 10 AWG', 'Always 6 AWG', 'The utility connection'], w: '690.45.', r: '690.45' },
+    { l: 'pv', q: 'A permanent plaque at the service equipment for a PV system must identify:', c: ['All PV sources and their disconnect locations', 'The inverter brand only', 'The installer', 'Only the largest circuit'], w: '690.56 (refers to 705.10).', r: '690.56' },
+    { l: 'pv', q: 'PV mating connectors must be:', c: ['Listed as a set, polarized, with no touchable live parts', 'Universal brand interchangeable', 'Soldered', 'Mechanically identical only'], w: '690.33.', r: '690.33' },
+
+    // EV additions
+    { l: 'other', q: 'Permanently connected EVSE over 40 A or over 150 V to ground must be:', c: ['Hardwired (not cord-and-plug)', 'Cord-and-plug connected', 'On a GFPE breaker', 'Isolated from building ground'], w: '625.44.', r: '625.44' },
+    { l: 'other', q: 'EVSE must stop charging when:', c: ['Primary source voltage is lost', 'The EV battery is 50% charged', 'A GFCI trip resets', 'Nameplate current is reached'], w: '625.46.', r: '625.46' },
+    { l: 'other', q: 'Where a receptacle is installed for EV charging (other than cord sets on the EV):', c: ['It requires GFCI protection', 'It must be 20 A minimum', 'It must be on an isolated circuit', 'It needs SPGFCI only'], w: '625.54.', r: '625.54' },
+    { l: 'other', q: 'EVSE cord sets are limited to a max length of:', c: ['25 ft, unless listed for longer', '15 ft', '50 ft', '10 ft'], w: '625.17.', r: '625.17' },
+
+    { l: 'other', q: 'Phase converters may be used to supply power to a fire pump.', c: ['False', 'True', 'True in dwellings', 'True if listed'], w: '695.5(C) — not permitted.', r: '695.5' },
+    { l: 'other', q: 'Where the fire pump service voltage differs from utilization voltage:', c: ['Dedicated fire pump transformers are required, with primary OCPD sized for locked-rotor indefinitely', 'Standard distribution transformers may be used', 'No special transformer required', 'A buck-boost is sufficient'], w: '695.6.', r: '695.6' },
+    { l: 'other', q: 'Fire pump controllers and transfer switches must be located:', c: ['As close as practicable to the fire pump motors, protected from damage', 'In the main electrical room', 'Outdoors only', 'Any convenient location'], w: '695.12.', r: '695.12' },
+    { l: 'other', q: 'External control circuits for fire pumps extending outside the fire pump room must be arranged so that failure:', c: ['Will not prevent the pump from running (dual sensing lines or supervised circuits)', 'Alarms only', 'Shuts down the pump', 'Is ignored'], w: '695.14.', r: '695.14' },
+    { l: 'other', q: 'Reconditioned fire pump controllers or transfer switches are:', c: ['Not permitted to be installed', 'Permitted if marked', 'Permitted in commercial only', 'Permitted after retest'], w: '695.3.', r: '695.3' },
   ]
 });

@@ -21,6 +21,22 @@
 <tr><td>100</td><td>273</td><td>248</td><td>124</td></tr>
 </table></div>
 <div class="test"><b>Exam habit</b>Every motor question: open Table 430.250 (or 430.248), find the HP and voltage, and write down the FLC before doing anything else. The nameplate amps only matter for overloads.</div>
+<h3>Motor nameplate marking ([[430.7]])</h3>
+<p>Every motor must be marked with the manufacturer's name, rated volts and FLC, rated frequency and phases, full-load speed, temperature rise or insulation class with max ambient, time rating (5/15/30/60 min or continuous), rated HP (if ½ hp or more), <b>code letter</b> (locked-rotor kVA/HP), <b>design letter</b> (B, C, D, or E), and a serial number or identifier. Multispeed motors list FLC at each speed. The design and code letters matter because they drive how big the SCGF protection can be ([[Table 430.52(C)(1)]]).</p>
+<h3>Where motors go ([[430.14]], [[430.16]])</h3>
+<ul>
+<li><b>Ventilation and maintenance ([[430.14(A)]])</b>: adequate room to cool the motor and reach it for greasing bearings or changing brushes.</li>
+<li><b>Open motors ([[430.14(B)]])</b> with commutators or collector rings go where dust, flyings, and water will not foul them.</li>
+<li><b>Dust accumulations ([[430.16]])</b>: use totally enclosed motors that will not overheat where dust piles up.</li>
+<li><b>Protection against liquids ([[430.11]])</b>: guard or enclose windings and leads where oil or water can drip on them.</li>
+<li><b>Terminal housings ([[430.12]])</b>: metal and substantial; nonmetallic/noncombustible allowed in ordinary locations if there is an internal grounding means from frame to EGC.</li>
+</ul>
+<h3>Controller markings and wiring ([[430.8]], [[430.9]], [[430.10]])</h3>
+<ul>
+<li>A motor controller is marked with maker's name, voltage, current or HP rating, <b>short-circuit current rating (SCCR)</b>, and anything else needed to apply it ([[430.8]]). Exception: a general-use switch used as a controller doesn't need SCCR marking.</li>
+<li>Motor and controller terminals are marked or color-coded for proper connections ([[430.9(A)]]). Controller and control-device terminals connect with <b>copper</b> conductors unless marked otherwise ([[430.9(B)]]). Screw-type pressure terminals are torqued to the manufacturer's spec ([[430.9(C)]]).</li>
+<li>Controller enclosures aren't junction boxes or auxiliary gutters — feed-through or tap conductors need designs that provide room ([[430.10(A)]]). Wire-bending space at motor-controller terminals follows [[Table 430.10(B)]].</li>
+</ul>
 <!--HOLT_FIGS_START-->
 <h3>Illustrations (Mike Holt Vol. 1)</h3>
 <p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
@@ -66,6 +82,21 @@
 </table></div>
 <p>If that won't let the motor start, you may go up to <b>140%</b> (SF 1.15+ or 40°C rise) or <b>130%</b> (all others) ([[430.32(C)]]).</p>
 <div class="tip"><b>Example</b>Nameplate 32 A, SF 1.15: overload ≤ 32 × 1.25 = <b>40 A</b> (max 32 × 1.40 = 44.8 A if it won't start).</div>
+<h3>Duty-cycle motors ([[430.33]])</h3>
+<p>Motors used for intermittent, periodic, varying, or short-time duty may use smaller conductors and overloads than continuous-duty if the duty keeps them cool. Sized per [[Table 430.22(E)]] (percent of nameplate current for duty class). Common on cranes, elevators, and some pumps.</p>
+<h3>Feeder demand factor ([[430.26]])</h3>
+<p>Where motors run on a duty cycle or not all at once, the AHJ may allow a feeder sized less than 430.24 — but the feeder conductors must still carry the max load actually present at one time. This is not automatic; it needs AHJ sign-off.</p>
+<h3>Wound-rotor secondary ([[430.23]])</h3>
+<p>Secondary conductors between a wound-rotor motor and its controller: at least <b>125%</b> of secondary FLC for continuous duty, or the Table 430.22(E) percent for other duties. Controller-to-resistor conductors follow Table 430.23(C).</p>
+<h3>PFC capacitors on motor circuit ([[430.27]])</h3>
+<p>If power-factor correction capacitors are connected on the load side of the overloads, you have to adjust the overload setting to compensate. See [[460.9]] for capacitor conductor sizing when motor-mounted.</p>
+<h3>Other overload details</h3>
+<ul>
+<li><b>Overload relays ([[430.40]])</b> protecting a motor from overload also need separate SCGF protection — the relay is not a breaker.</li>
+<li><b>Number of overload units ([[430.37]])</b>: a 3-phase motor needs <b>3 overloads, one in each phase</b>. A 1-phase motor on a 2-wire grounded circuit needs 1 in the ungrounded conductor.</li>
+<li><b>Motor on a general-purpose branch circuit ([[430.42]])</b>: a motor of 1 HP or less, not permanently installed, that is cord-and-plug connected to a 15/20/30 A general-purpose branch circuit may share the circuit if the plug and cord provide the controller and overload.</li>
+<li><b>Automatic restart ([[430.43]])</b>: motors that would restart automatically after an overload trip aren't allowed where a sudden start could injure someone.</li>
+</ul>
 <!--HOLT_FIGS_START-->
 <h3>Illustrations (Mike Holt Vol. 1)</h3>
 <p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
@@ -119,27 +150,37 @@
       html: `
 <ul>
 <li><b>Controller disconnect</b>: each motor controller (starter) needs a disconnect located <b>in sight from</b> the controller ([[430.102(A)]]).</li>
-<li><b>Motor disconnect</b>: a disconnect must also be <b>in sight from the motor and the driven machinery</b>. The controller disconnect can serve if it's in sight of the motor ([[430.102(B)]]).</li>
-<li><b>Exception</b>: no motor-location disconnect is needed if the controller disconnect is <b>lockable open</b> (110.25) and either a disconnect at the motor is impracticable or increases hazards (big motors, VFD motors, submersibles, hazardous locations), or it's an industrial site with written safety procedures and qualified people.</li>
-<li>"In sight" = visible and within <b>50 ft</b> ([[110.29]]).</li>
-<li><b>Rating</b>: the disconnect must be rated at least <b>115% of the table FLC</b> ([[430.110(A)]]). A listed unfused motor-circuit switch rated in horsepower at least the motor HP may be less than 115%.</li>
-<li>At least one disconnect must be readily accessible ([[430.107]]).</li>
-<li><b>Operation</b>: it opens all ungrounded conductors, no pole can operate by itself, and it can't close automatically ([[430.103]]). It must plainly show <b>ON or OFF</b> ([[430.104]]).</li>
+<li><b>Motor disconnect</b>: a disconnect must also be <b>in sight from the motor and the driven machinery</b>. The controller disconnect can serve if it's in sight of the motor too ([[430.102(B)]]).</li>
+<li><b>Exception — "not in sight" is OK</b> where locating it in sight is impracticable or hazardous AND the controller disconnect is capable of being locked open, with the lock provision staying in place with or without the lock installed (per [[110.25]]) ([[430.102(B)]] Exception).</li>
+<li><b>Readily accessible ([[430.107]])</b>: at least one disconnecting means in the motor circuit must be readily accessible.</li>
+<li><b>Every disconnect</b> in the motor circuit (between feeder/branch-circuit origin and the motor) meets [[430.109]] (acceptable types) and [[430.110]] (current rating and interrupting capacity).</li>
+<li><b>Current rating ([[430.110(A)]])</b>: for 1000 V AC or 1500 V DC or less, the disconnect ampere rating is at least <b>115%</b> of motor FLC. Exception: a listed unfused motor-circuit switch with a HP rating at least the motor HP can be sized by HP only.</li>
+<li><b>Combination controller + disconnect ([[430.111]])</b>: a single switch or breaker can do both jobs if it opens all ungrounded conductors manually, is protected by an OCPD (a CB meets this itself), and is one of the listed types.</li>
+<li><b>Multiple power sources ([[430.113]])</b>: motors fed from more than one source (control + power, or VFD with bypass) need a disconnect from <b>each source</b>, immediately next to the equipment, with a permanent sign on each disconnect listing the other sources.</li>
+<li><b>Acceptable types ([[430.109]])</b>: listed motor-circuit switch rated in HP, molded-case circuit breaker, molded-case switch, instantaneous-trip CB, self-protected combination controller, manual motor controller marked "Suitable as Motor Disconnect," listed snap switch (for 2 HP or less, 300 V or less), or listed unit switch (stationary motors ⅛ HP or less).</li>
+<li><b>Cord-and-plug ([[430.109(F)]])</b>: for a plug-connected portable motor up to 2 HP (or stationary up to ⅛ HP), the plug and receptacle are an acceptable disconnect.</li>
 </ul>
-<h3>What can be the disconnect [[430.109]]</h3>
-<ul>
-<li>Normally: a listed horsepower-rated motor-circuit switch, a listed molded case circuit breaker, a listed molded case switch, or other listed devices in 430.109(A).</li>
-<li><b>⅛ hp or less</b> (stationary): the branch-circuit breaker or fuse can be the disconnect ([[430.109(B)]]).</li>
-<li><b>2 hp or less, 300 V or less</b>: a general-use switch rated at least <b>twice</b> the motor FLC, or an AC-only snap switch where the motor FLC is not more than <b>80%</b> of the switch rating.</li>
-</ul>
-<div class="job"><b>On the job</b>That's why every rooftop unit and exhaust fan has a "local disconnect" right next to it: lockout at the machine where you can see it.</div>
+<h3>Speed limitation ([[430.89]])</h3>
+<p>Separately excited DC motors, series motors, and motor-generators that could overspeed if the load fails need a <b>speed-limiting device</b> (overspeed trip, mechanical governor, or equivalent).</p>
+<div class="job"><b>Field tips</b>• HP-rated safety switches (DU/HU series) are the usual way to meet "in sight from motor." Mount within 50 ft and visible.<br>• For a VFD with a bypass contactor, 430.113 means you need a disconnect for the VFD power AND the bypass source — both labeled on each other.<br>• "Lockable" means the lock provision itself stays attached with or without a padlock (110.25).</div>
 <!--HOLT_FIGS_START-->
 <h3>Illustrations (Mike Holt Vol. 1)</h3>
 <p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+[[fig:430-20]]
+[[fig:430-21]]
+[[fig:430-22]]
+[[fig:430-23]]
+[[fig:430-24]]
 [[fig:430-30]]
 [[fig:430-31]]
 [[fig:430-32]]
 [[fig:430-33]]
+[[fig:430-35]]
+[[fig:430-36]]
+[[fig:430-37]]
+[[fig:430-38]]
+[[fig:430-39]]
+[[fig:430-40]]
 <!--HOLT_FIGS_END-->`
     },
     {
@@ -180,45 +221,60 @@
     },
     {
       id: 'gen', title: 'Generators and transformers (445, 450)', html: `
-<h3>Generators [[Art 445]]</h3>
+<h3>Generators ([[Art 445]])</h3>
 <ul>
-<li>Conductors from the generator terminals to the first overcurrent device: at least <b>115%</b> of the nameplate current ([[445.13]]).</li>
-<li>Portable generators that only supply their own receptacles and equipment don't need a ground rod, if equipment and receptacle grounds bond to the frame ([[250.34(A)]]).</li>
-<li><b>Disconnect</b>: generators (other than cord-and-plug portable ones) need a disconnect that opens all ungrounded conductors and is lockable open. It may be inside the generator behind a cover, with a label saying where ([[445.18]]).</li>
-<li><b>Emergency shutdown</b>: generators need a way to shut down the engine that requires a mechanical reset. Outside dwellings, generators over <b>15 kW</b> need a <b>remote</b> shutdown, readily accessible, outside the equipment room or on the generator enclosure, marked "Generator Emergency Shutdown" ([[445.19]]).</li>
-<li><b>GFCI</b>: 125 V, 15 and 20 A receptacles on portable generators 15 kW or smaller need GFCI built in ([[445.20]]).</li>
+<li><b>Scope ([[445.1]])</b>: covers generator installation, including portable, vehicle-mounted, and standby.</li>
+<li><b>Markings ([[445.11]])</b>: each generator gets a nameplate: name, rated frequency, phases, voltage, insulation class, time rating, rated RPM, rated power factor, rated kVA or kW, rated amps, ambient temp, rated temperature rise.</li>
+<li><b>Overcurrent ([[445.13]])</b>: generator conductors sized at least <b>115% of nameplate FLC</b>. Overcurrent protection at the generator or load side. For a generator used only on standby or with a transfer switch, the OCPD may be at the transfer switch instead.</li>
+<li><b>Disconnecting means ([[445.18]])</b>: a disconnect that opens all ungrounded conductors, in sight from the generator or lockable per 110.25.</li>
+<li><b>Emergency shutdown ([>1000 V generators] [[445.19]])</b>: push-button that shuts the engine down, outside the equipment room (prime mover emergency stop).</li>
+<li><b>Grounding ([[445.20]])</b>: a portable or vehicle-mounted generator supplying only cord-and-plug equipment mounted on it doesn't need its frame bonded to a grounding electrode. A separately derived system generator is grounded per 250.30.</li>
 </ul>
-<h3>Transformers [[Art 450]]</h3>
+<h3>Transformers ([[Art 450]])</h3>
 <ul>
-<li><b>Overcurrent protection</b> (1000 V or less), [[Table 450.5(B)]]:
-  <ul><li><b>Primary only</b>: primary OCPD ≤ <b>125%</b> of rated primary current (9 A or more; next standard size up allowed). No secondary protection required by this table.</li>
-  <li><b>Primary and secondary</b>: primary ≤ <b>250%</b>, secondary ≤ <b>125%</b> (9 A or more).</li></ul></li>
-<li>Remember the secondary conductors still need protection per 240.21(C), and the panel they feed per 408.36.</li>
-<li><b>Ventilation</b>: don't block vent openings, and keep the clearances marked on the transformer. Flat, readily accessible tops must be marked to prohibit storage ([[450.11]]).</li>
-<li><b>Working space</b> in front of the transformer follows [[110.26]], like any other equipment that may be worked on while energized.</li>
-<li><b>Dry-types indoors</b>: 112½ kVA or less: 12 in. from combustibles (unless a barrier, or 1000 V or less and completely enclosed except vents). Over 112½ kVA: a 1-hour fire-rated transformer room, unless Class 155 or higher insulation and either a barrier or 6 ft horizontal and 12 ft vertical separation, or completely enclosed except vents ([[450.21]]).</li>
-<li><b>Accessible</b>: readily accessible to qualified people, except dry-types 1000 V or less on walls, columns, or structures, and small dry-types (50 kVA or less) in hollow spaces that meet ventilation rules ([[450.15]]).</li>
-<li><b>Disconnect</b>: within sight of the transformer, or remote if lockable and its location is marked on the transformer ([[450.16]]).</li>
-<li>A transformer creates a <b>separately derived system</b>: system bonding jumper and grounding electrode per [[250.30]].</li>
+<li><b>Scope ([[450.1]])</b>: transformers 600 V and under come in dry, oil, less-flammable liquid, and non-flammable fluid types. Signaling transformers and small current transformers are covered elsewhere.</li>
+<li><b>Overcurrent protection ([[450.5]]) — 2026 renumber</b>: the 2026 NEC moved the transformer OCPD table from 450.3 to <b>450.5</b>. [[Table 450.5(A)]] covers transformers <b>over 1000 V</b>, [[Table 450.5(B)]] covers transformers <b>1000 V or less</b>. Primary-only protection or primary + secondary protection, with different max percentages. Common 1000 V-and-less numbers (primary only, currents 9 A and more): <b>125%</b> of primary current, next standard size up if 125% doesn't match. With primary and secondary protection: primary up to <b>250%</b> of primary current, secondary at <b>125%</b> of secondary current.</li>
+<li><b>Reconditioned ([[450.3]])</b>: in the 2026 NEC, 450.3 is now "Reconditioned Equipment" (reserved).</li>
+<li><b>Interconnection ([[450.4]])</b>: each transformer complies individually unless designed to operate together as one unit.</li>
+<li><b>Parallel operation ([[450.9]])</b>: allowed if OCPD on each meets 450.5(A) or (B).</li>
+<li><b>Guarding ([[450.10]])</b>: mechanical protection; cases/enclosures; live parts over 50 V guarded; marking.</li>
+<li><b>Ventilation ([[450.11]])</b>: must dispose of full-load heat losses; openings may not be blocked.</li>
+<li><b>Marking ([[450.13]])</b>: nameplate with maker, kVA, frequency, voltage, current, impedance (for 25 kVA and up), insulation system/temperature rise.</li>
+<li><b>Terminal wiring space ([[450.14]])</b>: wire-bending space per [[312.9]].</li>
+<li><b>Accessibility ([[450.15]])</b>: all transformers and vaults readily accessible to qualified persons for inspection and maintenance. Dry-type up to 1000 V may be in the open on walls/columns/structures.</li>
+<li><b>Dry-type indoors ([[450.21]])</b>: 112½ kVA or less needs 12 in. separation from combustibles unless barriered. Over 112½ kVA needs a 1-hour fire-rated vault or be listed for installation in the open.</li>
+<li><b>Dry-type outdoors ([[450.22]])</b>: enclosed in weatherproof enclosures.</li>
+<li><b>Oil-insulated transformers ([[450.26]], [[450.27]])</b>: indoors generally need a vault; outdoor installations need safeguards against fire spread to buildings.</li>
 </ul>
-<div class="tip"><b>Transformer current</b>Three-phase: I = kVA × 1000 ÷ (V × 1.732). A 75 kVA, 480 V primary: 75,000 ÷ (480 × 1.732) = 90.2 A. Primary-only protection at 125% = 112.8 A, so use a 125 A breaker (next standard size).</div>
+<h3>Transformer vault rules (Part III)</h3>
+<ul>
+<li><b>Location ([[450.41]])</b>: ventilated to the outside air.</li>
+<li><b>Walls, roofs, floors ([[450.42]])</b>: <b>3-hour fire resistance</b>; floors in contact with earth at least <b>4 in.</b> concrete.</li>
+<li><b>Doorways ([[450.43]])</b>: tight-fitting door with <b>3-hour fire rating</b>, personnel door sill at least 4 in. above floor, panic hardware.</li>
+<li><b>Ventilation ([[450.45]])</b>: far from doors/windows/combustibles; natural ventilation needs openings in opposite walls.</li>
+<li><b>Drainage ([[450.46]])</b>: vaults with more than 100 kVA get a drain for oil or water.</li>
+<li><b>Water pipes ([[450.47]])</b>: no foreign piping through the vault (except for fire protection or transformer cooling).</li>
+</ul>
+<h3>Capacitors ([[Art 460]])</h3>
+<ul>
+<li><b>Discharge ([[460.6]])</b>: capacitors have a means to discharge residual voltage to <b>50 V or less within 1 minute</b> after disconnection. The discharge circuit is permanently connected or auto-switched on at disconnect.</li>
+<li><b>Conductor ampacity ([[460.8]])</b>: at least <b>135% of capacitor rated current</b>. If the capacitor connects to motor terminals or motor-circuit conductors, the conductors are at least ⅓ the motor circuit conductor ampacity and never less than 135% of capacitor current.</li>
+<li><b>Overcurrent ([[460.8(B)]])</b>: a separate OCPD in each ungrounded conductor; rating as low as practical with capacitor inrush.</li>
+<li><b>Disconnecting means ([[460.10]])</b>: in each ungrounded conductor, opens all simultaneously; rated at least 135% of capacitor current. May be used as a regular operating disconnect.</li>
+<li><b>Grounding ([[460.12]])</b>: capacitor cases bonded to the EGC. Exception: insulated capacitor banks mounted on structures operating above ground potential.</li>
+<li><b>Marking ([[460.13]])</b>: maker, voltage, frequency, kvar/VA, insulation class.</li>
+</ul>
 <!--HOLT_FIGS_START-->
 <h3>Illustrations (Mike Holt Vol. 1)</h3>
-<p class="dim small">Diagrams from the 2020 edition. Where the 2026 NEC renumbered a section, each figure shows its 2026 section button plus a note.</p>
+<p class="dim small">Diagrams from the 2020 edition.</p>
 [[fig:445-1]]
 [[fig:445-2]]
-[[fig:445-3]]
 [[fig:450-1]]
 [[fig:450-2]]
 [[fig:450-3]]
-[[fig:445-4]]
-[[fig:445-5]]
-<!--HOLT_FIGS_END-->
-<!--MH_RULES_START-->
-<h3>More 2026 NEC rules (verified from the book, with Mike Holt labels)</h3>
-<p class="dim small">Every rule below is the actual 2026 NEC text (verified against the book file). The code section button opens that page of your 2026 NEC.</p>
-<ul><li><b>Scope</b> [[445.1]]: Scope. This article contains installation and other requirements for generators.</li><li><b>Marking</b> [[445.11]]: Marking. (A) General. (1) Nameplate. Each generator shall be provided with an accessible nameplate providing the following: (1) Manufacturer's name (2) Rated frequency (3) Number of phases if ac (4) Rating in kilowatts or kilovoltamperes (5) Power factor (6) Normal volts and…</li></ul>
-<!--MH_RULES_END-->`
+[[fig:450-4]]
+[[fig:450-5]]
+<!--HOLT_FIGS_END-->`
     },
     {
       id: 'batt', title: 'Stationary batteries (480)', html: `
@@ -280,6 +336,28 @@
 [[fig:430-39]]
 [[fig:430-40]]
 <!--HOLT_FIGS_END-->`
+    },
+    {
+      id: 'vfd', title: 'Adjustable-speed drives / VFDs (Art 430 Part X)',
+      html: `
+<p>Article 430 Part X ([[430.120]] through [[430.130]]) handles VFDs (variable frequency drives) and other power-conversion equipment driving motors. Part I–IX rules still apply unless Part X modifies them.</p>
+<h3>General ([[430.120]])</h3>
+<p>The install rules of Article 430 Part I through Part IX apply unless modified by Part X. Power conversion equipment used in adjustable-speed drive systems must comply with Part X for any input or output rated as specified in 430.120.</p>
+<h3>Conductor sizing ([[430.122]])</h3>
+<ul>
+<li><b>Branch/feeder conductors to the drive</b>: at least <b>125% of the drive’s rated input current</b> (not motor FLC). Harmonics push input current up, so you size to the drive’s input rating.</li>
+<li><b>Output conductors from drive to motor</b>: at least 125% of motor FLC per 430.22, unless the drive’s listing says otherwise.</li>
+<li><b>Bypass circuit conductors</b>: sized per 430.22 (125% of FLC) because the motor runs across the line in bypass.</li>
+</ul>
+<h3>Overload protection ([[430.124]])</h3>
+<p>Motor overload protection is still required. If the drive is marked that overload protection is included, no separate overload. If not, overload per 430.32. A bypass circuit gets its own overload on the bypass leg.</p>
+<h3>Disconnecting means ([[430.128]])</h3>
+<p>Disconnect allowed on the drive’s incoming line, rated at least <b>115%</b> of the drive’s rated input current.</p>
+<h3>Branch-circuit SCGF protection ([[430.130]])</h3>
+<p>SCGF device protects the circuit. Follow the drive’s listing for maximum acceptable protective device rating.</p>
+<div class="test"><b>Exam traps</b>• VFD input conductors use <b>125% of drive input current</b>, not motor FLC ([[430.122]]).<br>• VFD disconnect is <b>115% of drive input current</b> ([[430.128]]).<br>• For a bypass circuit, treat conductors like a regular across-the-line motor circuit.</div>
+<h3>Reconditioned motors/controllers ([[430.3]])</h3>
+<p>Reconditioning is allowed unless prohibited elsewhere. Reconditioned equipment is listed or field-labeled as reconditioned.</p>`
     }
   ],
   questions: [
@@ -287,6 +365,54 @@
     { l: 'controllers', q: 'A motor controller (not a breaker or molded case switch) must have a horsepower rating:', c: ['Not lower than the motor’s hp at the application voltage', 'At least 125% of FLC', 'At least 2 hp', 'Equal to the overload setting'], w: '430.83(A)(1).', r: '430.83(A)' },
     { l: 'controllers', q: 'Can an inverse time circuit breaker serve as a motor controller?', c: ['Yes, for all motors', 'No', 'Only under 2 hp', 'Only for dc motors'], w: '430.83(A)(2).', r: '430.83(A)' },
     { l: 'controllers', q: 'Must a motor controller open all conductors to the motor?', c: ['No, unless it is also the disconnecting means', 'Yes, always', 'Only the neutral', 'Only for 3-phase'], w: '430.84.', r: '430.84' },
+
+    // Motor nameplate + location + control circuit additions
+    { l: 'flc', q: 'A motor nameplate must include all of the following EXCEPT:', c: ['The maximum conduit fill', 'Rated volts and FLC', 'Design letter and code letter', 'Time rating'], w: '430.7 lists maker, volts/FLC, speed, HP, time rating, code/design letter, etc. Conduit fill is not a motor marking.', r: '430.7' },
+    { l: 'flc', q: 'The motor code letter on the nameplate tells you about:', c: ['Locked-rotor kVA per horsepower', 'Horsepower of the motor', 'Service factor', 'Insulation class'], w: '430.7(B). Code letter drives 430.52(C) SCGF sizing.', r: '430.7' },
+    { l: 'flc', q: 'A motor controller marking must include which of the following:', c: ['Short-circuit current rating', 'HP of the overload', 'Date of manufacture', 'Max ambient temp only'], w: '430.8: includes maker, voltage, current/HP, SCCR.', r: '430.8' },
+    { l: 'flc', q: 'Motor controller terminals are connected with ___ conductors unless identified for other materials.', c: ['Copper', 'Aluminum', 'Any approved metal', 'Copper-clad only'], w: '430.9(B).', r: '430.9' },
+    { l: 'flc', q: 'May a motor controller enclosure be used as a junction box for feed-through conductors?', c: ['Only if specifically designed with adequate space', 'Always', 'Never', 'Only in dwellings'], w: '430.10(A).', r: '430.10' },
+    { l: 'flc', q: 'Motor terminal housings must be:', c: ['Metal and substantial, with an exception for ordinary nonmetallic noncombustible with internal grounding', 'Plastic only', 'Insulated', 'Fire rated'], w: '430.12(A).', r: '430.12' },
+    { l: 'flc', q: 'Open motors with commutators or collector rings must be located:', c: ['Away from exposure to dust, flyings, or water', 'Within 25 ft of the disconnect', 'In a vault', 'In an ESS'], w: '430.14(B).', r: '430.14' },
+    { l: 'flc', q: 'In locations where dust collects on motors enough to cause overheating, you must use:', c: ['Totally enclosed motors that do not overheat', 'Open drip proof motors', 'Nema 3R enclosures', 'Variable frequency drives'], w: '430.16.', r: '430.16' },
+
+    // Duty cycle / overload additions
+    { l: 'conductors', q: 'A three-phase motor using overload relays (not fuses) requires overload units:', c: ['One in each phase (3 total)', 'One total', 'Two in series', 'Six, two per phase'], w: '430.37.', r: '430.37' },
+    { l: 'conductors', q: 'Wound-rotor secondary conductors between the motor and controller are sized at:', c: ['At least 125% of secondary FLC for continuous duty', 'At least 100% of primary FLC', 'At least 50% of secondary FLC', 'Whatever the controller specifies'], w: '430.23.', r: '430.23' },
+    { l: 'conductors', q: 'Power-factor correction capacitors on the load side of overloads require:', c: ['Adjusting the overload setting', 'Doubling the overload setting', 'Removing the overload', 'Grounding the neutral twice'], w: '430.27.', r: '430.27' },
+    { l: 'conductors', q: 'Automatic restarting of motors is not allowed where:', c: ['A sudden start could cause injury', 'Over 480 V', 'Above 100 HP', 'In commercial buildings'], w: '430.43.', r: '430.43' },
+
+    // Disconnect additions
+    { l: 'disconnect', q: 'At least one of the motor disconnecting means must be:', c: ['Readily accessible', 'At eye level', 'Lockable only', 'Fused'], w: '430.107.', r: '430.107' },
+    { l: 'disconnect', q: 'A motor circuit disconnect rated 1000 V or less needs a current rating of at least ___ of motor FLC.', c: ['115%', '100%', '125%', '80%'], w: '430.110(A).', r: '430.110' },
+    { l: 'disconnect', q: 'Motor equipment fed from more than one source requires:', c: ['A disconnect from each source, adjacent to the equipment, with signs pointing to the others', 'A single master disconnect', 'A GFCI', 'A ground-fault protection device'], w: '430.113.', r: '430.113' },
+    { l: 'disconnect', q: 'For a cord-and-plug connected motor up to 2 HP:', c: ['The plug and receptacle may serve as the disconnect', 'A separate switch is required', 'A breaker is required', 'A fused disconnect is required'], w: '430.109(F).', r: '430.109' },
+    { l: 'disconnect', q: 'Separately excited DC motors, series motors, and motor-generators that could overspeed need:', c: ['A speed-limiting device', 'A current limiter', 'A GFCI', 'An arc-flash label'], w: '430.89.', r: '430.89' },
+    { l: 'disconnect', q: 'When may the motor disconnect be located out of sight of the motor?', c: ['When locating it in sight is impracticable and the controller disconnect is lockable open', 'Any time the controller is less than 10 ft away', 'Any time for 3-phase motors', 'Only in dwellings'], w: '430.102(B) Exception.', r: '430.102(B)' },
+
+    // Controllers additions
+    { l: 'controllers', q: 'A motor controller must be able to:', c: ['Start and stop the motor and interrupt locked-rotor current', 'Carry 300% of FLC continuously', 'Trip on short circuit', 'Reset automatically'], w: '430.82(A).', r: '430.82' },
+    { l: 'controllers', q: 'A ground fault in a grounded control circuit must not:', c: ['Start the motor or bypass safety shutdowns', 'Open the motor overloads', 'De-energize the lighting', 'Affect the main breaker'], w: '430.74.', r: '430.74' },
+    { l: 'controllers', q: 'An MCC main bus overcurrent device must be rated:', c: ['Not more than the MCC rating', 'Exactly 125% of the largest motor', 'The full feeder capacity', '2000 A'], w: '430.94.', r: '430.94' },
+    { l: 'controllers', q: 'MCCs carry an SCCR marking that:', c: ['Must not be exceeded by the available fault current', 'Is a suggestion only', 'Equals the main breaker trip', 'Applies to individual starters only'], w: '430.99 and 110.9.', r: '430.99' },
+
+    // VFD questions
+    { l: 'vfd', q: 'Branch-circuit conductors to the input of a VFD are sized at least:', c: ['125% of the drive input current', '125% of the motor FLC', '100% of the drive output', '80% of the drive input'], w: '430.122(A).', r: '430.122' },
+    { l: 'vfd', q: 'A VFD disconnect in the incoming line is sized at least:', c: ['115% of the drive input current', '125% of motor FLC', '100% of output', '150% of input'], w: '430.128.', r: '430.128' },
+    { l: 'vfd', q: 'If a VFD is marked that motor overload protection is included:', c: ['No additional overload is required', 'A separate overload is still required', 'Only short-circuit protection is removed', 'The motor must still be sized at 125%'], w: '430.124(A).', r: '430.124' },
+    { l: 'vfd', q: 'For a VFD with a bypass contactor, bypass-circuit conductors are sized:', c: ['Per 430.22 (125% of motor FLC), like an across-the-line motor', 'Per 430.122 (125% of drive input)', '100% of FLC', 'Per manufacturer only'], w: '430.122(A) excludes bypass circuits.', r: '430.122' },
+
+    // Generators / transformers / vaults
+    { l: 'gen', q: 'Generator conductors must have an ampacity of at least:', c: ['115% of the nameplate current', '125% of the nameplate current', '100%', '150%'], w: '445.13.', r: '445.13' },
+    { l: 'gen', q: 'In the 2026 NEC, the transformer overcurrent protection tables moved from 450.3 to:', c: ['450.5', '450.4', '450.6', '450.7'], w: '2026 renumber: 450.5(A) over 1000 V; 450.5(B) 1000 V and less.', r: '450.5' },
+    { l: 'gen', q: 'Dry-type transformers over 112½ kVA installed indoors generally require:', c: ['A fire-rated vault or be listed for installation in the open', 'A metal enclosure only', 'Outdoor location', 'Being placed above a drop ceiling'], w: '450.21(B).', r: '450.21' },
+    { l: 'gen', q: 'Transformer vault walls and roof must have a minimum fire resistance of:', c: ['3 hours', '1 hour', '2 hours', '4 hours'], w: '450.42.', r: '450.42' },
+    { l: 'gen', q: 'Transformer vaults containing more than 100 kVA must have:', c: ['A drain, where practicable', 'A steam pipe', 'An HVAC duct', 'A floor-mounted camera'], w: '450.46.', r: '450.46' },
+    { l: 'gen', q: 'Foreign piping (water/HVAC) may enter a transformer vault:', c: ['No, except piping for vault fire protection or transformer cooling', 'Yes if insulated', 'Yes if over 10 ft', 'Yes in commercial buildings'], w: '450.47.', r: '450.47' },
+    { l: 'gen', q: 'Capacitors must discharge residual voltage to:', c: ['50 V or less within 1 minute of disconnect', '30 V or less in 5 minutes', '0 V immediately', '120 V in 1 hour'], w: '460.6(A).', r: '460.6' },
+    { l: 'gen', q: 'Capacitor circuit conductors must have an ampacity of at least:', c: ['135% of capacitor rated current', '125%', '100%', '200%'], w: '460.8.', r: '460.8' },
+    { l: 'gen', q: 'Capacitor disconnects must be rated at least:', c: ['135% of capacitor current, opening all ungrounded conductors', '100% of capacitor current', '80% of nameplate', '2x the rated voltage'], w: '460.10.', r: '460.10' },
+
     { l: 'controllers', q: 'If a motor control circuit has its own separate disconnect, it must be:', c: ['Immediately adjacent to the motor disconnect', 'Within 50 ft', 'In the control room', 'Anywhere in sight'], w: '430.75(A).', r: '430.75(A)' },
     { l: 'controllers', q: 'How many of a motor’s disconnecting means must be readily accessible?', c: ['At least one', 'All of them', 'None', 'Only the one at the motor'], w: '430.107.', r: '430.107' },
     { l: 'controllers', q: 'Motor feeder OCPD: not greater than the largest motor branch device plus:', c: ['The sum of the FLCs of the other motors', '125% of the other motors', 'The sum of the other motor breakers', '250% of the largest FLC'], w: '430.62(A).', r: '430.62(A)' },

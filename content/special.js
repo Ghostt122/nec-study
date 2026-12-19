@@ -99,6 +99,25 @@
 <li>Not smaller than <b>14 AWG</b>, and it doesn't have to be larger than <b>6 AWG</b>.</li>
 <li>As short as practicable; in one- and two-family dwellings, not over <b>20 ft</b>.</li>
 </ul>`
+    },
+    {
+      id: 'ag', title: 'Agricultural buildings (Article 547)',
+      html: `
+<p>Article 547 covers agricultural buildings, where excessive dust, water, or corrosive atmospheres exist (chicken coops, hog barns, dairies).</p>
+<h3>General</h3>
+<ul>
+<li><b>Other articles ([[547.5]])</b>: for buildings without the Art 547 conditions, apply the normal Chapter 3 wiring methods.</li>
+<li><b>Wiring methods ([[547.20]])</b>: limited to jacketed Type MC, PVC, LFNC, LFMC, RTRC, copper SNM, copper NMC, PVC (Sch 40 or 80), and listed electrical metallic tubing in corrosive atmospheres only when of corrosion-resistant material. All boxes, fittings, and enclosures must be identified for the location (wet, dust, corrosive).</li>
+<li><b>Motors ([[547.30]])</b>: motors and other rotating electrical machinery must be totally enclosed or designed to minimize entrance of dust, moisture, or corrosive particles.</li>
+<li><b>Supply from distribution point ([[547.40]])</b>: where multiple buildings on the same premises share a service, a site-isolating device must be installed at the distribution point, with means to disconnect all ungrounded conductors.</li>
+</ul>
+<h3>Specific equipment</h3>
+<ul>
+<li><b>Grounding and bonding</b>: an equipment grounding conductor run with each feeder/branch circuit. Where livestock contact is possible, equipotential planes required in livestock confinement areas (see 547.50).</li>
+<li><b>Equipotential planes ([[547.50]])</b>: concrete floors in livestock confinement areas (especially where water, feed, or metal equipment is accessible) must have an equipotential plane. The bonding conductor is 8 AWG copper solid, connected to the building grounding electrode system.</li>
+<li><b>Site-isolating device</b>: a lockable means to open all ungrounded conductors at a point remote from the agricultural building for emergencies.</li>
+</ul>
+<div class="test"><b>For the test</b>Agricultural installations call for <b>equipotential planes</b> at livestock confinement areas ([[547.50]]) and a <b>site-isolating device</b> at the distribution point ([[547.40]]). Wiring methods are restricted to those that resist moisture, dust, corrosion.</div>`
     }
   ],
   questions: [
@@ -152,5 +171,10 @@
     { t: 'find', l: 'loads', q: 'Find the 2026 NEC rule on Calculations: "Unless other voltages are specified, for purposes of calculating branch-circuit and…"', c: ['120.5', '120.87', '120.47', '120.130'], w: 'Auto-generated from the 2026 NEC (120.5).', r: '120.5' },
     { t: 'find', l: 'loads', q: 'Find the 2026 NEC rule on Noncoincident Loads: "For two or more noncoincident loads, it shall be permitted to use the single largest of…"', c: ['120.6', '120.53', '120.100', '120.5'], w: 'Auto-generated from the 2026 NEC (120.6).', r: '120.6' },
     { t: 'find', l: 'loads', q: 'Find the 2026 NEC rule on Power Control System (PCS): "PCSs shall be permitted to be used for branch-circuit, feeder, or service load…"', c: ['120.7', '120.40', '120.80', '120.14'], w: 'Auto-generated from the 2026 NEC (120.7).', r: '120.7' },
+
+    { l: 'ag', q: 'Equipotential planes in livestock confinement areas use a bonding conductor of:', c: ['8 AWG copper solid', '6 AWG stranded', '14 AWG insulated', '4 AWG bare'], w: '547.50.', r: '547.50' },
+    { l: 'ag', q: 'Motors in agricultural buildings must be:', c: ['Totally enclosed or designed to minimize dust/moisture/corrosive entry', 'Open drip-proof only', 'Explosion-proof only', 'Submersible only'], w: '547.30.', r: '547.30' },
+    { l: 'ag', q: 'Permitted wiring methods for agricultural buildings include:', c: ['Jacketed MC, LFNC, LFMC, PVC, RTRC, copper NMC — identified for the location', 'NM only', 'AC cable only', 'EMT without special rating'], w: '547.20.', r: '547.20' },
+    { l: 'ag', q: 'At a distribution point serving multiple agricultural buildings, you must install:', c: ['A site-isolating device with means to disconnect all ungrounded conductors', 'A second service', 'A separate grounding system per building', 'A GFCI only'], w: '547.40.', r: '547.40' },
   ]
 });
