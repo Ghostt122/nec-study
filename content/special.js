@@ -113,11 +113,11 @@
 </ul>
 <h3>Specific equipment</h3>
 <ul>
-<li><b>Grounding and bonding</b>: an equipment grounding conductor run with each feeder/branch circuit. Where livestock contact is possible, equipotential planes required in livestock confinement areas (see 547.50).</li>
-<li><b>Equipotential planes ([[547.50]])</b>: concrete floors in livestock confinement areas (especially where water, feed, or metal equipment is accessible) must have an equipotential plane. The bonding conductor is 8 AWG copper solid, connected to the building grounding electrode system.</li>
+<li><b>Grounding and bonding</b>: an equipment grounding conductor run with each feeder/branch circuit. Where livestock contact is possible, equipotential planes required in livestock confinement areas (see 547.44).</li>
+<li><b>Equipotential planes ([[547.44]])</b>: concrete floors in livestock confinement areas (especially where water, feed, or metal equipment is accessible) must have an equipotential plane. The bonding conductor is solid copper (insulated, covered, or bare), not smaller than 8 AWG, bonded to the grounding electrode system or an EGC terminal.</li>
 <li><b>Site-isolating device</b>: a lockable means to open all ungrounded conductors at a point remote from the agricultural building for emergencies.</li>
 </ul>
-<div class="test"><b>For the test</b>Agricultural installations call for <b>equipotential planes</b> at livestock confinement areas ([[547.50]]) and a <b>site-isolating device</b> at the distribution point ([[547.40]]). Wiring methods are restricted to those that resist moisture, dust, corrosion.</div>`
+<div class="test"><b>For the test</b>Agricultural installations call for <b>equipotential planes</b> at livestock confinement areas ([[547.44]]) and a <b>site-isolating device</b> at the distribution point ([[547.40]]). Wiring methods are restricted to those that resist moisture, dust, corrosion.</div>`
     }
   ],
   questions: [
@@ -172,7 +172,7 @@
     { t: 'find', l: 'loads', q: 'Find the 2026 NEC rule on Noncoincident Loads: "For two or more noncoincident loads, it shall be permitted to use the single largest of…"', c: ['120.6', '120.53', '120.100', '120.5'], w: 'Auto-generated from the 2026 NEC (120.6).', r: '120.6' },
     { t: 'find', l: 'loads', q: 'Find the 2026 NEC rule on Power Control System (PCS): "PCSs shall be permitted to be used for branch-circuit, feeder, or service load…"', c: ['120.7', '120.40', '120.80', '120.14'], w: 'Auto-generated from the 2026 NEC (120.7).', r: '120.7' },
 
-    { l: 'ag', q: 'Equipotential planes in livestock confinement areas use a bonding conductor of:', c: ['8 AWG copper solid', '6 AWG stranded', '14 AWG insulated', '4 AWG bare'], w: '547.50.', r: '547.50' },
+    { l: 'ag', q: 'Equipotential planes in livestock confinement areas use a bonding conductor of:', c: ['8 AWG copper solid', '6 AWG stranded', '14 AWG insulated', '4 AWG bare'], w: '547.44.', r: '547.44' },
     { l: 'ag', q: 'Motors in agricultural buildings must be:', c: ['Totally enclosed or designed to minimize dust/moisture/corrosive entry', 'Open drip-proof only', 'Explosion-proof only', 'Submersible only'], w: '547.30.', r: '547.30' },
     { l: 'ag', q: 'Permitted wiring methods for agricultural buildings include:', c: ['Jacketed MC, LFNC, LFMC, PVC, RTRC, copper NMC — identified for the location', 'NM only', 'AC cable only', 'EMT without special rating'], w: '547.20.', r: '547.20' },
     { l: 'ag', q: 'At a distribution point serving multiple agricultural buildings, you must install:', c: ['A site-isolating device with means to disconnect all ungrounded conductors', 'A second service', 'A separate grounding system per building', 'A GFCI only'], w: '547.40.', r: '547.40' },

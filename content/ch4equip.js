@@ -402,7 +402,7 @@
 <h3>Appliances (Art 422)</h3>
 <ul>
 <li><b>Reconditioned ([[422.3]])</b>: reconditioned appliances permitted only when restored by the OEM and marked.</li>
-<li><b>GFCI ([[422.5]])</b>: appliances in 422.5(A)(1)-(7) rated 150 V or less to ground and 60 A or less (single- or 3-phase) require GFCI: automotive vacuum, drinking fountains, dishwashers, electric ranges, wall ovens, cooktops, microwave ovens, built-in dishwashers.</li>
+<li><b>GFCI ([[422.5]])</b>: appliances listed in 422.5(A)(1)-(7) rated 150 V or less to ground and 60 A or less (single- or 3-phase) require Class A GFCI: (1) automotive vacuum machines, (2) drinking water coolers and bottle fill stations, (3) cord-and-plug high-pressure spray washing machines, (4) tire inflation machines, (5) vending machines, (6) sump pumps, (7) dishwashers. (Electric ranges, wall ovens, and cooktops are covered by the 210.8 outlet-location GFCI rule, not by 422.5.)</li>
 <li><b>Flexible cords ([[422.16]])</b>: permitted for kitchen waste disposers, built-in dishwashers, trash compactors, range hoods, wall-mounted ovens, counter-mounted cooking units — with specific cord length and plug location requirements.</li>
 <li><b>Protection of combustibles ([[422.17]])</b>: electrically heated appliances adjacent to combustible material are installed per manufacturer listing with required clearances.</li>
 <li><b>Outlet boxes ([[422.20]])</b>: covered unless covered by appliance.</li>
