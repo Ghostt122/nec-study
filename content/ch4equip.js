@@ -383,7 +383,7 @@
 <h3>Receptacles (Art 406)</h3>
 <ul>
 <li><b>Reconditioned ([[406.3]])</b>: reconditioned wiring devices NOT permitted.</li>
-<li><b>Replacements ([[406.4(D)]])</b>: replacements in locations requiring GFCI, AFCI, tamper-resistant must include that protection. Without EGC: OK to install GFCI without ground marked "No Equipment Ground."</li>
+<li><b>Replacements ([[406.12(D)]])</b>: replacements in locations requiring GFCI, AFCI, tamper-resistant must include that protection. Without EGC: OK to install GFCI without ground marked "No Equipment Ground."</li>
 <li><b>Grounding-type ([[406.4]])</b>: all 15 and 20 A receptacles are grounding-type with EGC connection.</li>
 <li><b>Wet/damp ([[406.9]])</b>: outdoor receptacles — 15/20 A 125/250 V — require weather-resistant (WR) and listed in-use cover.</li>
 <li><b>Rating/type ([[406.11]])</b>: marked with manufacturer name/ID, voltage, current, number of poles, slot configuration per NEMA.</li>
@@ -519,7 +519,7 @@
     { t: 'find', l: 'appliances', q: 'Find the 2026 NEC rule on General: "A means shall be provided to simultaneously disconnect each appliance from all ungrounded…"', c: ['422.30', '422.18', '422.60', '422.11'], w: 'Auto-generated from Mike Holt Vol. 1 (422.30).', r: '422.30' },
 
     { l: 'more4', q: 'A panelboard shall NOT be installed:', c: ['Face up (horizontal)', 'Face down', 'In a wet location with proper cover', 'Above 6 ft 7 in.'], w: '408.43.', r: '408.43' },
-    { l: 'more4', q: 'Replacement receptacle at an ungrounded outlet where no EGC exists may be:', c: ['GFCI marked "No Equipment Ground"', 'A grounding-type with no ground', 'Any 3-prong receptacle', 'Not replaced'], w: '406.4(D)(2).', r: '406.4(D)' },
+    { l: 'more4', q: 'Replacement receptacle at an ungrounded outlet where no EGC exists may be:', c: ['GFCI marked "No Equipment Ground"', 'A grounding-type with no ground', 'Any 3-prong receptacle', 'Not replaced'], w: '406.12(D)(2).', r: '406.12(D)' },
     { l: 'more4', q: 'An A/C disconnect must be located:', c: ['Within sight from and readily accessible from the A/C unit', 'At the service panel only', 'In the mechanical room', 'Within 25 ft'], w: '440.14.', r: '440.14' },
     { l: 'more4', q: 'A dishwasher requires:', c: ['GFCI protection', 'AFCI protection', 'SPGFCI only', 'Nothing special'], w: '422.5(A).', r: '422.5' },
     { l: 'more4', q: 'Center of a general-use switch should not be more than ___ above floor or working platform.', c: ['6 ft 7 in.', '4 ft', '5 ft', '6 ft'], w: '404.10(B).', r: '404.10' },
