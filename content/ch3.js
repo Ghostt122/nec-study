@@ -677,6 +677,7 @@
 <h3>Art 300 — wiring methods (extended)</h3>
 <ul>
 <li><b>Conductors in raceway ([[300.3]])</b>: single conductors of a circuit grouped together in the same raceway/cable/trench to prevent induction heating in ferrous raceways.</li>
+<li><b>Limitations ([[300.4]])</b>: (A) Voltage — Chapter 3 wiring methods are for 1000 V AC / 1500 V DC nominal or less unless specifically permitted. (B) Temperature — conductors operate per 310.14(A)(3). (C) Damaged conductors and wiring methods — conductors and wiring no longer suitable due to overheating, fire, corrosive influences, or water must be <b>replaced</b>, not reused.</li>
 <li><b>Electrical continuity ([[300.12]])</b>: metal raceways, cable armor, and other metal enclosures are mechanically joined together into a continuous electrical conductor to provide effective ground-fault current path.</li>
 <li><b>Mechanical continuity ([[300.14]])</b>: raceways, cable armors, and cable sheaths continuous between cabinets, boxes, fittings.</li>
 <li><b>Mechanical/electrical continuity of conductors ([[300.15]])</b>: conductors continuous between outlets, devices, etc. with no splices except in boxes.</li>
@@ -874,5 +875,10 @@
     { l: 'more300', q: 'Round boxes shall not be used where:', c: ['Conduits or connectors with locknuts or bushings connect to the side', 'Fans are mounted', 'Devices are installed', 'They are flush mounted'], w: '314.4.', r: '314.4' },
     { l: 'more300', q: 'Reconditioned pull or junction boxes over 100 cu in. are:', c: ['Not permitted', 'Permitted if listed', 'Permitted in dwellings', 'Permitted with marking'], w: '314.3(B).', r: '314.3' },
     { l: 'more300', q: 'A ceiling outlet box in a dwelling intended to support a paddle fan must be:', c: ['Listed for the application and marked for fan support', 'Any 4-in. octagonal box', 'Any metal box', 'Marked with maximum weight 50 lb'], w: '314.27(C).', r: '314.27' },
+
+    { l: 'more300', q: 'Conductors and wiring methods damaged by fire, overheating, water, or corrosion must be:', c: ['Replaced', 'Repaired if practical', 'Retested annually', 'Left in place'], w: '300.4(C).', r: '300.4' },
+    { l: 'more300', q: 'In 2026 NEC, physical protection of conductors through wood members (nail plates, 1-1/4 in. setback) is now in:', c: ['300.6', '300.4', '300.21', '300.22'], w: '2026: 300.6. (Old: 300.4.)', r: '300.6' },
+    { l: 'more300', q: 'Chapter 3 wiring methods apply to systems up to:', c: ['1000 V AC / 1500 V DC nominal', '600 V AC', '2000 V AC', '480 V AC'], w: '300.4(A).', r: '300.4' },
+    { l: 'more300', q: 'The main ampacity table for insulated conductors in a raceway or cable is:', c: ['Table 310.16', 'Table 310.17', 'Table 310.21', 'Table 310.4'], w: '310.16 is the primary table. 310.17 = free air single insulated; 310.21 = bare/covered in free air.', r: 'Table 310.16' },
   ]
 });

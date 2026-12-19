@@ -108,6 +108,23 @@
 <li><b>Access ([[722.21]])</b>: cable bundles must not deny access to equipment above ceilings.</li>
 <li><b>Mechanical execution ([[722.24]])</b>: supported by building structure, neatly bundled, protected from damage.</li>
 <li><b>Abandoned ([[722.25]])</b>: accessible portion of abandoned cables removed.</li>
+</ul>
+<h3>Article 721 — Power sources for limited-energy circuits</h3>
+<ul>
+<li><b>Scope ([[721.1]])</b>: power source requirements for Class 2, Class 3, and Class 4 limited-energy circuits.</li>
+<li><b>Power sources ([[721.30(A)]])</b>: Class 2/3 must be (1) listed Class 2 or 3 transformer, (2) listed Class 2 or 3 power supply, (3) other listed equipment marked as Class 2/3 source, (4) listed A/V, IT, communications, or industrial limited-power sources, (5) battery source listed/identified as Class 2.</li>
+<li><b>Interconnection ([[721.30(B)]])</b>: Class 2/3 power source outputs cannot be paralleled or interconnected unless specifically listed for interconnection.</li>
+<li><b>Marking ([[721.30(C)]])</b>: equipment supplying Class 2/3 circuits must be durably marked where plainly visible to indicate each Class 2 or Class 3 circuit, including max voltage and rated current per conductor for each connection point.</li>
+<li><b>Class 4 sources ([[721.50]])</b>: Class 4 power sources are listed fault-managed power transmitters that monitor the circuit and limit current under fault.</li>
+</ul>
+<h3>Article 725 — Class 2 and Class 3 Power-Limited Circuits</h3>
+<ul>
+<li><b>Scope ([[725.1]])</b>: power-limited remote-control and signaling — thermostats, doorbells, intercoms, PLC I/O, PoE for lights/cameras, security panels, access-control.</li>
+<li><b>Listing of power+data ([[725.2]])</b>: power source for Class 2 cables carrying power + data (PoE etc.) per 721.30. Powered devices listed. Outputs not paralleled unless listed. Equipment output connections marked per 721.30(C).</li>
+<li><b>Supply-side wiring ([[725.127]])</b>: conductors and equipment on the supply side of the Class 2 or 3 power source installed per Chapters 1-4. Exception: input leads of the transformer may be smaller than 14 AWG (but not smaller than 18 AWG) if protected by OCPD ≤20 A, ≤12 in. long, with insulation per 724.49(B).</li>
+<li><b>Class 2 vs Class 3</b>: Class 2 = inherently safe low-energy (both fire and shock protection) — most common (thermostat wiring, doorbell wiring); Class 3 = voltage limited only (higher voltage, safe from fire but may give a shock if mishandled). See Chapter 9 Table 11(A) and Table 11(B) for the energy limits.</li>
+<li><b>Load-side wiring</b>: cables, raceways, separation, support — now in Art 722 (see above). Separation of 2 in. from power wiring per 722.135 unless barriered or shared circuit.</li>
+<li><b>PoE ampacity</b>: for PoE, see Table 722.144 for cable bundle temperature rise. Higher bundles need either listed high-power cables or spacing.</li>
 </ul>`
     },
     {
@@ -227,5 +244,11 @@
     // 760 additions
     { l: 'lowvolt', q: 'PLFA cables and power/light/NPLFA cables in the same raceway or box:', c: ['Not permitted unless separated by a barrier or where power is only to control the FA equipment', 'Always permitted', 'Only in dwellings', 'Only if color coded'], w: '760.136.', r: '760.136' },
     { l: 'lowvolt', q: 'Access to fire alarm equipment above a suspended ceiling must not be:', c: ['Denied by accumulation of cable', 'Visible from floor', 'Within 6 ft of the panel', 'Painted red'], w: '760.21.', r: '760.21' },
+
+    { l: 'lowvolt', q: 'Art 721.30(A) Class 2/3 power sources include all EXCEPT:', c: ['A non-listed wall-wart that happens to be low voltage', 'A listed Class 2 or 3 transformer', 'A listed Class 2 or 3 power supply', 'A listed A/V, IT, communications, or industrial limited-power source'], w: '721.30(A). Must be listed.', r: '721.30(A)' },
+    { l: 'lowvolt', q: 'Outputs of Class 2/3 power sources may be paralleled:', c: ['Only if specifically listed for interconnection', 'Always', 'Only for PoE', 'In dwellings only'], w: '721.30(B).', r: '721.30(B)' },
+    { l: 'lowvolt', q: 'Class 2 vs Class 3 energy limits are found in:', c: ['Chapter 9 Tables 11(A) and 11(B)', 'Table 310.16', 'Table 725.52', 'Art 720'], w: 'Chapter 9 Table 11.', r: 'Ch9 Table 11' },
+    { l: 'lowvolt', q: 'Class 2 circuits are limited to prevent:', c: ['Both fire and shock hazards (inherently safe)', 'Only fire', 'Only shock', 'Only harmonic currents'], w: '725.1 informational note; Class 3 limits shock only.', r: '725.1' },
+    { l: 'lowvolt', q: 'Supply-side input leads of a Class 2/3 transformer may be smaller than 14 AWG but not smaller than ___ if protected at ≤20 A, ≤12 in. long.', c: ['18 AWG', '16 AWG', '12 AWG', '20 AWG'], w: '725.127 Exception.', r: '725.127' },
   ]
 });
