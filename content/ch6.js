@@ -132,7 +132,7 @@
 <li>Voltage at the controller can't drop more than <b>15%</b> during motor starting ([[695.8]]).</li>
 <li>Overloads aren't required where power loss would be the bigger hazard ([[430.31]]): you'd rather burn up the motor than lose the fire pump. Fire pump power circuits <b>shall not</b> have automatic overload protection; they're protected against short circuit only ([[695.7(C)]]).</li>
 <li><b>Conductors</b>: at least <b>125%</b> of the fire pump and pressure maintenance motor FLCs plus 100% of accessory equipment ([[695.7(B)]]).</li>
-<li><b>No GFPE</b> (ground-fault protection of equipment) on any fire pump power circuit ([[695.7(G)]]).</li>
+<li><b>No GFPE ([[695.7(G)]])</b>: verbatim 2026 NEC — "Ground-fault protection of equipment (GFPE) shall not be installed in any fire pump power circuit." You'd rather burn up the pump motor than lose fire protection, so the branch is protected against short circuits only ([[695.7(C)]]: "Power circuits shall not have automatic protection against overloads").</li>
 <li>Wiring from the controller to the pump motor: RMC, IMC, EMT, LFMC, LFNC-B, listed MC with an impervious covering, or MI, with fittings listed for wet locations. No twist-on or insulation-piercing connectors at the motor ([[695.7(D)]]).</li>
 <li>A listed <b>SPD</b> goes in or on the fire pump controller (not required for diesel fire pumps) ([[695.15]]). Reconditioned fire pump controllers and transfer switches aren't allowed ([[695.3]]).</li>
 <li><b>No phase converters ([[695.5(C)]])</b>: phase converters shall not be used to supply power to a fire pump.</li>
