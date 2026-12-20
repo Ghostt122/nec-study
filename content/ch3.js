@@ -676,7 +676,7 @@
       html: `
 <h3>Art 300 — wiring methods (extended)</h3>
 <ul>
-<li><b>Conductors in raceway ([[300.3]])</b>: single conductors of a circuit grouped together in the same raceway/cable/trench to prevent induction heating in ferrous raceways.</li>
+<li><b>Conductors of the same circuit ([[300.5(B)]])</b>: all conductors of the same circuit, including the grounded conductor, all EGCs, and bonding conductors, must be contained within the same raceway, conduit body, auxiliary gutter, cable tray, cablebus, trench, cable, or cord (exceptions for paralleled installations 310.10(G) and isolated phase 300.22(B)). Keeping them grouped prevents inductive heating in ferrous raceways. (In 2020 NEC this was 300.3(B); renumbered in 2026.)</li>
 <li><b>Limitations ([[300.4]])</b>: (A) Voltage — Chapter 3 wiring methods are for 1000 V AC / 1500 V DC nominal or less unless specifically permitted. (B) Temperature — conductors operate per 310.14(A)(3). (C) Damaged conductors and wiring methods — conductors and wiring no longer suitable due to overheating, fire, corrosive influences, or water must be <b>replaced</b>, not reused.</li>
 <li><b>Electrical continuity ([[300.12]])</b>: metal raceways, cable armor, and other metal enclosures are mechanically joined together into a continuous electrical conductor to provide effective ground-fault current path.</li>
 <li><b>Mechanical continuity ([[300.14]])</b>: raceways, cable armors, and cable sheaths continuous between cabinets, boxes, fittings.</li>
