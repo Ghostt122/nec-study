@@ -208,9 +208,11 @@
 <h3>Art 245 — Overcurrent protection over 1000 V</h3>
 <ul>
 <li><b>Scope ([[245.1]])</b>: overcurrent protection for systems operating at more than 1000 V AC / 1500 V DC nominal.</li>
-<li><b>Feeders and branch circuits ([[245.4]])</b>: each ungrounded conductor must have OCPD sensing the current in that conductor.</li>
-<li><b>Short-circuit current ratings ([[245.5]])</b>: equipment must have SCCR equal to or greater than the available fault current.</li>
-<li><b>Current-limiting ([[245.10]])</b>: current-limiting OCPDs required where available short-circuit current exceeds the interrupting rating of a downstream device.</li>
+<li><b>Listing ([[245.2]])</b>: equipment used for overcurrent protection over 1000 V must be listed or evaluated.</li>
+<li><b>Adjustable relays ([[245.6]])</b>: adjustable relays or trip units that can be changed without tools are permitted only for qualified-persons access.</li>
+<li><b>Circuit-interrupting devices ([[245.21]])</b>: circuit breakers and fuses used over 1000 V shall be listed, with ratings sufficient for the voltage, current, and available fault current.</li>
+<li><b>Feeders and branch circuits ([[245.26]])</b>: feeders and branch circuits over 1000 V have OCPDs that sense current in each ungrounded conductor.</li>
+<li><b>Additional requirements for feeders ([[245.27]])</b>: more detailed OCPD and conductor sizing rules over 1000 V.</li>
 </ul>
 <div class="test"><b>For the test</b>SPD basics: <b>14 AWG min lead</b> ([[242.28]]), NOT over 1000 V ([[242.12]]), Type 1 is the only one permitted on the line side of service, Type 2 load side of service, Type 3 within 30 ft of equipment.</div>`
     }
@@ -285,7 +287,7 @@
     { l: 'spd', q: 'An SPD cannot be installed in:', c: ['Circuits over 1000 V AC / 1500 V DC', 'Residential panels', 'Commercial feeders', 'Any grounded system'], w: '242.12(1).', r: '242.12' },
     { l: 'spd', q: 'A Type 3 SPD must be installed:', c: ['On the load side of branch-circuit OCPD within 30 ft of the equipment served', 'Line side of service only', 'Only indoors', 'Only in dwellings'], w: '242.16.', r: '242.16' },
     { l: 'spd', q: 'A surge arrester duty-cycle rating must be at least:', c: ['125% of max continuous operating voltage', '100% of nominal', '150% of peak', '80% of system voltage'], w: '242.42.', r: '242.42' },
-    { l: 'spd', q: 'Over 1000 V systems: equipment short-circuit current ratings must be:', c: ['At least equal to the available fault current', 'Equal to breaker rating only', 'Not required to be rated', 'Set by the AHJ only'], w: '245.5.', r: '245.5' },
+    { l: 'spd', q: 'Over 1000 V systems: circuit-interrupting devices must be:', c: ['Listed, with ratings sufficient for voltage, current, and available fault current', 'Rated for 480 V max', 'Not required to be rated', 'Set by the AHJ only'], w: '245.21.', r: '245.21' },
     { l: 'spd', q: 'SPD leads should be routed:', c: ['As short as practicable without unnecessary bends', 'With a 90° bend to ground', 'With multiple splices', 'In their own raceway only'], w: '242.24.', r: '242.24' },
   ]
 });
