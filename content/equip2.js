@@ -171,7 +171,7 @@
 <ul>
 <li><b>Reconditioned ([[424.3]])</b>: baseboard heaters, radiant heating panels, cables, and duct heaters are <b>not permitted</b> to be reconditioned.</li>
 <li><b>Disconnecting means ([[424.19]])</b>: all ungrounded conductors disconnected within sight of the motor controller for heaters with motors >1/8 HP, or lockable disconnect.</li>
-<li><b>Branch-circuit OCPD ([[424.22]])</b>: electric space-heating equipment with resistance elements rated >48 A must be subdivided so no single circuit exceeds 48 A protected at not more than 60 A.</li>
+<li><b>Branch-circuit OCPD ([[424.22(B)]])</b>: verbatim 2026 NEC — "Resistance-type heating elements in electric space-heating equipment shall be protected at not more than 60 amperes. Equipment rated more than 48 amperes and employing such elements shall have the heating elements subdivided, and each subdivided load shall not exceed 48 amperes." Supplementary OCPDs for subdivided loads must be factory-installed within/on the heater enclosure, accessible, and suitable for branch-circuit protection ([[424.22(C)]]).</li>
 <li><b>Heating cable construction ([[424.34]])</b>: factory nonheating leads at least <b>7 ft</b> long.</li>
 <li><b>Marking ([[424.35]])</b>: each unit marked with name/symbol, catalog number, ratings in volts and watts/amperes.</li>
 <li><b>Ceiling wiring clearance ([[424.36]])</b>: wiring located above heated ceilings spaced at least <b>2 in.</b> above the heated ceiling. Ampacity adjusted per 310.15(B)(2)(a) where above the insulation.</li>
