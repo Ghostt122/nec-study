@@ -466,7 +466,7 @@
 <h3>AC systems to be grounded ([[250.20]], [[250.21]])</h3>
 <ul>
 <li><b>Required ([[250.20(B)]])</b>: AC systems supplying premises wiring are grounded when voltage to ground does not exceed 150 V; when a conductor could be a neutral and voltage between any two conductors > 150 V to ground; wye systems where neutral is a circuit conductor.</li>
-<li><b>Not permitted to be grounded ([[250.22]])</b>: circuits for cranes operating over readily combustible fiber in Class III locations; isolated-ground circuits for health care per 517.61; secondary circuits of lighting systems per 411.</li>
+<li><b>Not permitted to be grounded ([[250.21]])</b>: circuits for cranes operating over readily combustible fiber in Class III locations; isolated-ground circuits for health care per 517.61; secondary circuits of lighting systems per 411.</li>
 </ul>
 
 <h3>Grounded conductor selection ([[250.26]])</h3>
