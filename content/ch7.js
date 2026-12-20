@@ -133,8 +133,8 @@
 <p>Article 706 covers stationary installations of energy storage systems (ESS) larger than 1 kWh.</p>
 <h3>General (Part I)</h3>
 <ul>
-<li><b>Scope ([[706.1]])</b>: covers permanently installed ESS over 1 kWh.</li>
-<li><b>Reconditioned ([[706.3]])</b>: reconditioned ESS are <b>not permitted</b>.</li>
+<li><b>Scope ([[706.1]])</b>: "This article applies to stationary installations of energy storage systems (ESS) with a capacity greater than 1 kWh." Covers permanently installed ESS.</li>
+<li><b>Reconditioned ([[706.3]])</b>: Verbatim 2026 NEC: "Reconditioned energy storage systems shall not be installed."</li>
 <li><b>Marking ([[706.4]])</b>: nameplate shows ratings, chemistry, install date, max charge/discharge.</li>
 <li><b>Qualified persons ([[706.5]])</b>: install and service by qualified persons only.</li>
 <li><b>Commissioning ([[706.7]])</b>: ESS commissioned per manufacturer instructions.</li>
