@@ -188,6 +188,52 @@ Total 28,675 VA ÷ 240 = <b>119 A</b>.</div>
 <li><b>Multifamily ([[120.84]])</b>: a feeder or service that supplies 3 or more dwelling units may use Table 120.84 demand factors instead of the standard 120.82 calculation.</li>
 </ul>
 <div class="test"><b>For the test</b>2026 renumber: Art 220 now Art 120. Small appliance 2×1500 VA, laundry 1×1500 VA ([[120.52]]).</div>`
+    },
+    {
+      id: 'ampacity', title: 'Table 310.16 — Ampacities written out',
+      html: `
+<p><b>Table 310.16</b>: ampacities of insulated conductors rated 0-2000 V with ≤3 current-carrying conductors in raceway/cable/buried, based on 30°C ambient.</p>
+<h3>Copper (60/75/90°C)</h3>
+<div class="tablewrap"><table><tr><th>Size</th><th>60°C</th><th>75°C</th><th>90°C</th></tr>
+<tr><td><b>14 AWG</b></td><td>15 A</td><td>20 A</td><td>25 A — <b>max 15 A OCPD</b></td></tr>
+<tr><td><b>12 AWG</b></td><td>20 A</td><td>25 A</td><td>30 A — <b>max 20 A</b></td></tr>
+<tr><td><b>10 AWG</b></td><td>30 A</td><td>35 A</td><td>40 A — <b>max 30 A</b></td></tr>
+<tr><td><b>8 AWG</b></td><td>40 A</td><td>50 A</td><td>55 A</td></tr>
+<tr><td><b>6 AWG</b></td><td>55 A</td><td>65 A</td><td>75 A</td></tr>
+<tr><td><b>4 AWG</b></td><td>70 A</td><td>85 A</td><td>95 A</td></tr>
+<tr><td><b>2 AWG</b></td><td>95 A</td><td>115 A</td><td>130 A</td></tr>
+<tr><td><b>1 AWG</b></td><td>110 A</td><td>130 A</td><td>145 A</td></tr>
+<tr><td><b>1/0</b></td><td>125 A</td><td>150 A</td><td>170 A</td></tr>
+<tr><td><b>2/0</b></td><td>145 A</td><td>175 A</td><td>195 A</td></tr>
+<tr><td><b>3/0</b></td><td>165 A</td><td>200 A</td><td>225 A</td></tr>
+<tr><td><b>4/0</b></td><td>195 A</td><td>230 A</td><td>260 A</td></tr>
+<tr><td>250 kcmil</td><td>215 A</td><td>255 A</td><td>290 A</td></tr>
+<tr><td>350 kcmil</td><td>260 A</td><td>310 A</td><td>350 A</td></tr>
+<tr><td>500 kcmil</td><td>320 A</td><td>380 A</td><td>430 A</td></tr>
+<tr><td>750 kcmil</td><td>400 A</td><td>475 A</td><td>535 A</td></tr>
+</table></div>
+<h3>Aluminum (60/75/90°C)</h3>
+<div class="tablewrap"><table><tr><th>Size</th><th>60°C</th><th>75°C</th><th>90°C</th></tr>
+<tr><td><b>12 AWG</b></td><td>15 A</td><td>20 A</td><td>25 A — <b>max 15 A OCPD</b></td></tr>
+<tr><td><b>10 AWG</b></td><td>25 A</td><td>30 A</td><td>35 A</td></tr>
+<tr><td><b>8 AWG</b></td><td>35 A</td><td>40 A</td><td>45 A</td></tr>
+<tr><td><b>6 AWG</b></td><td>40 A</td><td>50 A</td><td>60 A</td></tr>
+<tr><td><b>4 AWG</b></td><td>55 A</td><td>65 A</td><td>75 A</td></tr>
+<tr><td><b>2 AWG</b></td><td>75 A</td><td>90 A</td><td>100 A</td></tr>
+<tr><td><b>1/0</b></td><td>100 A</td><td>120 A</td><td>135 A</td></tr>
+<tr><td><b>2/0</b></td><td>115 A</td><td>135 A</td><td>150 A</td></tr>
+<tr><td><b>4/0</b></td><td>150 A</td><td>180 A</td><td>205 A</td></tr>
+<tr><td>250 kcmil</td><td>170 A</td><td>205 A</td><td>230 A</td></tr>
+<tr><td>500 kcmil</td><td>260 A</td><td>310 A</td><td>350 A</td></tr>
+</table></div>
+<h3>Usage</h3>
+<ol>
+<li><b>Column</b>: use the column matching the terminal rating ([[110.14(C)]]) — &lt;100 A: 60°C; ≥100 A: 75°C.</li>
+<li><b>Temperature correction</b> ([[Table 310.15(B)(1)(1)]]).</li>
+<li><b>CCC adjustment</b> ([[310.15(C)(1)]]): 4-6=80%, 7-9=70%, 10-20=50%, 21-30=45%, 31-40=40%, 41+=35%.</li>
+<li><b>Dwelling services</b> ([[310.12]]): 83% of service rating for 1-family 120/240 V.</li>
+</ol>
+<div class="test"><b>For the test</b>Memorize Cu @ 75°C: 14=15, 12=20, 10=30, 8=50, 6=65, 4=85, 2=115, 1/0=150, 2/0=175, 3/0=200, 4/0=230.</div>`
     }
   ],
   questions: [
@@ -260,5 +306,12 @@ Total 28,675 VA ÷ 240 = <b>119 A</b>.</div>
     { l: 'art120', q: 'A multifamily feeder supplying 3 or more dwelling units may use the demand factors from:', c: ['Table 120.84', 'Table 120.42', 'Table 220.84', 'Table 120.14'], w: '120.84.', r: '120.84' },
     { l: 'art120', q: 'Fractions of an ampere less than 0.5 in a calculation:', c: ['Are dropped', 'Round up', 'Count as 1', 'Are added to next load'], w: '120.5(B).', r: '120.5' },
     { l: 'art120', q: 'Office building receptacle load calculation uses the LARGER of:', c: ['1 VA/sq ft (general lighting), OR 180 VA per outlet plus Table 120.44 demand', 'Only 180 VA per outlet', 'Only 1 VA per sq ft', '125% of connected'], w: '120.43.', r: '120.43' },
+    { l: 'ampacity', q: '12 AWG copper at 75°C ampacity:', c: ['25 A', '20 A', '30 A', '35 A'], w: '75°C column = 25 A; OCPD limited to 20 A by 240.4(D).', r: 'Table 310.16' },
+    { l: 'ampacity', q: '1/0 AWG THHN copper at 75°C:', c: ['150 A', '130 A', '170 A', '175 A'], w: '150 A at 75°C (170 A at 90°C).', r: 'Table 310.16' },
+    { l: 'ampacity', q: '4 AWG aluminum THWN at 75°C:', c: ['65 A', '55 A', '85 A', '75 A'], w: '65 A at 75°C.', r: 'Table 310.16' },
+    { l: 'ampacity', q: 'Adjustment for 7 CCCs:', c: ['70%', '80%', '50%', '45%'], w: '310.15(C)(1).', r: '310.15(C)(1)' },
+    { l: 'ampacity', q: 'Dwelling 200 A service conductors may be sized at ___ of service rating.', c: ['83%', '80%', '100%', '125%'], w: '310.12.', r: '310.12' },
+    { l: 'ampacity', q: '500 kcmil copper at 75°C:', c: ['380 A', '320 A', '430 A', '355 A'], w: 'Table 310.16.', r: 'Table 310.16' },
+    { l: 'ampacity', q: 'Terminal rating default for equipment >100 A:', c: ['75°C', '60°C', '90°C', 'Same as conductor'], w: '110.14(C)(1)(b).', r: '110.14(C)' },
   ]
 });
