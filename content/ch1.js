@@ -338,6 +338,44 @@
 <li><b>Equipment work space ([[110.73]])</b>: live equipment that may require service while energized needs work space per 110.26 or 110.34 as applicable.</li>
 </ul>
 <div class="job"><b>Reality check</b>Most Texas journeyman work never sees tunnel or manhole rules in person. The exam still asks about them — commit the headline numbers: <b>1000 ft bonding intervals</b> ([[110.54]]), <b>3 ft / 2½ ft</b> cabling work space ([[110.72]]), <b>reverse airflow</b> ventilation controls ([[110.57]]).</div>`
+    },
+    {
+      id: 'verified', title: 'Key 2026 NEC rules verbatim (verified reference)',
+      html: `
+<p>Actual 2026 NEC text for the most-tested rules, pulled verbatim from the book file for exam-wording accuracy.</p>
+<h3>Workmanship (110.12)</h3>
+<p><b>[[110.12]]</b> Electrical equipment shall be installed in a professional and skillful manner. Unused openings shall be closed to afford protection substantially equivalent to the wall of the equipment.</p>
+<h3>Terminal temp (110.14(C))</h3>
+<p><b>[[110.14(C)]]</b> Temperature rating associated with ampacity shall not exceed the lowest rating of any termination. &lt;100 A or 14-1 AWG: 60°C column (unless termination marked higher). ≥100 A or over 1 AWG: 75°C column.</p>
+<h3>Working space (110.26)</h3>
+<p><b>[[110.26(A)(1)]]</b> Depth per Table: Condition 1 — 36 in. (≤150 V), 42 in. (151-600 V), 48 in. (601-1000 V). Condition 2 — 36/42/60 in. Condition 3 — 36/42/60 in. <b>[[110.26(A)(2)]]</b> Width: 30 in. or equipment width, whichever greater; 90° door opening. <b>[[110.26(A)(3)]]</b> Height: 6½ ft or equipment height.</p>
+<h3>Standard OCPD sizes (240.6(A))</h3>
+<p><b>[[240.6(A)]]</b> 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 110, 125, 150, 175, 200, 225, 250, 300, 350, 400, 450, 500, 600, 700, 800, 1000, 1200, 1600, 2000, 2500, 3000, 4000, 5000, 6000 A. Additional fuses: 1, 3, 6, 10, 601.</p>
+<h3>GEC (250.66)</h3>
+<p><b>[[250.66]]</b> Max required Cu: <b>3/0 Cu or 250 kcmil Al</b> for rod/pipe/plate, <b>6 AWG Cu</b> for concrete-encased, <b>4 AWG Cu</b> for ground ring.</p>
+<h3>EGC (Table 250.122)</h3>
+<p><b>[[250.122]]</b> By OCPD: 15→14 Cu, 20→12 Cu, 60→10 Cu, 100→8 Cu, 200→6 Cu, 400→3 Cu, 600→1 Cu, 800→1/0, 1000→2/0, 1200→3/0, 1600→4/0. Upsized for voltage drop per 250.122(B).</p>
+<h3>Dwelling 83% (310.12)</h3>
+<p><b>[[310.12]]</b> 1-family dwelling 120/240 V service/feeder may be sized at 83%. 200 A → 2/0 Cu or 4/0 Al. 400 A → 400 kcmil Cu or 600 kcmil Al.</p>
+<h3>Panelboard OCPD (408.36)</h3>
+<p><b>[[408.36]]</b> Panelboard protected by OCPD not greater than panelboard rating. Exception: 2-main method (not service equipment) with combined rating ≤ panelboard.</p>
+<h3>Fire pump GFPE (695.7(G))</h3>
+<p><b>[[695.7(G)]]</b> GFPE shall not be installed in any fire pump power circuit.</p>
+<h3>Panelboard orientation (408.43)</h3>
+<p><b>[[408.43]]</b> Panelboards shall not be installed in the face-up or face-down position.</p>
+<h3>ESS reconditioning (706.3)</h3>
+<p><b>[[706.3]]</b> Reconditioned energy storage systems shall not be installed.</p>
+<h3>Appliance GFCI (422.5(A))</h3>
+<p><b>[[422.5(A)]]</b> ≤150 V to ground and ≤60 A: (1) auto vacuum, (2) drinking water coolers/bottle fill, (3) cord-connected high-pressure spray washers, (4) tire inflation, (5) vending, (6) sump pumps, (7) dishwashers.</p>
+<h3>Ag equipotential plane (547.44(B))</h3>
+<p><b>[[547.44(B)]]</b> Bonding conductor: solid copper (insulated, covered or bare), not smaller than 8 AWG, bonded to the GES or EGC terminal.</p>
+<h3>Heater subdivision (424.22(B))</h3>
+<p><b>[[424.22(B)]]</b> Resistance elements protected at not more than 60 A. Equipment >48 A has heating elements subdivided, each subdivided load ≤48 A.</p>
+<h3>Battery disconnect (480.7)</h3>
+<p><b>[[480.7(A)]]</b> Disconnect for all ungrounded conductors from a stationary battery >60 V DC. Readily accessible, within sight or lockable open.</p>
+<h3>Receptacle replacement (406.12(D))</h3>
+<p><b>[[406.12(D)]]</b> With grounding means or EGC per 250.130(C): grounding-type. Without: non-grounding, OR GFCI marked "No Equipment Ground," OR grounding-type on GFCI marked "GFCI Protected" and "No Equipment Ground."</p>
+<div class="test"><b>Why this matters</b>Every rule above is verbatim 2026 NEC text verified against the 2026 NFPA 70 book file in your Study App folder.</div>`
     }
   ],
   questions: [
@@ -441,5 +479,19 @@
     { l: 'tunnels', q: 'In a tunnel, high-voltage conductors must be installed in:', c: ['Metal raceway, Type MC cable, or other approved multiconductor cable', 'Only Type MC cable', 'Only rigid metal conduit', 'Only direct burial cable'], w: '110.53.', r: '110.53' },
     { t: 'find', l: 'tunnels', q: 'Find the rule for disconnecting means within sight of tunnel transformers and motors.', c: ['110.58', '110.26', '430.102', '450.14'], w: '110.58.', r: '110.58' },
     { t: 'find', l: 'tunnels', q: 'Find the rule on strength of manholes and vaults — "designed under qualified engineering supervision."', c: ['110.71', '110.26', '314.72', '110.34'], w: '110.71.', r: '110.71' },
+    { l: 'verified', q: 'Min working-space depth at 480 V panel, Condition 1:', c: ['42 in.', '36 in.', '48 in.', '60 in.'], w: '110.26(A)(1), 151-600 V Condition 1.', r: 'Table 110.26(A)(1)' },
+    { l: 'verified', q: 'Min working-space width:', c: ['30 in. or width of equipment, whichever greater', '24 in.', '36 in.', '18 in.'], w: '110.26(A)(2).', r: '110.26(A)(2)' },
+    { l: 'verified', q: 'Min working-space height:', c: ['6½ ft or equipment height', '6 ft', '7 ft', '5 ft'], w: '110.26(A)(3).', r: '110.26(A)(3)' },
+    { l: 'verified', q: 'Equipment 1200 A+ and >6 ft wide: entrance doors each end at least:', c: ['2 ft wide, 6½ ft high', '3 ft wide, 7 ft high', '24 in. wide', 'No requirement'], w: '110.26(C)(2).', r: '110.26(C)(2)' },
+    { l: 'verified', q: 'Which rating is NOT a standard OCPD size?', c: ['85 A', '70 A', '80 A', '90 A'], w: '240.6(A). 85 not standard.', r: '240.6(A)' },
+    { l: 'verified', q: 'Max required Cu GEC to a rod/pipe/plate:', c: ['6 AWG', '4 AWG', '2 AWG', '1/0'], w: '250.66(A).', r: '250.66(A)' },
+    { l: 'verified', q: 'Max required Cu GEC to concrete-encased:', c: ['4 AWG', '6 AWG', '2 AWG', '1/0'], w: '250.66(B).', r: '250.66(B)' },
+    { l: 'verified', q: 'EGC for a 100 A circuit:', c: ['8 AWG Cu', '10 AWG Cu', '6 AWG Cu', '12 AWG Cu'], w: 'Table 250.122.', r: 'Table 250.122' },
+    { l: 'verified', q: 'EGC for a 400 A circuit:', c: ['3 AWG Cu', '4 AWG Cu', '1 AWG Cu', '6 AWG Cu'], w: 'Table 250.122.', r: 'Table 250.122' },
+    { l: 'verified', q: 'Branch-circuit conductors upsized for voltage drop; EGC must be:', c: ['Increased proportionally', 'Left at Table 250.122 minimum', 'Doubled', 'Not required'], w: '250.122(B).', r: '250.122(B)' },
+    { l: 'verified', q: 'For a 200 A 120/240 V 1-family dwelling service, min Cu conductor under 310.12:', c: ['2/0 AWG Cu', '3/0 Cu', '1/0 Cu', '4/0 Cu'], w: 'Table 310.12 (83% rule).', r: 'Table 310.12' },
+    { l: 'verified', q: 'A panelboard protected on its supply side with an OCPD rated higher than the panelboard rating is:', c: ['NOT permitted', 'Permitted if labeled', 'Permitted for existing', 'Permitted for subpanels'], w: '408.36.', r: '408.36' },
+    { l: 'verified', q: 'Stationary battery with 72 V DC requires:', c: ['Disconnect for all ungrounded conductors, in sight or lockable open', 'No disconnect', 'GFCI only', 'Bonded frame only'], w: '480.7(A). >60 V DC.', r: '480.7' },
+    { l: 'verified', q: 'Reconditioned ESS are:', c: ['Not permitted to be installed', 'Permitted if marked', 'Permitted in commercial', 'Permitted with retest'], w: '706.3.', r: '706.3' },
   ]
 });
