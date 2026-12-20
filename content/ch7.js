@@ -105,9 +105,9 @@
 <li><b>PLFA marking ([[760.124]])</b>: equipment supplying PLFA circuits must be durably marked where visible.</li>
 <li><b>PLFA separation ([[760.136]])</b>: PLFA cables not in the same raceway or box with power/light/NPLFA unless separated by barrier or where power is only to control fire alarm equipment.</li>
 <li><b>Art 722 scope ([[722.3]])</b>: covers wire and cable for Class 2, 3, 4, PLFA, communications.</li>
-<li><b>Access ([[722.21]])</b>: cable bundles must not deny access to equipment above ceilings.</li>
-<li><b>Mechanical execution ([[722.24]])</b>: supported by building structure, neatly bundled, protected from damage.</li>
-<li><b>Abandoned ([[722.25]])</b>: accessible portion of abandoned cables removed.</li>
+<li><b>Access to electrical equipment behind panels ([[300.11(C)]])</b>: Limited-energy cables that are not secured to the building structure shall not prevent the removal of panels that provide access to electrical equipment. (In older codes this appeared as 722.21.)</li>
+<li><b>Mechanical execution ([[110.12]])</b>: Electrical equipment, including limited-energy cables, shall be installed in a professional and skillful manner; cables supported by the building structure, neatly bundled, and protected from damage.</li>
+<li><b>Abandoned cables ([[720.25]])</b>: In 2026 NEC, the accessible portion of abandoned limited-energy cables shall be removed. (Fire alarm abandoned cables: 760.25. CATV: 820.25. Communications: 800.25.)</li>
 </ul>
 <h3>Article 721 — Power sources for limited-energy circuits</h3>
 <ul>
