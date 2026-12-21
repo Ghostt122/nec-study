@@ -116,7 +116,7 @@
 <li><b>Each occupant</b> must have ready access to the OCPDs protecting their own circuits ([[240.24(B)]]).</li>
 <li><b>Not exposed to physical damage</b> ([[240.24(C)]]) and <b>not near easily ignitible material</b> like clothes closets ([[240.24(D)]]).</li>
 <li><b>Not in bathrooms</b>, showering facilities, or locker rooms with showers ([[240.24(E)]]).</li>
-<li><b>Not over the steps</b> of a stairway ([[240.24(F)]]).</li>
+<li><b>Not over stairs ([[240.24(F)]])</b>: verbatim 2026 NEC — "OCPDs shall not be located over steps of a stairway." (You can't balance safely on steps to reset a breaker.)</li>
 <li>Enclosures for breakers and fuses are mounted <b>vertically</b>. A breaker panel can be horizontal only if the breakers still meet the up-is-on rule of 240.81 ([[240.33]]).</li>
 <li>In damp or wet locations, enclosures follow [[312.4]] ([[240.32]]): weatherproof, and surface-mounted with at least ¼ in. of air space from the wall ([[312.4(A)]]).</li>
 </ul>
