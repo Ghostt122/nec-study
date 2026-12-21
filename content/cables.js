@@ -215,9 +215,9 @@
 </ul>
 <h3>SE and USE: service-entrance cable</h3>
 <ul>
-<li>SE can be used as service-entrance conductors ([[338.10(A)]]), and for feeders and branch circuits under [[338.10(B)]].</li>
+<li>SE can be used as service-entrance conductors ([[338.10(A)]]), and for feeders and branch circuits under [[338.10(B)]]. <span class="dim small">2026 NEC: &quot;338.10(A) Service-entrance&quot;</span></li>
 <li>SE can't be used where subject to physical damage unless protected per 230.50(B), or <b>underground</b> with or without a raceway ([[338.12(A)]]).</li>
-<li><b>USE</b> is the underground version: <b>not for interior wiring</b> ([[338.12(B)]]).</li>
+<li><b>USE</b> is the underground version: <b>not for interior wiring</b> ([[338.12(B)]]). <span class="dim small">2026 NEC: &quot;338.12 Uses Not Permitted.&quot;</span></li>
 </ul>
 <h3>UF: underground feeder [[340.10]]</h3>
 <ul>
