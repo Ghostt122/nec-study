@@ -371,7 +371,7 @@
 </ul>
 <h3>Switches (Art 404)</h3>
 <ul>
-<li><b>Listing ([[404.2]])</b>: switches must be listed.</li>
+<li><b>Listing ([[404.2]])</b>: verbatim 2026 NEC — "Switches shall be listed." (Short rule but important — every switch in an installation must bear a listing mark from a nationally recognized testing lab.)</li>
 <li><b>Reconditioned ([[404.3]])</b>: certain reconditioned switches permitted; snap switches NOT permitted.</li>
 <li><b>Damp/wet ([[404.6]])</b>: surface-mounted switches in weatherproof enclosures; flush-mounted in weatherproof covers.</li>
 <li><b>Adjustable ([[404.7]])</b>: adjustable switches/breakers of enclosed type or located where accessible to qualified persons only.</li>
