@@ -262,7 +262,7 @@
 <!--MH_RULES_START-->
 <h3>More 2026 NEC rules (verified from the book, with Mike Holt labels)</h3>
 <p class="dim small">Every rule below is the actual 2026 NEC text (verified against the book file). The code section button opens that page of your 2026 NEC.</p>
-<ul><li><b>Scope</b> [[406.1]]: Scope. This article covers the rating, type, and installa- tion of wiring devices.</li><li><b>Definition</b> [[406.2]]: Listing Requirements. Wiring devices shall be listed.</li></ul>
+<ul><li><b>Scope</b> [[406.1]]: Scope. This article covers the rating, type, and installa- tion of wiring devices. <span class="dim small">2026 NEC: &quot;This article covers the rating, type, and installa-&quot;</span></li><li><b>Definition</b> [[406.2]]: Listing Requirements. Wiring devices shall be listed. <span class="dim small">2026 NEC: &quot;Wiring devices shall be listed.&quot;</span></li></ul>
 <!--MH_RULES_END-->`
     },
     {
