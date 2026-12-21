@@ -37,7 +37,7 @@ A 75 kVA transformer, 480 V three-phase primary: 75,000 ÷ (480 × 1.732) = <b>9
 </ol>
 <h3>What counts as current-carrying</h3>
 <ul>
-<li>The EGC never counts ([[310.15(F)]]).</li>
+<li>The EGC never counts as a current-carrying conductor ([[310.15(F)]]): verbatim 2026 NEC — "A grounding or bonding conductor shall not be counted when applying the provisions of 310.15(C)." (The EGC only carries current during a fault, not continuously.)</li>
 <li>A neutral that carries only the unbalanced current of its circuit doesn't count. It <b>does</b> count when it's a 2-wire circuit neutral, the neutral of a 3-wire circuit taken from a 4-wire wye (two hots + neutral off 208Y/120), or when the load is mostly nonlinear (LED drivers, computers) on a 4-wire wye ([[310.15(E)]]).</li>
 </ul>
 <h3>Rooftops [[310.15(B)]]</h3>
