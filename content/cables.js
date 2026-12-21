@@ -223,7 +223,7 @@
 <ul>
 <li>Underground, including <b>direct burial</b>; wet, dry, or corrosive locations; and as NM-style interior wiring (multiconductor, following Article 334).</li>
 <li>Not as service-entrance cable, not in commercial garages, theaters, studios, battery rooms, or hoistways, not <b>embedded in concrete</b>, and not in direct sun unless identified as sunlight resistant ([[340.12]]).</li>
-<li>Ampacity: <b>60°C</b> conductors ([[340.80]]).</li>
+<li>Ampacity ([[340.80]]): verbatim 2026 NEC — "The ampacity of Type UF cable shall be that of 60°C (140°F) conductors in accordance with 310.14." (Even though UF insulation is often 90°C rated, the cable is sized from the 60°C column.)</li>
 </ul>
 <h3>MI: mineral-insulated</h3>
 <p>Copper sheath packed with magnesium oxide. Bend radius 5 × or 10 × its diameter ([[332.24]]).</p>
