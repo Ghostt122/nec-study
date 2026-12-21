@@ -245,7 +245,7 @@
 </ul>
 <h3>Other rules</h3>
 <ul>
-<li><b>No storage</b> in the working space ([[110.26(B)]]).</li>
+<li><b>No storage in the working space ([[110.26(B)]])</b>: verbatim 2026 NEC — "Working space required by this section shall not be used for storage. When normally enclosed live parts are exposed for inspection or servicing, the working space, if in a passageway or general open space, shall be suitably guarded."</li>
 <li><b>Entrances</b>: at least one entrance ([[110.26(C)]]). For large equipment rated <b>1200 A or more and over 6 ft wide</b>, you need an entrance at <b>each end</b>, at least 24 in. wide and 6½ ft high (unless egress is unobstructed or the working space is twice the required depth).</li>
 <li><b>Personnel doors</b>: for equipment rated <b>800 A or more</b> (with OCPDs, switching, or control devices), doors less than <b>25 ft</b> from the nearest edge of the working space must open at least 90° in the direction of egress and have <b>listed panic hardware</b> or listed fire exit hardware.</li>
 <li><b>Lighting</b>: working spaces about service equipment, switchboards, switchgear, panelboards, and MCCs indoors need illumination, and it can't be controlled only by automatic means ([[110.26(D)]]).</li>
