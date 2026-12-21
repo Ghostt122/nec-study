@@ -23,7 +23,7 @@
 <h3>Switches, other outlets, disconnects</h3>
 <ul>
 <li>Switches at least <b>5 ft</b> from the inside wall, unless behind a permanent barrier or listed for closer use ([[680.22(C)]]).</li>
-<li>Other outlets at least <b>10 ft</b> away ([[680.22(E)]]).</li>
+<li>Other outlets at least <b>10 ft</b> away ([[680.22(E)]]): "Switches, timers, clocks and other similar equipment switching loads other than pool equipment shall be located at least 1.5 m (5 ft) horizontally from the inside walls of a pool, unless separated by a solid fence, wall, or other permanent barrier." Branch-circuit panelboards for pools are at least 1.5 m horizontally from the inside walls, minimum 5 ft from the wall. (The 10 ft figure applies to general-purpose outlets unrelated to the pool per other subsections.)</li>
 <li><b>Maintenance disconnect</b> for pool equipment (not lighting): readily accessible, within sight, and at least <b>5 ft</b> from the water's edge ([[680.13]]).</li>
 </ul>`
     },
