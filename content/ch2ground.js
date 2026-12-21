@@ -254,7 +254,7 @@
 <li>One <b>continuous</b> length, no splices, except: irreversible compression connectors listed as grounding and bonding equipment, exothermic welds, splices at accessible locations with listed grounding and bonding equipment, busbar sections, and connections of building steel or metal water pipe ([[250.64(C)]]).</li>
 <li>Ferrous (steel) raceways, enclosures, and cable armor around a GEC must be continuous and <b>bonded at each end</b> to the GEC or electrode, or the steel acts as a choke on fault current. The bonding jumper is at least the same size as the GEC inside. Nonferrous (aluminum) raceways don't have to be continuous ([[250.64(E)]]).</li>
 <li>Bare or covered aluminum GECs can't touch concrete or be used where corrosive. Outdoors, an aluminum GEC can't be terminated within <b>18 in.</b> of the earth ([[250.64(A)]]).</li>
-<li>Don't route a GEC through ventilation, mounting, or drain openings of an enclosure ([[250.64(G)]]).</li>
+<li>Don't route a GEC through ventilation, mounting, or drain openings of an enclosure ([[250.64(G)]]). <span class="dim small">2026 NEC: &quot;Ground-&quot;</span></li>
 <li>Connections to electrodes must be accessible, except buried or encased ones and exothermic or irreversible connections ([[250.68(A)]]).</li>
 <li>Interior metal water pipe can extend the electrode connection only within <b>5 ft</b> of where the pipe enters the building ([[250.68(C)]]). In industrial, commercial, and institutional buildings with only qualified people servicing it, exposed water pipe beyond 5 ft can be used.</li>
 <li>The building's <b>steel frame</b> can be used as a GEC or to connect electrodes together. A <b>rebar stub</b> brought out of the footing to an accessible spot can be the connection point for a concrete-encased electrode ([[250.68(C)]]).</li>
@@ -411,9 +411,9 @@
 <tr><td>1200 A</td><td>3/0</td><td>250</td></tr>
 </table></div>
 <ul>
-<li>The EGC never has to be larger than the circuit conductors ([[250.122(A)]]).</li>
+<li>The EGC never has to be larger than the circuit conductors ([[250.122(A)]]). <span class="dim small">2026 NEC: &quot;250.122 Size of Equipment Grounding Conductors (EGCs).&quot;</span></li>
 <li><b>Upsized hots, upsized ground</b>: if the hots are increased in size (for voltage drop, for example), the wire EGC must be increased proportionally by circular mil area ([[250.122(D)]]). This doesn't apply when the hots were upsized only because of ambient temperature correction or adjustment for more than three conductors (310.15(B) or (C)).</li>
-<li>One EGC can serve multiple circuits in the same raceway if sized for the largest OCPD ([[250.122(E)]]).</li>
+<li>One EGC can serve multiple circuits in the same raceway if sized for the largest OCPD ([[250.122(E)]]). <span class="dim small">2026 NEC: &quot;250.122 Size of Equipment Grounding Conductors (EGCs).&quot;</span></li>
 <li><b>Motor circuits</b>: size the EGC from Table 250.122 using the rating of the motor branch-circuit short-circuit and ground-fault protective device ([[250.122(F)]]).</li>
 <li><b>Parallel runs</b> in separate raceways: each raceway gets its own wire EGC (if a wire EGC is used), sized from Table 250.122 for the <b>full</b> OCPD rating. You don't divide it among the pipes. It never has to be larger than the biggest hot in that raceway ([[250.122(H)]]).</li>
 <li>No switch or automatic cutout may be put in an EGC unless opening it disconnects all sources of energy ([[250.124]]).</li>
