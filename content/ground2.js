@@ -82,7 +82,7 @@
 <li><b>No neutral-to-ground connection on the load side</b> of the service disconnect, except where Article 250 allows it ([[250.24(B)]]). This is why neutrals and grounds are separated in every subpanel.</li>
 <li>The main bonding jumper is <b>unspliced</b> and connects the EGCs and the disconnect enclosure to the neutral ([[250.24(C)]]).</li>
 <li>The <b>neutral must be brought to every service disconnect</b> even if no line-to-neutral loads are served ([[250.24(D)]]). Minimum size: [[Table 250.102(C)(1)]]. Paralleled in several raceways: a neutral in each raceway, each sized by that table but <b>not smaller than 1/0 AWG</b>.</li>
-<li>The GEC is sized from [[Table 250.66]] ([[250.24(E)]]).</li>
+<li>The GEC is sized from [[Table 250.66]] per [[250.24(E)]]: verbatim 2026 NEC — "A grounding electrode conductor shall be used to connect the equipment grounding conductors, the service-equipment enclosures, and, if the system is grounded, the grounded service conductor to the grounding electrode(s) required by Article 250 Part III. This conductor shall be sized in accordance with 250.66."</li>
 <li>GEC material: copper, aluminum, copper-clad aluminum (or items in 250.68(C)); solid or stranded; insulated, covered, or bare ([[250.62]]).</li>
 </ul>
 <div class="test"><b>For the test</b>"Load-side neutral bonding" questions: the answer is almost always that it's <b>not permitted</b> after the service disconnect ([[250.24(B)]], [[250.142(B)]]). The exceptions are separately derived systems (250.30) and some existing detached buildings (250.32).</div>
